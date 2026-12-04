@@ -1,0 +1,26 @@
+# The AI helper's backend ("Ask the Sparoows"), a Cloudflare Worker.
+# The website (GitHub Pages) cannot keep a secret key, so the browser talks to this Worker, and only the Worker talks to Gemini.
+# Setup steps: chatbot-worker/README.md
+name = "sparoows-ai"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+
+[vars]
+SITE_URL = "https://curioussparoows.com"
+# which websites may call this Worker (comma separated); localhost is for testing on your own computer
+ALLOWED_ORIGINS = "https://curioussparoows.com,https://www.curioussparoows.com,https://kritikesh28.github.io,http://localhost:4321"
+# the model that writes answers, and the small fast one that plans the search
+ANSWER_MODEL = "gemini-3.8-flash"
+PLAN_MODEL = "gemini-3.5-flash-lite"
+# backup when Gemini's free limit is used up (only if the GROQ_API_KEY secret is added)
+BACKUP_MODEL = "openai/gpt-oss-120b"
+
+# Abuse protection: each visitor (by IP) may ask this many questions per minute.
+[[ratelimits]]
+name = "PER_IP"
+namespace_id = "1001"
+simple = { limit = 6, period = 60 }
+
+# The secret keys are NOT written here. Add them once with:
+#   npx wrangler secret put GEMINI_API_KEY
+#   npx wrangler secret put GROQ_API_KEY      (optional backup)

@@ -3,7 +3,7 @@
 // Guide: docs/13-add-to-the-library.md, "How search works".
 
 export type Item = { t: string; d: string; u: string; k: string; w: string; b: string };
-type Indexed = { item: Item; fields: [Set<string>, number][]; tris: Set<string>; title: string };
+export type Indexed = { item: Item; fields: [Set<string>, number][]; tris: Set<string>; title: string };
 
 const STOP = new Set(
   ('a an the is are was were be of to in on at for and or what why how who when where which does do did it its can i you we me my this that with from by as into about ' +
@@ -49,19 +49,25 @@ let index: Indexed[] = [];
 let vocab = new Map<string, number>(); // every word in titles and keywords, with how often it appears
 let loading: Promise<void> | undefined;
 
+/** Builds the word lists for a set of pages. Pure (no browser needed): the AI helper's backend uses it too (chatbot-worker/). */
+export function buildIndex(items: Item[]) {
+  const idx: Indexed[] = items.map((item) => ({
+    item,
+    title: norm(item.t),
+    fields: [[new Set(words(item.t).map(stem)), 6], [new Set(words(item.w).map(stem)), 4], [new Set(words(item.d).map(stem)), 3], [new Set(words(item.b).map(stem)), 1]],
+    tris: tri(`${item.t} ${item.w}`),
+  }));
+  const voc = new Map<string, number>();
+  for (const { item } of idx) for (const w of words(`${item.t} ${item.w} ${item.d}`)) if (w.length > 2) voc.set(w, (voc.get(w) ?? 0) + 1);
+  return { idx, voc };
+}
+
 export function loadIndex() {
   const lang = document.documentElement.lang;
   loading ??= fetch(lang && lang !== 'en' ? `/${lang}/search-index.json` : '/search-index.json')
     .then((r) => r.json())
     .then((items: Item[]) => {
-      index = items.map((item) => ({
-        item,
-        title: norm(item.t),
-        fields: [[new Set(words(item.t).map(stem)), 6], [new Set(words(item.w).map(stem)), 4], [new Set(words(item.d).map(stem)), 3], [new Set(words(item.b).map(stem)), 1]],
-        tris: tri(`${item.t} ${item.w}`),
-      }));
-      vocab = new Map();
-      for (const { item } of index) for (const w of words(`${item.t} ${item.w} ${item.d}`)) if (w.length > 2) vocab.set(w, (vocab.get(w) ?? 0) + 1);
+      ({ idx: index, voc: vocab } = buildIndex(items));
     });
   return loading;
 }
@@ -80,11 +86,11 @@ function termScore(term: string, set: Set<string>) {
   return best;
 }
 
-export function search(q: string) {
+export function search(q: string, within: Indexed[] = index) {
   const terms = words(q).flatMap((t) => SYN[t] ?? [t]);
   const phrase = norm(q).trim();
   const qt = tri(q);
-  const scored = index.map(({ item, fields, tris, title }) => {
+  const scored = within.map(({ item, fields, tris, title }) => {
     let score = 0;
     let hits = 0;
     for (const term of terms) {
