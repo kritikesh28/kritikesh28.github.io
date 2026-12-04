@@ -73,4 +73,4 @@ Each topic of the tree (a code like `ASC.01.01`) gets one full story, written in
 
 | Discipline | Stories live |
 | --- | --- |
-| Astronomy & Cosmos (ASC) | ASC.01 Astronomy: all 5 topics (ASC.01.01 to ASC.01.05, 15 pages), English 5 Dec 2026 |
+| Astronomy & Cosmos (ASC) | ASC.01 Astronomy: all 5 topics (ASC.01.01 to ASC.01.05, 15 pages), English and Hindi 5 Dec 2026 |
