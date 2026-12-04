@@ -26,6 +26,11 @@ const L = (p: string) => localizePath(p, lang);
 const posts = (await getPosts(lang)).slice(0, 3);
 const projects = (await getProjects(lang)).slice(0, 3);
 const subjects = subjectsIn(lang);
+// the "flight meter": one stop for the poster and for each section, in page order (ids of the sections below)
+const METER = pick({
+  en: [['top', 'Welcome'], ['ask-sparoows', 'Ask Sparoows'], ['me', 'About me'], ['story', 'My story'], ['mere-man-ki-baat', 'Aspirants’ diary'], ['library', 'Library'], ['explore', 'Explore'], ['exam-prep', 'Exam Prep'], ['live', 'Live project'], ['portfolio', 'Portfolio'], ['read', 'Read deeper']],
+  hi: [['top', 'स्वागत'], ['ask-sparoows', 'Ask Sparoows'], ['me', 'मेरे बारे में'], ['story', 'मेरी कहानी'], ['mere-man-ki-baat', 'अभ्यर्थियों की डायरी'], ['library', 'लाइब्रेरी'], ['explore', 'घूमिए'], ['exam-prep', 'परीक्षा तैयारी'], ['live', 'लाइव प्रोजेक्ट'], ['portfolio', 'मेरा काम'], ['read', 'गहराई से पढ़िए']],
+}, lang);
 const T = pick({
   en: {
     aiEyebrow: 'New · AI helper', aiTitle: 'Ask Sparoows',
@@ -80,6 +85,17 @@ const T = pick({
 
 <Base type="profile">
   <PosterHero />
+
+  {/* FLIGHT METER: a fine line down the left edge with a stop for each section; a small sparrow glides to the section
+      you are on, and each stop shows its name on hover. Big screens only. Script at the bottom of this file. */}
+  <nav class="meter" aria-label={lang === 'hi' ? 'इस पन्ने के हिस्से' : 'Sections of this page'} data-meter>
+    <span class="m-bird" aria-hidden="true"><svg viewBox="-100 -60 180 120"><use href="#sp-body" /></svg></span>
+    <ol>
+      {METER.map(([id, label], i) => (
+        <li><a href={`#${id}`} data-to={id}><span class="m-n">{String(i + 1).padStart(2, '0')}</span><span class="m-l">{label}</span></a></li>
+      ))}
+    </ol>
+  </nav>
 
   {/* keep Google's search snippet on the intro above: the demo and card text below should not be quoted.
       home-snap: on big screens each section fills one screen, and scrolling settles on the next (styles below) */}
@@ -226,6 +242,46 @@ const T = pick({
   </div>
 </Base>
 
+<script>
+  import { onPage } from '../../scripts/page';
+  // the flight meter: lights the stop of the section in view and moves the little sparrow there
+  onPage((signal) => {
+    const meter = document.querySelector<HTMLElement>('[data-meter]');
+    if (!meter) return;
+    const links = [...meter.querySelectorAll<HTMLAnchorElement>('[data-to]')];
+    const target = (id: string) => (id === 'top' ? document.querySelector<HTMLElement>('.poster') : document.getElementById(id));
+    const bird = meter.querySelector<HTMLElement>('.m-bird')!;
+    const set = (i: number) => {
+      links.forEach((a, j) => a.toggleAttribute('aria-current', i === j));
+      const a = links[i];
+      if (a) bird.style.transform = `translateY(${a.offsetTop + a.offsetHeight / 2 - 9}px)`;
+      meter.classList.toggle('on-poster', i === 0);
+    };
+    links.forEach((a) => a.addEventListener('click', (e) => {
+      const el = target(a.dataset.to!);
+      if (!el) return;
+      e.preventDefault();
+      el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    }));
+    // the section whose middle is nearest the middle of the screen is "here"
+    const pick = () => {
+      const mid = innerHeight / 2;
+      let best = 0, d = Infinity;
+      links.forEach((a, i) => {
+        const r = target(a.dataset.to!)?.getBoundingClientRect();
+        if (!r) return;
+        const dist = r.top <= mid && r.bottom >= mid ? 0 : Math.min(Math.abs(r.top - mid), Math.abs(r.bottom - mid));
+        if (dist < d) { d = dist; best = i; }
+      });
+      set(best);
+    };
+    let raf = 0;
+    addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(pick); }, { passive: true, signal });
+    addEventListener('resize', pick, { signal });
+    pick();
+  });
+</script>
+
 <style>
   /* the bands: one soft pastel flowing into the next, with no edge between sections (his wish, 19 Nov 2026).
      Each band starts in its own colour and melts, by its bottom, into the colour the next band starts with.
@@ -255,6 +311,29 @@ const T = pick({
     content: ''; position: absolute; top: 0; left: clamp(16px, 6.5vw, 128px); right: clamp(16px, 6.5vw, 128px); height: 1px;
     background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--gold) 55%, transparent) 18%, color-mix(in srgb, var(--gold) 55%, transparent) 82%, transparent);
   }
+
+  /* FLIGHT METER (left edge, big screens) */
+  .meter { display: none; }
+  @media (min-width: 1180px) and (min-height: 620px) {
+    .meter { display: block; position: fixed; left: clamp(14px, 1.6vw, 34px); top: 50%; transform: translateY(-50%); z-index: 20; transition: opacity 0.4s; }
+    .meter.on-poster { opacity: 0.55; }
+    .meter ol { list-style: none; margin: 0; padding: 0 0 0 14px; border-left: 1px solid color-mix(in srgb, var(--gold) 45%, transparent); display: grid; gap: 0.15rem; }
+    .meter a { position: relative; display: flex; align-items: center; gap: 0.6rem; padding: 0.22rem 0; text-decoration: none; color: var(--ink-soft); }
+    .meter a::before { content: ''; position: absolute; left: -17px; top: 50%; width: 5px; height: 5px; margin-top: -2.5px; border-radius: 50%; background: color-mix(in srgb, var(--gold) 60%, var(--bg)); transition: transform 0.3s, background 0.3s; }
+    .m-n { font: 500 0.7rem/1 var(--font-sans); letter-spacing: 0.12em; font-variant-numeric: tabular-nums; opacity: 0.65; transition: opacity 0.3s, color 0.3s, transform 0.3s; }
+    .m-l { font-size: 0.78rem; white-space: nowrap; padding: 0.2rem 0.55rem; border-radius: 999px; background: var(--surface); box-shadow: 0 0 0 1px color-mix(in srgb, var(--gold) 40%, var(--line));
+      opacity: 0; transform: translateX(-6px); pointer-events: none; transition: opacity 0.25s, transform 0.25s; }
+    .meter a:hover .m-n, .meter a:focus-visible .m-n { opacity: 1; color: var(--ink); transform: scale(1.15); }
+    .meter a:hover .m-l, .meter a:focus-visible .m-l { opacity: 1; transform: none; }
+    .meter a:hover::before { transform: scale(1.6); background: var(--gold); }
+    .meter a[aria-current] .m-n { opacity: 1; color: #b07e55; font-weight: 700; transform: scale(1.2); }
+    .meter a[aria-current]::before { background: var(--gold); transform: scale(1.8); }
+    /* the little sparrow that glides along the line to the section you are on */
+    .m-bird { position: absolute; left: -9px; top: 0; width: 34px; height: 22px; pointer-events: none; transition: transform 0.6s cubic-bezier(0.3, 0.7, 0.2, 1); }
+    .m-bird svg { width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 2px 3px rgb(23 19 46 / 0.25)); }
+    .meter a[aria-current] .m-n { margin-left: 18px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .m-bird { transition: none; } }
 
   /* TYPE SCALE: big serif headings for the one idea of each screen, small spaced capitals above them, calm body text */
   .band :global(.eyebrow) { font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; }
