@@ -1,0 +1,62 @@
+# 21 · Full stories: the deep pages behind every shelf subtopic
+
+[Back to the handbook](README.md)
+
+> Started 4 Dec 2026. Every shelf of the Library (Movies → Sewing) is an index: one or two lines per entry. A **full story** is the deep version of one subtopic, written to encyclopedia depth but told as questions and answers. Each page is two to three minutes long and ends with a hook question that opens the next page; the last page of a story hands over to the next story.
+
+## 1. What a reader sees
+
+| Page | Address | What it shows |
+| --- | --- | --- |
+| Story page | `/library/<topic>/story/<id>-<name>/`, then `.../2/`, `.../3/` | The page question, a short answer, the detail as smaller questions, a "Did you know?" box, sources, the next question, and sometimes a tap-to-answer quiz |
+| Last page of a story | the same | A big card with the next story's first question |
+| Shelf page | `/library/<topic>/<section>/` | Under every subtopic that has a story: **Read the full story: N pages, about M min →**. A story written for a whole Section shows the same link at the top of the Section's first page |
+
+The left bar lists the pages of the story; the right bar lists nearby stories of the shelf. The ← and → keys turn the pages. Quiz answers are not saved anywhere.
+
+## 2. Where the files are
+
+| File or folder | What it is |
+| --- | --- |
+| `tools/explore/stories/<topic>/<ID>.md` | One story (English): **the master text** |
+| `tools/explore/stories/<topic>/hi/<ID>.md` | The same story in Hindi: same pages, same blocks, same order |
+| `tools/explore/build_stories.py` | Turns the story files into website data |
+| `src/data/stories/` | What the script writes (`<topic>.json`, `hi/<topic>.json`, `links.json`). Never edit by hand |
+| `src/stories.ts` | Reading the story data |
+| `src/components/explore/pages/StoryPage.astro` | The story page (both languages); routes in `src/pages/library/[topic]/story/` and `src/pages/hi/library/[topic]/story/` |
+| `src/styles/stories.css`, `src/scripts/stories.ts` | The look, and the quiz |
+
+## 3. Write a story
+
+```
+# MOV-01.1 Hindi cinema (Bollywood)
+> One or two lines that open the story.
+## How did Hindi cinema begin?                 <- each "##" is one page (about 350 to 550 words)
+**Short answer:** two or three lines.
+### A smaller question?
+Text, lists (- ...), tables (| a | b |), > boxes. IDs such as MOV-09.2 become links to the shelf.
+**Did you know?** one surprising, checked fact.
+**Sources:** [Name](https://...) · [Name](https://...)
+**Next:** the hook question that the next page answers.
+?? Quiz question || wrong || *right || wrong || one line on why     <- optional; the right answer starts with *
+```
+
+Rules: the file name and the first line carry the subtopic's ID from the shelf part files. Write fresh text (never copy Wikipedia or a book); check every fact against at least one reliable source and link it; say "reported" or "about" for figures that sources disagree on; cover the earliest history to the latest developments. Keep the humble, friendly voice of the site.
+
+Then, from the repository root:
+
+1. `python3 -I tools/explore/build_stories.py` (writes the story data and `links.json`)
+2. `python3 -I tools/explore/build_explore.py` (adds the "Read the full story" links to the shelf pages; the links are added after the word count, so shelf page cuts never move)
+3. `npm run build`, then publish as usual ([06](06-pull-requests.md)).
+
+## 4. Hindi
+
+Kritikesh's choice (4 Dec 2026): each batch goes live in English first and its Hindi twin follows in the next pull request. Until a story's Hindi file exists, the Hindi page shows the English text inside the Hindi frame. Write `hi/<ID>.md` with **the same number of pages (`##`) and the same blocks in the same order**, so the language switch lands on the same paragraph (see [15](15-languages-and-hindi.md)). Hindi labels: `**छोटा जवाब:**`, `**क्या आप जानते हैं?**`, `**स्रोत:**`, `**अगला:**`. The script warns if pages or blocks differ.
+
+## 5. Progress
+
+The order follows the shelves: Movies, Books, Music, Musical Instruments, Cooking, Gardening, Sports and Games, Technology, Crochet, Knitting, Embroidery, Sewing; inside a shelf, its Sections in order. Each Section goes live as one batch.
+
+| Shelf | Stories live |
+| --- | --- |
+| Movies | MOV-01.1 Hindi cinema |

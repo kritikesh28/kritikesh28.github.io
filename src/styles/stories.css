@@ -1,0 +1,56 @@
+/* Full stories: the deep question-by-question pages behind each shelf subtopic. Guide: docs/21-full-stories.md */
+
+.s-toc .s-pages, dialog.toc-sheet .s-pages { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.15rem; }
+dialog.toc-sheet .s-pages { padding: 0.6rem 1.2rem 2rem; }
+.s-pages a { display: flex; gap: 0.55rem; padding: 0.35rem 0.45rem; border-radius: 8px; color: var(--ink-soft); text-decoration: none; line-height: 1.35; }
+.s-pages a:hover { color: var(--ink); background: var(--accent-soft); }
+.s-pages a[aria-current='page'] { color: var(--c1); background: color-mix(in srgb, var(--c1) 10%, transparent); font-weight: 600; }
+.s-pages .n { flex: none; min-width: 1.5em; font-variant-numeric: tabular-nums; color: var(--c1); font-weight: 600; }
+
+.s-intro { font-family: var(--font-display); font-style: italic; font-size: clamp(1.15rem, 2.6vw, 1.4rem); line-height: 1.5; color: var(--ink-soft); max-width: 60ch; margin: 0 0 1.6rem; }
+
+/* each page opens with its short answer and asks smaller questions */
+.s-body p.short { padding: 1rem 1.2rem; border-radius: 12px; background: color-mix(in srgb, var(--c1) 8%, var(--surface)); border-left: 4px solid var(--c1); }
+.s-body h3 { position: relative; padding-left: 1.6rem; }
+.s-body h3::before { content: '?'; position: absolute; left: 0; top: 0.05em; width: 1.15rem; height: 1.15rem; border-radius: 50%; background: var(--c1); color: #fff; font: 700 0.8rem/1.15rem var(--font-sans); text-align: center; }
+.s-body p.dyk { padding: 1rem 1.2rem; border-radius: 12px; background: color-mix(in srgb, var(--c2) 16%, var(--surface)); border: 1px dashed color-mix(in srgb, var(--c2) 60%, transparent); }
+.s-body p.dyk strong:first-child::before { content: '💡 '; }
+.s-body p.srcs { font-size: 0.88rem; line-height: 1.6; color: var(--ink-soft); border-top: 1px solid var(--line); padding-top: 0.8rem; }
+.s-body p.srcs a { color: var(--ink-soft); }
+.s-body p.next-q { font-family: var(--font-display); font-size: 1.25rem; font-style: italic; color: var(--c1); margin-top: 1.6rem; }
+.s-body .reg table { font-size: 0.95rem; }
+
+/* "Read the full story" link on the shelf pages */
+.x-body p.story-link { margin: -0.2rem 0 1rem; font-size: 0.95rem; }
+.x-body li p.story-link { margin: 0.35rem 0 0; }
+.x-body p.story-link a { display: inline-flex; gap: 0.35rem; padding: 0.3rem 0.8rem; border-radius: 99px; background: color-mix(in srgb, var(--c1) 10%, transparent); color: var(--c1); font-weight: 600; text-decoration: none; }
+.x-body p.story-link a:hover { background: color-mix(in srgb, var(--c1) 18%, transparent); }
+
+/* quiz */
+.s-quiz { margin: 2.2rem 0 0; padding: 1.2rem 1.3rem; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); max-width: 70ch; }
+.s-quiz h2 { margin: 0; font-size: 1.3rem; }
+.s-quiz-p { margin: 0.2rem 0 1rem; color: var(--ink-soft); font-size: 0.92rem; }
+.s-quiz ol { margin: 0; padding-left: 1.2rem; display: grid; gap: 1.2rem; }
+.s-qz-q { margin: 0 0 0.5rem; font-weight: 600; }
+.s-qz-opts { display: grid; gap: 0.4rem; }
+.s-qz-opts button { font: inherit; text-align: left; padding: 0.55rem 0.8rem; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); cursor: pointer; }
+.s-qz-opts button:hover { border-color: var(--c1); }
+.s-qz-opts button.ok { background: color-mix(in srgb, #2e9d5b 16%, var(--bg)); border-color: #2e9d5b; }
+.s-qz-opts button.no { background: color-mix(in srgb, #d14d4d 14%, var(--bg)); border-color: #d14d4d; }
+.s-qz-why { margin: 0.5rem 0 0; font-size: 0.95rem; line-height: 1.6; }
+.s-qz-why .ok { color: #2e9d5b; }
+.s-qz-why .no { color: #d14d4d; }
+.s-qz.right .s-qz-why .no, .s-qz.wrong .s-qz-why .ok { display: none; }
+
+/* the hook to the next story */
+.s-hook { display: grid; gap: 0.3rem; margin: 2.4rem 0 0; padding: 1.4rem 1.5rem; border-radius: 18px; text-decoration: none; color: #fff;
+  background: linear-gradient(140deg, var(--c1), color-mix(in srgb, var(--c1) 55%, var(--c2))); }
+.s-hook:hover { color: #fff; filter: brightness(1.05); }
+.s-hook small { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; opacity: 0.85; }
+.s-hook span { font-family: var(--font-display); font-size: clamp(1.3rem, 3.2vw, 1.75rem); line-height: 1.3; }
+.s-hook em { font-style: normal; opacity: 0.9; }
+.s-end { margin-top: 2rem; color: var(--ink-soft); font-style: italic; }
+
+.s-near { list-style: none; margin: 0 0 0.8rem; padding: 0; display: grid; gap: 0.2rem; font-size: 0.9rem; }
+.s-near a { display: block; padding: 0.25rem 0.35rem; border-radius: 6px; color: var(--ink-soft); text-decoration: none; line-height: 1.35; }
+.s-near a[aria-current='page'] { color: var(--c1); font-weight: 600; background: color-mix(in srgb, var(--c1) 10%, transparent); }
