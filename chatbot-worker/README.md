@@ -1,4 +1,4 @@
-# Ask the Sparoows: the AI helper's backend
+# Ask Sparows: the AI helper's backend
 
 The website is on GitHub Pages, which can only show files. An AI needs a secret key, and a secret key must never be in a web page.
 So the page (`/ask/`) talks to this small program on Cloudflare (a **Worker**), and only the Worker talks to the AI.
