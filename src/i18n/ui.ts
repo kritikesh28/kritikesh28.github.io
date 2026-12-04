@@ -39,7 +39,7 @@ const en = {
   'footer.chapters': 'Mere Man Ki Baat…',
   'footer.top': 'Back to top',
   'footer.home': 'home',
-  'ai.open': 'Ask Sparows: AI helper',
+  'ai.open': 'Ask Sparoows: AI helper',
   'ai.chip': 'Ask AI',
   'site.motto': "Two o's, two sparrows: curiosity is better shared.",
   'site.description':
@@ -196,7 +196,7 @@ const hi: Partial<Record<UiKey, string>> = {
   'footer.chapters': 'Mere Man Ki Baat…',
   'footer.top': 'ऊपर जाएँ',
   'footer.home': 'होम',
-  'ai.open': 'Ask Sparows: AI सहायक',
+  'ai.open': 'Ask Sparoows: AI सहायक',
   'ai.chip': 'AI से पूछें',
   'site.motto': 'दो o, दो गौरैया: जानने का मज़ा बाँटने से बढ़ता है।',
   'site.description':

@@ -5,7 +5,7 @@ import { stripLang } from '../i18n/config';
 const lang = langFromUrl(Astro.url);
 const t = useT(lang);
 // The brand's living signature, on every page: the banner's two sparrows flying a small infinity inside a round seal.
-// It is also the door to the AI helper ("Ask Sparows", /ask/), so it floats on every page except that one.
+// It is also the door to the AI helper ("Ask Sparoows", /ask/), so it floats on every page except that one.
 const onAsk = stripLang(Astro.url.pathname).startsWith('/ask/');
 ---
 

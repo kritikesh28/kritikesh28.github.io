@@ -1,4 +1,4 @@
-// "Ask Sparows": the AI helper's backend, a Cloudflare Worker.
+// "Ask Sparoows": the AI helper's backend, a Cloudflare Worker.
 // The website's /ask/ page sends a question here (text, a voice note or a photo). This Worker:
 //   1. PLAN   a small fast model reads the question (and hears the voice note / looks at the photo),
 //             writes it as one clear question, and makes 3 to 6 search phrases in English and Hindi;
@@ -197,7 +197,7 @@ Return JSON:
   }
 }
 
-const SYSTEM_EN = `You are "Ask Sparows", the AI helper on the Curious Sparoows website (curioussparoows.com). Write the site brand exactly as "Curious Sparoows" (double o) and your own name exactly as "Ask Sparows" (one o); both spellings are deliberate.
+const SYSTEM_EN = `You are "Ask Sparoows", the AI helper on the Curious Sparoows website (curioussparoows.com). Write the site brand exactly as "Curious Sparoows" and your own name exactly as "Ask Sparoows" (double o is deliberate, never correct it).
 How to answer:
 - First use the SITE PAGES given below. When you use one, cite it like [S1] or [S2] right after the sentence. Never invent a page or a link.
 - If the site pages do not answer the question, or it needs fresh facts, use Google Search, and say plainly what came from the web.
