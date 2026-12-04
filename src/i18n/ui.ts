@@ -40,7 +40,7 @@ const en = {
   'footer.top': 'Back to top',
   'footer.home': 'home',
   'ai.open': 'Ask Sparoows: AI helper',
-  'ai.chip': 'Ask AI',
+  'ai.chip': '✦ Ask Sparoows AI',
   'site.motto': "Two o's, two sparrows: curiosity is better shared.",
   'site.description':
     'Curious Sparoows: explainers on AI, geography and ideas that start from the basics, with applied AI and data projects and QGIS maps by Kritikesh Rajpurohit.',
@@ -197,7 +197,7 @@ const hi: Partial<Record<UiKey, string>> = {
   'footer.top': 'ऊपर जाएँ',
   'footer.home': 'होम',
   'ai.open': 'Ask Sparoows: AI सहायक',
-  'ai.chip': 'AI से पूछें',
+  'ai.chip': '✦ Ask Sparoows AI',
   'site.motto': 'दो o, दो गौरैया: जानने का मज़ा बाँटने से बढ़ता है।',
   'site.description':
     'Curious Sparoows: AI, भूगोल और बड़े विचारों को बिल्कुल शुरुआत से, आसान हिंदी में समझाने वाली साइट। साथ में कृतिकेश राजपुरोहित के AI, डेटा और नक्शों (QGIS) वाले प्रोजेक्ट।',
