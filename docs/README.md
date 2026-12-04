@@ -29,6 +29,7 @@ This folder explains, step by step, every task needed to keep the website **curi
 | The top-bar drop-down menus, the Portfolio shelves (projects, research, sketches, kitchen, garden), the home page bands and the About me band, the Curious Sparoows social links | [18 · Portfolio, menus and home page](18-portfolio-and-menus.md) |
 | Put past-paper questions (PYQ) on the site as flip cards, quizzes and real MCQs, update them from the Word files, or link them from the Curriculum Index | [19 · PYQ practice](19-pyq-practice.md) |
 | Add a talk to Mere Man Ki Baat…, change the home flip card, change the grateful note on every page, add a source to the Credits page, or read the copyright notes | [20 · Mere Man Ki Baat… and credits](20-aspirants-and-credits.md) |
+| Write or correct a full story (the deep question-by-question pages behind a shelf subtopic) | [21 · Full stories](21-full-stories.md) |
 | Translate a page into Hindi, follow the easy-Hindi rules, or add a new language | [15 · Languages and Hindi](15-languages-and-hindi.md) |
 | Understand the plan for the library | [11 · Library plan](11-library-plan.md) |
 | See what is waiting to be done, and what to do first | [12 · Pending task list](12-task-list.md) |

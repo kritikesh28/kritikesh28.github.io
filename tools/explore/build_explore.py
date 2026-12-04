@@ -171,6 +171,19 @@ def gist_of(text, n=150):
     return t if len(t) <= n else t[:n].rsplit(' ', 1)[0] + '…'
 
 
+# Subtopics that have a full story (tools/explore/stories/, built first by build_stories.py)
+STORY_LINKS_FILE = ROOT / 'src' / 'data' / 'stories' / 'links.json'
+STORY_LINKS = json.loads(STORY_LINKS_FILE.read_text(encoding='utf-8')) if STORY_LINKS_FILE.exists() else {}
+
+
+def story_link(eid):
+    x = STORY_LINKS[eid]
+    mins = max(1, round(x['words'] / 200))
+    label = (f'पूरी कहानी पढ़ें: {x["pages"]} पन्ने, लगभग {mins} मिनट →' if LANG == 'hi'
+             else f'Read the full story: {x["pages"]} pages, about {mins} min →')
+    return f'<p class="story-link"><a href="{loc(x["url"])}">{label}</a></p>'
+
+
 def render_blocks(lines, topic, linker, current):
     """Markdown lines of one Section -> (atoms, entries, words).
 
@@ -213,6 +226,8 @@ def render_blocks(lines, topic, linker, current):
                 eid, rest = m.group(1), m.group(2)
                 entries.append({'id': eid, 'name': plain(rest)})
                 add(f'<h3 class="tick-h" id="{id_slug(eid)}"><label><input type="checkbox" data-tick="{eid}"><span class="eid">{eid}</span> {inline(rest, linker, current)}</label></h3>', kind='h3', label=plain(rest))
+                if eid in STORY_LINKS:  # added after the word count, so page cuts stay the same
+                    out[-1]['html'] += story_link(eid)
             else:
                 add(f'<h3 id="{slugify(plain(h), 40)}">{inline(h.replace("☐", "").strip(), linker, current)}</h3>', kind='h3', label=plain(h))
             i += 1; continue
@@ -252,7 +267,7 @@ def render_blocks(lines, topic, linker, current):
                     entries.append({'id': eid, 'name': plain(name).rstrip(':')})
                     items.append((
                         f'<li class="entry" id="{id_slug(eid)}"><label class="tick"><input type="checkbox" data-tick="{eid}" aria-label="{ui("mark").format(eid=eid)}"></label>'
-                        f'<div><span class="eid">{eid}</span> <strong class="ename">{inline(name)}</strong>{inline(rest, linker, current)}</div></li>',
+                        f'<div><span class="eid">{eid}</span> <strong class="ename">{inline(name)}</strong>{inline(rest, linker, current)}</div>\u0001{eid}\u0001</li>',
                         plain(name).rstrip(':'), plain(rest)))
                 elif item.startswith('☐'):
                     body = item[1:].strip()
@@ -268,7 +283,11 @@ def render_blocks(lines, topic, linker, current):
             cls = 'entries' if any('class="entry"' in x[0] for x in items) else 'bullets'
             uid[0] += 1
             for h, label, text in items:
+                m = re.search('\u0001(.+?)\u0001', h)
+                h = re.sub('\u0001.+?\u0001', '', h)
                 add(h, kind='li', wrap=['ul', cls, uid[0]], label=label, text=text)
+                if m and m.group(1) in STORY_LINKS:  # after the word count, so page cuts stay the same
+                    out[-1]['html'] = h.replace('</div></li>', story_link(m.group(1)) + '</div></li>')
             continue
         if re.match(r'^\d+\.\s', s):
             flush()

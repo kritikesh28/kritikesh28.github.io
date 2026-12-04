@@ -13,6 +13,8 @@ import { SHELVES, fieldName, fieldUrl, shelfTitle } from '../../../library-map';
 import { langFromUrl, localizePath, pick } from '../../../i18n/config';
 import '../../../styles/explore.css';
 import '../../../styles/explore-topics.css';
+import '../../../styles/stories.css';
+import { storyById, storyHi } from '../../../stories';
 
 interface Props { topic: string; url: string }
 const { topic, url } = Astro.props;
@@ -81,6 +83,9 @@ const schema = [
 ];
 const nextLabel = (x: (typeof all)[number]) => (x.sec.id === s.id ? PL(x, 2) : x.sec.title);
 const carried = T.carried(pg.cont ?? '');
+// a full story written for this whole Section (tools/explore/stories/<topic>/<Section ID>.md)
+const secStory = storyById(topic, s.id);
+const secStoryT = secStory && hi ? storyHi(topic, s.id) ?? secStory : secStory;
 ---
 
 <Base {title} description={description.slice(0, 300)} {schema} translated={hiOk ? ['en', 'hi'] : ['en']} type="article">
@@ -122,6 +127,9 @@ const carried = T.carried(pg.cont ?? '');
           </section>
         )}
 
+        {secStory && secStoryT && pg.n === 0 && (
+          <div class="x-body"><p class="story-link"><a href={L(secStory.url)}>{hi ? `पूरी कहानी पढ़ें: ${secStory.pages.length} पन्ने →` : `Read the full story: ${secStory.pages.length} pages →`}</a></p></div>
+        )}
         <div class="x-body">
           {firstOfPart && s.part.intro && s.part.num > 0 && <details class="x-partintro"><summary><span lang={hi ? 'hi' : undefined}>{T.about}</span> {hi ? '' : `${s.part.num}: `}{s.part.title}</summary><Fragment set:html={s.part.intro} /></details>}
           {firstOfPart && s.part.intro && s.part.num === 0 && <Fragment set:html={s.part.intro} />}

@@ -1,0 +1,8 @@
+---
+// One page of a full story (English). The page itself: src/components/explore/pages/StoryPage.astro. Guide: docs/21-full-stories.md
+import StoryPage from '../../../../components/explore/pages/StoryPage.astro';
+import { storyPaths } from '../../../../stories';
+export const getStaticPaths = storyPaths;
+const { id, n } = Astro.props as { id: string; n: number };
+---
+<StoryPage topic={Astro.params.topic!} id={id} n={n} />
