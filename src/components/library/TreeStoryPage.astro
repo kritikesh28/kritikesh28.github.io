@@ -1,0 +1,188 @@
+---
+// One page of a full story of the Library tree: a topic of The Universal Index of Human Knowledge told as questions.
+// Guide: docs/21-full-stories.md, part 6. Same look as the shelf stories (StoryPage.astro): left the pages of this
+// story, middle the question and answer, quiz, back and next (the last page hands over to the next written topic),
+// right the other topics of this branch (written ones are links; the rest are named and marked "coming").
+import Base from '../../layouts/Base.astro';
+import { treeStoriesOf, treeStoryHi, treeStoryFor, type TreeStory } from '../../tree-stories';
+import { storyPageUrl } from '../../stories';
+import { getField, fieldName, fieldUrl, themeOf, branchName } from '../../library-map';
+import { langFromUrl, localizePath, pick } from '../../i18n/config';
+import '../../styles/explore.css';
+import '../../styles/explore-topics.css';
+import '../../styles/stories.css';
+
+interface Props { field: string; id: string; n: number }
+const { field, id, n } = Astro.props;
+const lang = langFromUrl(Astro.url);
+const hi = lang === 'hi';
+const L = (p: string) => localizePath(p, lang);
+const T = pick({
+  en: { lib: 'Library', story: 'Full story', minRead: 'min read', pageOf: (a: number, b: number) => `page ${a} of ${b}`, pages: 'Pages of this story',
+    back: '← Back', next: 'Next', nextStory: 'Next topic', page: 'page', quiz: 'Quick check', quizP: 'Tap an answer to see if you were right.',
+    right: 'Right!', wrong: 'Not quite.', branch: 'Topics of this branch', soon: 'coming', keys: 'Tip: the ← and → keys also turn the pages.',
+    inTree: 'In the tree', contents: 'Contents', close: 'Close', done: 'This is the last topic written so far in this discipline. More are on their way.',
+    backTree: 'Back to the discipline', theTree: 'The whole discipline' },
+  hi: { lib: 'लाइब्रेरी', story: 'पूरी कहानी', minRead: 'मिनट का पाठ', pageOf: (a: number, b: number) => `${b} में से पन्ना ${a}`, pages: 'इस कहानी के पन्ने',
+    back: '← पीछे', next: 'आगे', nextStory: 'अगला टॉपिक', page: 'पन्ना', quiz: 'झटपट जाँच', quizP: 'किसी जवाब पर टैप करें और देखें कि आप सही थे या नहीं।',
+    right: 'सही!', wrong: 'पूरी तरह नहीं।', branch: 'इस डाल के टॉपिक', soon: 'आ रहा है', keys: 'सुझाव: ← और → बटन से भी पन्ने पलटते हैं।',
+    inTree: 'पेड़ में', contents: 'विषय-सूची', close: 'बंद करें', done: 'इस विषय में अब तक लिखा गया आख़िरी टॉपिक यही है। और आ रहे हैं।',
+    backTree: 'विषय पर लौटें', theTree: 'पूरा विषय' },
+}, lang);
+const all = treeStoriesOf(field);
+const k = all.findIndex((s) => s.id === id);
+const en0 = all[k];
+const hs = hi ? treeStoryHi(field, id) : undefined;
+const st: TreeStory = hs ?? en0;
+const en = hi && !hs;
+const pg = st.pages[n];
+const many = st.pages.length > 1;
+const f = getField(field);
+const th = themeOf(field);
+const fName = fieldName(field, lang);
+const fUrl = L(fieldUrl(field));
+const br = f.branches.find((b) => b.code === st.branch)!;
+const prevUrl = n > 0 ? storyPageUrl(en0, n - 1) : null;
+const nextUrl = n < st.pages.length - 1 ? storyPageUrl(en0, n + 1) : null;
+const nextStory = all[k + 1];
+const nextStoryHi = nextStory && hi ? treeStoryHi(field, nextStory.id) : undefined;
+const prevStory = all[k - 1];
+const prevStoryHi = prevStory && hi ? treeStoryHi(field, prevStory.id) : undefined;
+const words = pg.words + pg.quiz.length * 40;
+const title = n === 0 ? `${st.title}: ${pg.q}` : pg.q;
+const description = (st.intro.replace(/<[^>]+>/g, '') || `${st.title}: ${pg.q}`).slice(0, 290);
+const schema = [
+  {
+    '@type': 'Article',
+    headline: pg.q,
+    url: new URL(L(storyPageUrl(en0, n)), Astro.site).href,
+    inLanguage: en || !hi ? 'en' : 'hi',
+    isPartOf: { '@type': 'CreativeWorkSeries', name: `${fieldName(field)}: ${en0.title}` },
+    author: { '@id': new URL('/#person', Astro.site).href },
+    wordCount: pg.words,
+  },
+  {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Library', item: new URL('/library/', Astro.site).href },
+      { '@type': 'ListItem', position: 2, name: fieldName(field), item: new URL(fieldUrl(field), Astro.site).href },
+      { '@type': 'ListItem', position: 3, name: en0.title, item: new URL(en0.url, Astro.site).href },
+    ],
+  },
+];
+---
+
+<Base {title} description={description} {schema} translated={hs ? ['en', 'hi'] : ['en']} type="article">
+  <div class="tree-story" data-c={th.id}>
+    <div class="x-wrap x-page x-3col">
+      <nav class="x-toc s-toc" aria-label={T.pages}>
+        <a class="x-toc-topic" href={`${fUrl}#${br.code}`}>{fName}<small>{T.inTree}: {branchName(br, lang)}</small></a>
+        <ol class="s-pages" lang={en ? 'en' : undefined}>
+          {st.pages.map((p, j) => <li><a href={L(storyPageUrl(en0, j))} aria-current={j === n ? 'page' : undefined}><span class="n">{j + 1}</span>{p.q}</a></li>)}
+        </ol>
+      </nav>
+
+      <article lang={en ? 'en' : undefined}>
+        <header class="x-head">
+          <p class="x-crumbs" lang={hi ? 'hi' : undefined}>
+            <a href={L('/library/')}>{T.lib}</a><span aria-hidden="true">›</span>
+            <a href={`${L('/library/map/')}#${th.id}`}>{hi ? th.hi : th.en}</a><span aria-hidden="true">›</span>
+            <a href={fUrl}>{fName}</a><span aria-hidden="true">›</span>
+            <a href={`${fUrl}#${br.code}`}>{branchName(br, lang)}</a>
+          </p>
+          <span class="x-idchip">{id} · <span lang={hi ? 'hi' : undefined}>{T.story}</span></span>
+          <h1>{pg.q}</h1>
+          <p class="x-meta" lang={hi ? 'hi' : undefined}>{Math.max(1, Math.round(words / 200))} {T.minRead}{many && <> · {T.pageOf(n + 1, st.pages.length)}</>}</p>
+          {many && (
+            <ol class="x-dots" aria-label={T.pages}>
+              {st.pages.map((p, j) => <li><a href={L(storyPageUrl(en0, j))} aria-current={j === n ? 'page' : undefined} title={p.q}><span class="sr-only">{j + 1}: {p.q}</span></a></li>)}
+            </ol>
+          )}
+        </header>
+
+        {n === 0 && st.intro && <p class="s-intro"><Fragment set:html={st.intro} /></p>}
+
+        <div class="x-body s-body">
+          <Fragment set:html={pg.html} />
+        </div>
+
+        {pg.quiz.length > 0 && (
+          <section class="s-quiz" aria-label={T.quiz} data-quiz>
+            <h2 lang={hi ? 'hi' : undefined}>{T.quiz}</h2>
+            <p class="s-quiz-p" lang={hi ? 'hi' : undefined}>{T.quizP}</p>
+            <ol>
+              {pg.quiz.map((z) => (
+                <li class="s-qz" data-answer={z.a}>
+                  <p class="s-qz-q"><Fragment set:html={z.q} /></p>
+                  <div class="s-qz-opts">
+                    {z.opts.map((o, j) => <button type="button" data-opt={j}><Fragment set:html={o} /></button>)}
+                  </div>
+                  <p class="s-qz-why" hidden><strong class="ok" lang={hi ? 'hi' : undefined}>{T.right}</strong><strong class="no" lang={hi ? 'hi' : undefined}>{T.wrong}</strong> <Fragment set:html={z.why} /></p>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
+
+        {!nextUrl && nextStory && (
+          <a class="s-hook" href={L(nextStory.url)}>
+            <small lang={hi ? 'hi' : undefined}>{T.nextStory} · {nextStory.id}</small>
+            <span lang={hi && !nextStoryHi ? 'en' : undefined}>{(nextStoryHi ?? nextStory).pages[0].q}</span>
+            <em lang={hi && !nextStoryHi ? 'en' : undefined}>{(nextStoryHi ?? nextStory).title} →</em>
+          </a>
+        )}
+        {!nextUrl && !nextStory && <p class="s-end" lang={hi ? 'hi' : undefined}>{T.done}</p>}
+
+        <nav class="x-pager" aria-label={T.pages} lang={hi ? 'hi' : undefined}>
+          {prevUrl ? <a href={L(prevUrl)} data-prev><small>{T.back} · {T.page} {n}</small><span lang={en ? 'en' : undefined}>{st.pages[n - 1].q}</span></a>
+            : prevStory ? <a href={L(storyPageUrl(prevStory, prevStory.pages.length - 1))} data-prev><small>{T.back} · {prevStory.id}</small><span lang={hi && !prevStoryHi ? 'en' : undefined}>{(prevStoryHi ?? prevStory).title}</span></a>
+            : <a href={`${fUrl}#${br.code}`} data-prev><small>{T.backTree}</small><span>{fName}</span></a>}
+          {nextUrl ? <a class="next" href={L(nextUrl)} data-next><small>{T.next} · {T.page} {n + 2} →</small><span lang={en ? 'en' : undefined}>{st.pages[n + 1].q}</span></a>
+            : nextStory ? <a class="next" href={L(nextStory.url)} data-next><small>{T.nextStory} · {nextStory.id} →</small><span lang={hi && !nextStoryHi ? 'en' : undefined}>{(nextStoryHi ?? nextStory).title}</span></a>
+            : <a class="next" href={fUrl} data-next><small>{T.theTree} →</small><span>{fName}</span></a>}
+        </nav>
+        <p class="x-keys" lang={hi ? 'hi' : undefined}>{T.keys}</p>
+      </article>
+
+      <aside class="x-rail" aria-label={T.branch}>
+        <div class="x-rail-box">
+          <h2>{T.branch}</h2>
+          <p>{br.code} · {branchName(br, lang)}</p>
+          <ol class="s-near">
+            {br.topics.map((tp) => {
+              const s = treeStoryFor(tp.code);
+              const h = s && hi ? treeStoryHi(field, s.id) : undefined;
+              return s
+                ? <li><a href={L(s.url)} aria-current={s.id === id ? 'page' : undefined}><span class="eid">{tp.code}</span> <span lang={hi && !h ? 'en' : undefined}>{(h ?? s).title}</span></a></li>
+                : <li class="soon"><span class="eid">{tp.code}</span> <span lang="en">{tp.name}</span> <small>· {T.soon}</small></li>;
+            })}
+          </ol>
+          <a href={fUrl}>{fName} →</a>
+        </div>
+      </aside>
+    </div>
+
+    <button class="x-toc-btn" type="button" data-open-toc>
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
+      {T.contents}
+    </button>
+    <dialog class="toc-sheet" aria-label={T.contents}>
+      <div class="sheet-head"><strong lang={en ? 'en' : undefined}>{st.title}</strong><button type="button" data-close-toc>{T.close}</button></div>
+      <ol class="s-pages" lang={en ? 'en' : undefined}>
+        {st.pages.map((p, j) => <li><a href={L(storyPageUrl(en0, j))} aria-current={j === n ? 'page' : undefined}><span class="n">{j + 1}</span>{p.q}</a></li>)}
+      </ol>
+    </dialog>
+  </div>
+</Base>
+
+<style>
+  .tree-story { --c1: #8a6a3b; }
+  [data-c='cosmos'] { --c1: #6f5fd6; } [data-c='life'] { --c1: #c2514a; } [data-c='earth'] { --c1: #2f8a62; } [data-c='mind'] { --c1: #b0699f; }
+  [data-c='society'] { --c1: #c98a2b; } [data-c='past'] { --c1: #8a6a3b; } [data-c='arts'] { --c1: #d0613c; } [data-c='making'] { --c1: #3f7fc4; }
+  .s-near .soon { color: var(--ink-soft); font-size: 0.86rem; opacity: 0.8; padding: 0.15rem 0; }
+</style>
+
+<script>
+  import '../../scripts/explore';
+  import '../../scripts/stories';
+</script>

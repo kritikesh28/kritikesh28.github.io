@@ -61,3 +61,16 @@ Kritikesh widened the job on 5 Dec 2026: every section of the Library gets full 
 | Shelf | Stories live |
 | --- | --- |
 | Movies | MOV-01 Indian cinema: all 12 stories (MOV-01.1 to MOV-01.12, 61 pages), English 4 Dec 2026, Hindi 5 Dec 2026 |
+
+## 6. Stories for the whole Library tree
+
+Each topic of the tree (a code like `ASC.01.01`) gets one full story, written in exactly the same format as the shelf stories. The topic's smaller study units become the `###` smaller questions.
+
+- **Write** `tools/library-tree/stories/<DISCIPLINE>/<CODE>.md` (for example `ASC/ASC.01.01.md`), first line `# ASC.01.01 Title`. Hindi twin: `.../<DISCIPLINE>/hi/<CODE>.md`, same pages and blocks.
+- **Build** `python3 -I tools/library-tree/build_tree_stories.py`, then `npm run build`. It writes `src/data/tree/<DISCIPLINE>.json` (and `hi/`).
+- **Pages** `/library/map/<discipline>/<code>-<slug>/` and `/2/`, `/3/` … The discipline page shows "Read the full story" under each written topic and a count pill at the top; the story's right rail lists the branch, with unwritten topics marked "coming".
+- **Code** `src/tree-stories.ts`, `src/components/library/TreeStoryPage.astro`, route `src/pages/[...lang]/library/map/[field]/[...page].astro`.
+
+| Discipline | Stories live |
+| --- | --- |
+| Astronomy & Cosmos (ASC) | ASC.01.01 Astrometry (English, 5 Dec 2026) |

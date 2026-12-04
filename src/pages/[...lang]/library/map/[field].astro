@@ -7,6 +7,7 @@ import LevelIcon from '../../../../components/LevelIcon.astro';
 import { FIELDS, fieldSlug, fieldName, fieldUrl, themeOf, shelvesIn, plannedIn, topicCount, branchOf, branchName, shelfTitle, type Field } from '../../../../library-map';
 
 import { langFromUrl, langParams, localizePath, pick } from '../../../../i18n/config';
+import { treeStoryFor, treeStoryHi, treeStats } from '../../../../tree-stories';
 
 export function getStaticPaths() {
   return langParams().flatMap(({ lang }) => FIELDS.map((f) => ({ params: { lang, field: fieldSlug(f.code) }, props: { code: f.code } })));
@@ -18,13 +19,13 @@ const T = pick({
   en: { lib: 'Library', where: 'Where you are', lvl: 'A tree of the Library', branches: 'branches', topics: 'topics', entries: 'entries in all',
     today: (n: number) => `${n} ${n > 1 ? 'shelves' : 'shelf'} to read today`, names: 'Names first, pages coming', read: 'Read today',
     growT: 'This tree is planted, and its pages are growing.', grow: (p: string) => `Every branch and topic below is named so you can see the whole subject at a glance. The short, question-led pages for it are being written${p ? `, starting with ${p}` : ''}. Want this one sooner?`, tell: 'Tell me',
-    allH: 'All branches', allP: 'Tap a topic to see its smaller study units. Codes match', ready: 'pages ready', readShelf: (t: string) => `● Read the ${t} shelf →`,
-    others: 'Other disciplines', prev: '← Previous tree', next: 'Next tree →', whole: 'The whole tree', and: ' and ' },
+    allH: 'All branches', allP: 'Tap a topic to see its smaller study units. Codes match', ready: 'pages ready', readShelf: (t: string) => `● Read ${/^the /i.test(t) ? "" : "the "}${t} shelf →`,
+    others: 'Other disciplines', story: (p: number) => `● Read the full story: ${p} ${p > 1 ? 'pages' : 'page'} →`, stories: (k: number, p: number) => `${k} full ${k > 1 ? 'stories' : 'story'} · ${p} pages`, prev: '← Previous tree', next: 'Next tree →', whole: 'The whole tree', and: ' and ' },
   hi: { lib: 'लाइब्रेरी', where: 'आप यहाँ हैं', lvl: 'लाइब्रेरी का एक पेड़', branches: 'डालें', topics: 'टॉपिक', entries: 'कुल प्रविष्टियाँ',
     today: (n: number) => `${n} ${n > 1 ? 'अलमारियाँ' : 'अलमारी'} आज पढ़ने के लिए`, names: 'पहले नाम, पन्ने आ रहे हैं', read: 'आज पढ़िए',
     growT: 'यह पेड़ रोपा जा चुका है, और इसके पन्ने उग रहे हैं।', grow: (p: string) => `नीचे हर डाल और टॉपिक का नाम लिखा है, ताकि पूरा विषय एक नज़र में दिख जाए। इसके छोटे, सवालों से शुरू होने वाले पन्ने लिखे जा रहे हैं${p ? `, शुरुआत ${p} से` : ''}। यह जल्दी चाहिए?`, tell: 'मुझे बताइए',
     allH: 'सारी डालें', allP: 'किसी टॉपिक को छूकर उसकी छोटी इकाइयाँ देखिए (ये अभी अंग्रेज़ी में हैं)। कोड इस किताब से मेल खाते हैं:', ready: 'पन्ने तैयार', readShelf: (t: string) => `● ${t} की अलमारी पढ़िए →`,
-    others: 'दूसरे विषय', prev: '← पिछला पेड़', next: 'अगला पेड़ →', whole: 'पूरा पेड़', and: ' और ' },
+    others: 'दूसरे विषय', story: (p: number) => `● पूरी कहानी पढ़िए: ${p} पन्ने →`, stories: (k: number, p: number) => `${k} पूरी ${k > 1 ? 'कहानियाँ' : 'कहानी'} · ${p} पन्ने`, prev: '← पिछला पेड़', next: 'अगला पेड़ →', whole: 'पूरा पेड़', and: ' और ' },
 }, lang);
 const { code } = Astro.props as { code: string };
 const f = FIELDS.find((x) => x.code === code) as Field;
@@ -35,6 +36,7 @@ const i = FIELDS.indexOf(f);
 const prev = FIELDS[i - 1];
 const next = FIELDS[i + 1];
 const name = fieldName(code, lang);
+const ts = treeStats(code);
 const description = `${f.name}: ${f.scope}`.slice(0, 300);
 const schema = [
   { '@type': 'CollectionPage', name: `${f.name} in the Curious Sparoows Library`, url: new URL(fieldUrl(code), Astro.site).href, description, inLanguage: 'en' },
@@ -58,6 +60,7 @@ const schema = [
       <ul class="facts">
         <li><b>{f.branches.length}</b> {T.branches}</li><li><b>{topicCount(f)}</b> {T.topics}</li><li><b>{f.nodes}</b> {T.entries}</li>
         <li class:list={['st', { on: live.length > 0 }]}>{live.length > 0 ? T.today(live.length) : T.names}</li>
+        {ts.stories > 0 && <li class="st on">{T.stories(ts.stories, ts.pages)}</li>}
       </ul>
     </header>
 
@@ -81,15 +84,18 @@ const schema = [
       <ol class="brs">
         {f.branches.map((b) => {
           const bShelves = live.filter((s) => s.node && (s.node === b.code || s.node.startsWith(b.code + '.')));
+          const bStories = b.topics.filter((tp) => treeStoryFor(tp.code)).length;
           return (
-            <li id={b.code} class:list={['br', { has: bShelves.length > 0 }]}>
-              <header><span class="bc">{b.code}</span><h3>{branchName(b, lang)}</h3>{bShelves.length > 0 && <span class="pill">{T.ready}</span>}</header>
+            <li id={b.code} class:list={['br', { has: bShelves.length + bStories > 0 }]}>
+              <header><span class="bc">{b.code}</span><h3>{branchName(b, lang)}</h3>{bShelves.length + bStories > 0 && <span class="pill">{T.ready}</span>}</header>
               {bShelves.filter((s) => s.node === b.code).map((s) => <a class="shelf-link" href={L(s.url)}>{T.readShelf(shelfTitle(s, lang))}</a>)}
               <ul class="tps" lang={hi ? 'en' : undefined}>
                 {b.topics.map((tp) => {
                   const here = live.filter((s) => s.node === tp.code);
+                  const story = treeStoryFor(tp.code);
+                  const storyHiT = story && hi ? treeStoryHi(code, story.id) : undefined;
                   return (
-                    <li class:list={[{ has: here.length > 0 }]}>
+                    <li class:list={[{ has: here.length > 0 || !!story }]}>
                       {tp.units.length > 0
                         ? (
                           <details>
@@ -99,6 +105,7 @@ const schema = [
                         )
                         : <div class="row"><span class="tc">{tp.code}</span><span class="tn">{tp.name}</span></div>}
                       {here.map((s) => <a class="shelf-link" href={L(s.url)}>{T.readShelf(shelfTitle(s, lang))}</a>)}
+                      {story && <a class="shelf-link" href={L(story.url)} lang={hi ? 'hi' : undefined} title={(storyHiT ?? story).pages[0].q}>{T.story(story.pages.length)}</a>}
                     </li>
                   );
                 })}
