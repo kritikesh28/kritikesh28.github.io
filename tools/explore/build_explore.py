@@ -131,7 +131,7 @@ def inline(text, linker=None, current=None):
         links.append(f'<a href="{html.escape(loc(url))}" rel="noopener">{label}</a>')
         return f'\u0000{len(links) - 1}\u0000'
 
-    t = re.sub(r'\[([^\]]+)\]\(([^)\s]+)\)', keep, t)
+    t = re.sub(r'\[([^\]]+)\]\(((?:[^()\s]|\([^()\s]*\))+)\)', keep, t)  # URLs may hold (parentheses)
     t = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', t)
     t = re.sub(r'(?<![\w*])\*(?!\s)([^*\n]+?)(?<!\s)\*(?![\w*])', r'<em>\1</em>', t)
     if linker:
