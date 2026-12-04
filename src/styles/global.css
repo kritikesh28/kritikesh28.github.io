@@ -15,7 +15,7 @@
   --teal: #2f8f7a;
   --gold: #b9842a;
   --radius: 14px;
-  --max: 1080px;
+  --max: 1800px; /* pages use the whole screen, with about an inch of space on each side (Kritikesh, 5 Dec 2026) */
   /* Latin letters come from the first font, Hindi (Devanagari) letters from the matching Devanagari font next to it */
   --font-sans: 'Inter Variable', 'Noto Sans Devanagari Variable', system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Noto Sans Devanagari', sans-serif;
   --font-serif: 'Lora Variable', 'Noto Serif Devanagari Variable', Georgia, 'Noto Serif Devanagari', serif;
@@ -86,8 +86,8 @@ th, td { border-bottom: 1px solid var(--line); padding: 0.5rem 0.6rem; text-alig
 blockquote { margin: 1.2rem 0; padding: 0.2rem 1rem; border-left: 3px solid var(--accent); color: var(--ink-soft); }
 hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
 
-.wrap { max-width: var(--max); margin: 0 auto; padding: 0 16px; }
-.narrow { max-width: 720px; }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 clamp(16px, 6.5vw, 128px); }
+.narrow { max-width: 960px; }
 .muted { color: var(--ink-soft); }
 .small { font-size: 0.9rem; }
 .eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.78rem; font-weight: 600; color: var(--ink-soft); }
@@ -129,7 +129,8 @@ a.chip:hover { color: var(--accent); }
 .card img { border-radius: 10px; border: 1px solid var(--line); }
 .card p { margin: 0; }
 
-.prose { max-width: 720px; }
+/* reading text stays a little narrower than the page, so lines are easy to follow */
+.prose { max-width: 960px; }
 .prose img { border-radius: 10px; margin: 1rem 0; }
 
 main { padding: 2rem 0 4rem; }
@@ -179,3 +180,6 @@ html[lang='hi'] h1, html[lang='hi'] h2, html[lang='hi'] h3 { line-height: 1.45; 
 html[lang='hi'] .prose p, html[lang='hi'] .prose li { line-height: 1.9; }
 /* gold text painted with background-clip needs room above for Hindi vowel signs (ें, ि), or their tops get cut off */
 html[lang='hi'] .motto-text { padding-block: 0.22em; }
+
+/* phones keep their usual small margin */
+@media (max-width: 720px) { .wrap, .x-wrap { padding-left: 16px; padding-right: 16px; } }

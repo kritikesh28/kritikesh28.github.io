@@ -236,8 +236,7 @@ const T = pick({
   :global(:root[data-theme='dark']) .band { --c: color-mix(in srgb, var(--e) 7%, var(--bg)); --n: color-mix(in srgb, var(--ne) 7%, var(--bg)); }
   @media (prefers-color-scheme: dark) { :global(:root:not([data-theme='light'])) .band { --c: color-mix(in srgb, var(--e) 7%, var(--bg)); --n: color-mix(in srgb, var(--ne) 7%, var(--bg)); } }
   .band > .wrap { position: relative; }
-  /* home page sections use the full screen width, leaving only about an inch (90-130 px) on each side (Kritikesh, 5 Dec 2026) */
-  .band > .wrap, .home-cta { max-width: 1800px; padding-inline: clamp(16px, 6.5vw, 128px); }
+  /* sections use the full page width: .wrap in src/styles/global.css */
   .b-ai { --band-edge: #8f7be8; --e: #8f7be8; --p: #ece7fb; --ne: #d9a24a; --np: #fbefdc; }
   .b-me { --band-edge: #d9a24a; --e: #d9a24a; --p: #fbefdc; --ne: #8f7be8; --np: #ece7fb; }
   .b-story { --band-edge: #8f7be8; --e: #8f7be8; --p: #ece7fb; --ne: #d77a9a; --np: #fbe4ec; padding-top: 0; }
