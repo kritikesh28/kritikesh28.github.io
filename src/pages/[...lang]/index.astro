@@ -81,8 +81,9 @@ const T = pick({
 <Base type="profile">
   <PosterHero />
 
-  {/* keep Google's search snippet on the intro above: the demo and card text below should not be quoted */}
-  <div data-nosnippet>
+  {/* keep Google's search snippet on the intro above: the demo and card text below should not be quoted.
+      home-snap: on big screens each section fills one screen, and scrolling settles on the next (styles below) */}
+  <div data-nosnippet class="home-snap">
 
   {/* Ask Sparoows, the AI helper: shown near the top so visitors know the site has one (page: ask.astro) */}
   <section id="ask-sparoows" class="band b-ai">
@@ -237,6 +238,30 @@ const T = pick({
   @media (prefers-color-scheme: dark) { :global(:root:not([data-theme='light'])) .band { --c: color-mix(in srgb, var(--e) 7%, var(--bg)); --n: color-mix(in srgb, var(--ne) 7%, var(--bg)); } }
   .band > .wrap { position: relative; }
   /* sections use the full page width: .wrap in src/styles/global.css */
+
+  /* ONE SCREEN, ONE SECTION (Kritikesh, 5 Dec 2026, "like a showroom: one thing to look at").
+     On laptops and desktops each band fills the screen under the top bar, its content centred, and scrolling
+     gently settles at the start of the next band. Phones and short screens scroll freely as before. */
+  :global(html:has(.home-snap)) { scroll-padding-top: 64px; }
+  @media (min-width: 861px) and (min-height: 620px) {
+    :global(html:has(.home-snap)) { scroll-snap-type: y proximity; }
+    :global(.poster) { scroll-snap-align: start; }
+    .band { min-height: calc(100svh - 64px); display: flex; flex-direction: column; justify-content: center; scroll-snap-align: start; }
+    .band > .wrap { width: 100%; }
+    .b-story, .b-mmkb { padding-block: clamp(2.8rem, 6vw, 4.2rem); }
+  }
+  /* a fine gold hairline between sections, fading out at both ends */
+  .band + .band::before {
+    content: ''; position: absolute; top: 0; left: clamp(16px, 6.5vw, 128px); right: clamp(16px, 6.5vw, 128px); height: 1px;
+    background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--gold) 55%, transparent) 18%, color-mix(in srgb, var(--gold) 55%, transparent) 82%, transparent);
+  }
+
+  /* TYPE SCALE: big serif headings for the one idea of each screen, small spaced capitals above them, calm body text */
+  .band :global(.eyebrow) { font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; }
+  :global(html[lang='hi']) .band :global(.eyebrow) { letter-spacing: 0.02em; font-size: 0.88rem; }
+  .band h2 { font-size: clamp(2.1rem, 3.6vw, 3.6rem); line-height: 1.08; letter-spacing: -0.01em; margin: 0.35rem 0 0.9rem; }
+  .band .muted { font-size: clamp(1rem, 1.15vw, 1.18rem); line-height: 1.7; max-width: 62ch; }
+  .stats b { font-size: clamp(2.2rem, 3.4vw, 3.4rem) !important; }
   .b-ai { --band-edge: #8f7be8; --e: #8f7be8; --p: #ece7fb; --ne: #d9a24a; --np: #fbefdc; }
   .b-me { --band-edge: #d9a24a; --e: #d9a24a; --p: #fbefdc; --ne: #8f7be8; --np: #ece7fb; }
   .b-story { --band-edge: #8f7be8; --e: #8f7be8; --p: #ece7fb; --ne: #d77a9a; --np: #fbe4ec; padding-top: 0; }
