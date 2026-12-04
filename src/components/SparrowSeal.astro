@@ -9,6 +9,14 @@ const t = useT(lang);
 const onAsk = stripLang(Astro.url.pathname).startsWith('/ask/');
 ---
 
+{/* a small warm welcome next to the seal, so visitors notice the AI helper; closing it hides it for this visit */}
+{!onAsk && (
+  <div class="hello" data-hello hidden>
+    <a href={localizePath('/ask/', lang)}><b><span aria-hidden="true">👋</span> {t('ai.hello')}</b><span>{t('ai.helloSub')}</span></a>
+    <button type="button" aria-label={t('ai.helloClose')} title={t('ai.helloClose')} data-hello-close>×</button>
+  </div>
+)}
+
 <a class:list={["seal", { off: onAsk }]} href={localizePath('/ask/', lang)} aria-label={t('ai.open')} title={t('ai.open')} data-chip={t('ai.chip')}>
   <span class="ai-tag" aria-hidden="true">AI</span>
   <svg viewBox="0 0 200 200" aria-hidden="true">
@@ -90,6 +98,16 @@ const onAsk = stripLang(Astro.url.pathname).startsWith('/ask/');
     }
     // always there (it is the door to the AI helper), except on the AI page itself
     seal?.classList.toggle('shown', !seal.classList.contains('off'));
+    // the welcome note: appears a moment after the page opens, until the visitor closes it (this visit only)
+    const hello = document.querySelector<HTMLElement>('[data-hello]');
+    if (hello && !sessionStorage.getItem('sparoows-hello-closed')) {
+      const t = setTimeout(() => { hello.hidden = false; requestAnimationFrame(() => hello.classList.add('on')); }, 1800);
+      signal.addEventListener('abort', () => clearTimeout(t));
+      hello.querySelector('[data-hello-close]')?.addEventListener('click', () => {
+        hello.classList.remove('on'); sessionStorage.setItem('sparoows-hello-closed', '1');
+        setTimeout(() => (hello.hidden = true), 300);
+      });
+    }
   });
 </script>
 
@@ -116,6 +134,23 @@ const onAsk = stripLang(Astro.url.pathname).startsWith('/ask/');
   }
   .seal:hover::after, .seal:focus-visible::after { opacity: 1; transform: translate(0, -50%); }
   .seal.off { display: none; }
+  .hello {
+    position: fixed; right: calc(max(16px, 1.6vw) + 4px); bottom: calc(max(16px, 1.6vw) + 90px); z-index: 40; width: min(290px, calc(100vw - 32px));
+    display: flex; align-items: flex-start; gap: 0.3rem; padding: 0.8rem 0.6rem 0.85rem 1rem; border-radius: 18px 18px 6px 18px;
+    background: #fffaf2; color: #2a2350; box-shadow: 0 18px 40px -18px rgb(23 19 46 / 0.55), 0 0 0 1px rgb(224 181 111 / 0.55);
+    opacity: 0; transform: translateY(10px) scale(0.96); transform-origin: 100% 100%; transition: opacity 0.35s, transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .hello.on { opacity: 1; transform: none; }
+  .hello a { flex: 1; display: grid; gap: 0.2rem; text-decoration: none; color: inherit; }
+  .hello b { font-size: 0.95rem; }
+  .hello span { font-size: 0.85rem; line-height: 1.45; color: #5b5478; }
+  .hello button { flex: none; width: 24px; height: 24px; border: 0; border-radius: 50%; background: transparent; color: #7a7396; cursor: pointer; font-size: 1.1rem; line-height: 1; }
+  .hello button:hover { background: rgb(143 123 232 / 0.12); }
+  :global([data-theme="dark"]) .hello { background: #1d1636; color: #f6e7c8; }
+  :global([data-theme="dark"]) .hello span { color: #cbbfa3; }
+  @media (prefers-color-scheme: dark) { :global(:root:not([data-theme="light"])) .hello { background: #1d1636; color: #f6e7c8; } :global(:root:not([data-theme="light"])) .hello span { color: #cbbfa3; } }
+  @media (max-width: 600px) { .hello { bottom: calc(max(16px, 1.6vw) + 72px); } }
+  @media print { .hello { display: none; } }
   .disc { fill: #17132e; }
   .loop { fill: none; stroke: #ffb894; stroke-width: 1.4; opacity: 0.4; stroke-dasharray: 2 5; stroke-linecap: round; }
   @media (max-width: 600px) { .seal { width: 60px; height: 60px; } }
