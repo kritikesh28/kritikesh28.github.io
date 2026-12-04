@@ -3,5 +3,60 @@
   "url": "/library/movies/story/mov-01-1-hindi-cinema-bollywood/",
   "pages": 10,
   "words": 4401
+ },
+ "MOV-01.2": {
+  "url": "/library/movies/story/mov-01-2-tamil-cinema-kollywood/",
+  "pages": 8,
+  "words": 2925
+ },
+ "MOV-01.3": {
+  "url": "/library/movies/story/mov-01-3-telugu-cinema-tollywood/",
+  "pages": 7,
+  "words": 2724
+ },
+ "MOV-01.4": {
+  "url": "/library/movies/story/mov-01-4-malayalam-cinema-mollywood/",
+  "pages": 7,
+  "words": 2673
+ },
+ "MOV-01.5": {
+  "url": "/library/movies/story/mov-01-5-kannada-cinema-sandalwood/",
+  "pages": 5,
+  "words": 1859
+ },
+ "MOV-01.6": {
+  "url": "/library/movies/story/mov-01-6-bengali-cinema-tollywood-of-tollygunge/",
+  "pages": 5,
+  "words": 1968
+ },
+ "MOV-01.7": {
+  "url": "/library/movies/story/mov-01-7-marathi-cinema/",
+  "pages": 4,
+  "words": 1495
+ },
+ "MOV-01.8": {
+  "url": "/library/movies/story/mov-01-8-bhojpuri-cinema/",
+  "pages": 2,
+  "words": 832
+ },
+ "MOV-01.9": {
+  "url": "/library/movies/story/mov-01-9-other-cinemas-of-east-and-north-east-india/",
+  "pages": 4,
+  "words": 1453
+ },
+ "MOV-01.10": {
+  "url": "/library/movies/story/mov-01-10-cinemas-of-west-and-north-india/",
+  "pages": 4,
+  "words": 1637
+ },
+ "MOV-01.11": {
+  "url": "/library/movies/story/mov-01-11-other-south-indian-cinemas/",
+  "pages": 2,
+  "words": 743
+ },
+ "MOV-01.12": {
+  "url": "/library/movies/story/mov-01-12-indian-documentary-animation-and-independent/",
+  "pages": 3,
+  "words": 1219
  }
 }

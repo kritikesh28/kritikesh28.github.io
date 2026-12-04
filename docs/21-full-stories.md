@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | Story page | `/library/<topic>/story/<id>-<name>/`, then `.../2/`, `.../3/` | The page question, a short answer, the detail as smaller questions, a "Did you know?" box, sources, the next question, and sometimes a tap-to-answer quiz |
 | Last page of a story | the same | A big card with the next story's first question |
+| Shelf overview | `/library/<topic>/#stories` | A **Full stories** list of every story written so far |
 | Shelf page | `/library/<topic>/<section>/` | Under every subtopic that has a story: **Read the full story: N pages, about M min →**. A story written for a whole Section shows the same link at the top of the Section's first page |
 
 The left bar lists the pages of the story; the right bar lists nearby stories of the shelf. The ← and → keys turn the pages. Quiz answers are not saved anywhere.
@@ -59,4 +60,4 @@ The order follows the shelves: Movies, Books, Music, Musical Instruments, Cookin
 
 | Shelf | Stories live |
 | --- | --- |
-| Movies | MOV-01.1 Hindi cinema |
+| Movies | MOV-01 Indian cinema: all 12 stories (MOV-01.1 to MOV-01.12, 61 pages), 4 Dec 2026 |

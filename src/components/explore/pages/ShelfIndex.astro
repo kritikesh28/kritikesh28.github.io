@@ -10,6 +10,7 @@ import { SHELVES, fieldName, fieldUrl, nodeName, themeOf, shelfTitle, branchName
 import { langFromUrl, localizePath, pick } from '../../../i18n/config';
 import '../../../styles/explore.css';
 import '../../../styles/explore-topics.css';
+import { storiesOf, storyHi } from '../../../stories';
 
 interface Props { topic: string }
 const lang = langFromUrl(Astro.url);
@@ -107,6 +108,18 @@ const srcUrl = t.parts.at(-1)!.sections.find((x) => x.id.endsWith('-S'))?.url;
             <li><a class="x-q" href={L(s.url)}><small>{/^(Recap|दोहराव)/.test(s.title) ? T.recap : T.q(i + 1)}</small><span lang={en ? 'en' : undefined}>{s.title.replace(/^(Recap|दोहराव):\s*/, '')}</span></a></li>
           ))}
         </ol>
+
+        {storiesOf(t.slug).length > 0 && (
+          <>
+            <div class="x-section-title" id="stories"><h2>{hi ? 'पूरी कहानियाँ' : 'Full stories'}</h2><p>{hi ? `गहराई से, सवाल-दर-सवाल: अब तक ${storiesOf(t.slug).length} कहानियाँ, और आ रही हैं।` : `The deep version, question by question: ${storiesOf(t.slug).length} stories so far, with more on the way.`}</p></div>
+            <ol class="x-questions">
+              {storiesOf(t.slug).map((st) => {
+                const h = hi ? storyHi(t.slug, st.id) : undefined;
+                return <li><a class="x-q" href={L(st.url)}><small>{st.id} · {st.pages.length} {hi ? 'पन्ने' : 'pages'}</small><span lang={hi && !h ? 'en' : undefined}>{(h ?? st).title}</span></a></li>;
+              })}
+            </ol>
+          </>
+        )}
 
         <div class="x-section-title" id="map"><h2>{T.mapH}</h2><p>{T.mapP(rest.length, hi ? shelfName : t.short.toLowerCase())}</p></div>
         <ol class="x-parts" start="1" lang={en ? 'en' : undefined}>
