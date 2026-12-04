@@ -82,7 +82,7 @@ export async function GET({ url }: APIContext) {
       items.push({ t: `${st} · ${bk.short[lang]} PYQ`, d: `${s.rows.length} ${hi ? 'फ़्लिप कार्ड' : 'flip cards'} · ${splitTitle(g.t)[0]}`, u: L(`/exam-prep/pyq/${bk.slug}/${s.slug}/1/`), k: pk, w: `${s.t} ${bk.short.en} pyq`, b: s.rows.slice(0, 120).map((r) => `${r.q} ${r.a}`).join(' ').slice(0, 2500) });
     }
     for (const p of bk.papers) {
-      items.push({ t: `${p.code ?? (hi ? `अध्याय ${p.no}` : `Chapter ${p.no}`)} ${p.t} · ${bk.short[lang]} ${hi ? 'असली सवाल' : 'real questions'}`, d: `${p.m.length} ${hi ? 'MCQ, उत्तर सहित' : 'MCQs with answers'}`, u: L(`/exam-prep/pyq/${bk.slug}/paper/${p.id}/1/`), k: pk, w: `${p.t} ${bk.short.en} mcq pyq`, b: p.m.slice(0, 60).map((m) => m.s[0]?.p ?? '').join(' ').slice(0, 2000) });
+      items.push({ t: `${p.code ? `${p.code} ` : p.no != null ? (hi ? `अध्याय ${p.no} ` : `Chapter ${p.no} `) : ''}${p.t} · ${bk.short[lang]} ${hi ? 'असली सवाल' : 'real questions'}`, d: `${p.m.length} ${hi ? 'MCQ, उत्तर सहित' : 'MCQs with answers'}`, u: L(`/exam-prep/pyq/${bk.slug}/paper/${p.id}/1/`), k: pk, w: `${p.t} ${bk.short.en} mcq pyq`, b: p.m.slice(0, 60).map((m) => m.s[0]?.p ?? '').join(' ').slice(0, 2000) });
     }
   }
   // practice pages of syllabus topics (PYQ cards on one Curriculum Index topic)

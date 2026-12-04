@@ -26,7 +26,8 @@ export default defineConfig({
         "default-src 'self'",
         "img-src 'self' data: https://*.goatcounter.com https://i.ytimg.com",
         "font-src 'self'",
-        "connect-src 'self' https://formspree.io https://*.goatcounter.com",
+        // the AI helper's backend (chatbot-worker/): its workers.dev address, or ai.curioussparoows.com if a custom address is set up
+        "connect-src 'self' https://formspree.io https://*.goatcounter.com https://*.workers.dev https://ai.curioussparoows.com",
         "frame-src 'self' https://giscus.app https://cal.com https://www.youtube-nocookie.com",
         "form-action 'self' https://formspree.io https://buttondown.com",
         "base-uri 'self'",

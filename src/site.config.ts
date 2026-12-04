@@ -29,6 +29,9 @@ export const SITE = {
   // Search engine ownership checks: paste only the content="..." value each tool gives you
   googleSiteVerification: 'nPlIXiEQqkySyR-eDcXyhy2FiriMLtYYU2ZWRR5z8BE',
   bingSiteVerification: '',
+  // The AI helper ("Ask the Sparoows", /ask/): address of its backend, the Cloudflare Worker in chatbot-worker/ (setup: chatbot-worker/README.md).
+  // Leave empty until the Worker is live: the page then answers with site search results only.
+  aiUrl: '',
 };
 
 // Menu. `key` is the label's entry in src/i18n/ui.ts, so each language shows its own words.
