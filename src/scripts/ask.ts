@@ -59,6 +59,13 @@ export function initAsk(signal: AbortSignal) {
     sessionStorage.removeItem(`${STORE}-${cfg.lang}`); input.focus();
   });
 
+  // ---- a question sent from the home page box (?q=...) is asked straight away ----
+  const fromUrl = new URLSearchParams(location.search).get('q')?.trim();
+  if (fromUrl) {
+    window.history.replaceState(window.history.state, '', location.pathname);
+    setTimeout(() => ask({ text: fromUrl.slice(0, 4000) }), 0);
+  }
+
   // ---- photo: button, paste or drag; made smaller in the browser before sending ----
   $('[data-photo]').addEventListener('click', () => fileIn.click());
   fileIn.addEventListener('change', () => { if (fileIn.files?.[0]) takePhoto(fileIn.files[0]); fileIn.value = ''; });
