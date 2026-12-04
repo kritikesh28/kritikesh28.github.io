@@ -1,5 +1,3 @@
-import sys
-sys.dont_write_bytecode = True
 #!/usr/bin/env python3
 """Builds the Library's "full stories": the deep, question-by-question pages behind each shelf subtopic.
 
@@ -30,6 +28,7 @@ import re
 import sys
 from pathlib import Path
 
+sys.dont_write_bytecode = True  # no __pycache__ in the repository
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_explore as be  # noqa: E402
 
