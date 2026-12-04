@@ -1,0 +1,10 @@
+---
+// One page of a full story of the Library tree, in both languages (/library/map/<discipline>/<topic>/ and /hi/...).
+// The page itself: src/components/library/TreeStoryPage.astro. Guide: docs/21-full-stories.md, part 6.
+import TreeStoryPage from '../../../../../components/library/TreeStoryPage.astro';
+import { treeStoryPaths } from '../../../../../tree-stories';
+import { withLangs } from '../../../../../i18n/config';
+export const getStaticPaths = () => withLangs(treeStoryPaths());
+const { field, id, n } = Astro.props as { field: string; id: string; n: number };
+---
+<TreeStoryPage {field} {id} {n} />

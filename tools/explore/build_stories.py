@@ -94,8 +94,8 @@ def render_page(pg, slug, linker, sid, lang):
     return {'q': pg['q'], 'html': be.join_atoms(atoms), 'words': words, 'heads': heads, 'quiz': quiz, 'blocks': len(atoms)}
 
 
-def main():
-    # the shelf linker, so IDs inside stories link to the shelf pages
+def make_linker():
+    """The shelf linker (so IDs such as MOV-09.2 inside stories link to the shelf pages) and each shelf's ID order."""
     linker = be.Linker()
     order = {}
     for slug, _shelf, _short in be.TOPICS:
@@ -108,6 +108,11 @@ def main():
                     for m in re.finditer(r'(?:^\s*-\s*☐\s*\*\*|^###\s*☐\s*)(' + be.ID_RE + ')', line):
                         linker.entries[m.group(1)] = f'{url}#{be.id_slug(m.group(1))}'
                         order[slug].append(m.group(1))
+    return linker, order
+
+
+def main():
+    linker, order = make_linker()
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / 'hi').mkdir(exist_ok=True)
     index = {}
