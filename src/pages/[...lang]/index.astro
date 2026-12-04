@@ -1,6 +1,6 @@
 ---
 // The home page: the poster, then one soft colour band per section, top to bottom:
-// About me · My story (the invitation card) · Library · Explore (the tree) · Exam Prep · Live project · Portfolio · Read deeper · next steps.
+// Ask Sparoows (the AI helper) · About me · My story (the invitation card) · Library · Explore (the tree) · Exam Prep · Live project · Portfolio · Read deeper · next steps.
 // Band colours are the .b-* classes at the bottom of this file. Guide: docs/18-portfolio-and-menus.md
 import Base from '../../layouts/Base.astro';
 import PostCard from '../../components/PostCard.astro';
@@ -28,6 +28,11 @@ const projects = (await getProjects(lang)).slice(0, 3);
 const subjects = subjectsIn(lang);
 const T = pick({
   en: {
+    aiEyebrow: 'New · AI helper', aiTitle: 'Ask Sparoows',
+    aiText: 'Ask anything, the way you like: type it, say it, or send a photo of a question. Ask Sparoows reads this whole site first and answers with links to the right pages, and looks on the web when the site does not have it yet.',
+    aiWays: [['✍️', 'Type'], ['🎙️', 'Speak'], ['📷', 'Photo'], ['🔊', 'Listen']],
+    aiPlaceholder: 'Ask anything, e.g. why is the sky blue?', aiAsk: 'Ask', aiOpen: 'Open Ask Sparoows →',
+    aiChips: ['Explain photosynthesis simply', 'Quiz me on Rajasthan geography', 'How do I start UPSC?'],
     meEyebrow: 'Who is behind this', meTitle: "Hi, I'm Kritikesh", meAlt: 'Kritikesh Rajpurohit',
     meText: 'A geographer and educator from Rawatbhata, Rajasthan, now learning applied AI. I have spent years preparing for exams and teaching others, and this site is everything I wish I had found along the way.',
     meChips: ['B.Sc. (Hons.) Geology, Delhi University', 'M.Sc. Geography', 'UGC-NET Geography', 'Applied AI, IIIT Bangalore'],
@@ -47,6 +52,11 @@ const T = pick({
     rdCourseK: 'Short course · Astronomy', rdCourse: 'The Universe: from the first second to you', rdCourseX: 'Twelve short steps, from the Big Bang to the atoms in your body.', rdCourseGo: 'Start the course →',
   },
   hi: {
+    aiEyebrow: 'नया · AI सहायक', aiTitle: 'Ask Sparoows',
+    aiText: 'जैसे चाहें वैसे पूछिए: लिखकर, बोलकर, या सवाल की फ़ोटो भेजकर। Ask Sparoows पहले पूरी साइट पढ़ता है और सही पन्नों के लिंक के साथ जवाब देता है। साइट में न हो, तो इंटरनेट पर भी देखता है।',
+    aiWays: [['✍️', 'लिखिए'], ['🎙️', 'बोलिए'], ['📷', 'फ़ोटो'], ['🔊', 'सुनिए']],
+    aiPlaceholder: 'कुछ भी पूछिए, जैसे: आसमान नीला क्यों है?', aiAsk: 'पूछें', aiOpen: 'Ask Sparoows खोलें →',
+    aiChips: ['प्रकाश संश्लेषण आसान शब्दों में', 'राजस्थान भूगोल पर मुझसे सवाल पूछिए', 'UPSC की तैयारी कैसे शुरू करूँ?'],
     meEyebrow: 'इसके पीछे कौन है', meTitle: 'नमस्ते, मैं कृतिकेश', meAlt: 'कृतिकेश राजपुरोहित',
     meText: 'रावतभाटा, राजस्थान से भूगोलवेत्ता और एजुकेटर, अब अप्लाइड AI सीखने की राह पर। बरसों परीक्षाओं की तैयारी और दूसरों को पढ़ाने के बाद, यह साइट वह सब है जो उस सफ़र में मिल जाना चाहिए था।',
     meChips: ['बी.एससी. (ऑनर्स) भूविज्ञान, दिल्ली विश्वविद्यालय', 'एम.एससी. भूगोल', 'UGC-NET भूगोल', 'अप्लाइड AI, IIIT बैंगलोर'],
@@ -73,6 +83,27 @@ const T = pick({
 
   {/* keep Google's search snippet on the intro above: the demo and card text below should not be quoted */}
   <div data-nosnippet>
+
+  {/* Ask Sparoows, the AI helper: shown near the top so visitors know the site has one (page: ask.astro) */}
+  <section id="ask-sparoows" class="band b-ai">
+    <div class="wrap ai reveal">
+      <div class="ai-text">
+        <p class="eyebrow"><span class="ai-spark" aria-hidden="true">✦</span> {T.aiEyebrow}</p>
+        <h2>{T.aiTitle}</h2>
+        <p class="muted">{T.aiText}</p>
+        <ul class="ai-ways">{T.aiWays.map(([i, w]) => <li><span aria-hidden="true">{i}</span>{w}</li>)}</ul>
+      </div>
+      <div class="ai-card">
+        <form class="ai-form" action={L('/ask/')} method="get" role="search">
+          <label class="sr-only" for="ai-q">{T.aiPlaceholder}</label>
+          <input id="ai-q" name="q" type="text" maxlength="400" placeholder={T.aiPlaceholder} autocomplete="off" />
+          <button type="submit">{T.aiAsk}</button>
+        </form>
+        <ul class="ai-chips">{T.aiChips.map((c) => <li><a href={`${L('/ask/')}?q=${encodeURIComponent(c)}`}>{c}</a></li>)}</ul>
+        <a class="ai-open" href={L('/ask/')}>{T.aiOpen}</a>
+      </div>
+    </div>
+  </section>
 
   <section id="me" class="band b-me">
     <div class="wrap me reveal">
@@ -205,6 +236,7 @@ const T = pick({
   :global(:root[data-theme='dark']) .band { --c: color-mix(in srgb, var(--e) 7%, var(--bg)); --n: color-mix(in srgb, var(--ne) 7%, var(--bg)); }
   @media (prefers-color-scheme: dark) { :global(:root:not([data-theme='light'])) .band { --c: color-mix(in srgb, var(--e) 7%, var(--bg)); --n: color-mix(in srgb, var(--ne) 7%, var(--bg)); } }
   .band > .wrap { position: relative; }
+  .b-ai { --band-edge: #8f7be8; --e: #8f7be8; --p: #ece7fb; --ne: #d9a24a; --np: #fbefdc; }
   .b-me { --band-edge: #d9a24a; --e: #d9a24a; --p: #fbefdc; --ne: #8f7be8; --np: #ece7fb; }
   .b-story { --band-edge: #8f7be8; --e: #8f7be8; --p: #ece7fb; --ne: #d77a9a; --np: #fbe4ec; padding-top: 0; }
   .b-mmkb { --band-edge: #d77a9a; --e: #d77a9a; --p: #fbe4ec; --ne: #3fa58a; --np: #e1f3ec; padding-block: clamp(2rem, 4.5vw, 3rem); }
@@ -216,6 +248,24 @@ const T = pick({
   .b-read { --band-edge: #8f7be8; --e: #8f7be8; --p: #efe9fc; --ne: #8f7be8; --np: #efe9fc; }
   .b-mmkb :global(.cc) { margin-top: 0; }
   .band :global(.cta) { margin-top: 0; }
+
+  /* Ask Sparoows: the text, and a night-sky card (the poster's colours) with a question box */
+  .ai { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.5rem; align-items: center; }
+  .ai-text h2 { margin: 0.2rem 0 0.5rem; }
+  .ai-spark { color: var(--gold); }
+  .ai-ways { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: 0.45rem; }
+  .ai-ways li { display: flex; gap: 0.35rem; align-items: center; font-size: 0.88rem; padding: 0.3rem 0.8rem; border-radius: 99px; background: var(--surface); border: 1px solid color-mix(in srgb, #8f7be8 30%, var(--line)); }
+  .ai-card { padding: 1.4rem; border-radius: 24px; color: #f6e7c8; background: radial-gradient(120% 120% at 100% 0%, #3a2c6b, #1d1636 60%, #15112b); box-shadow: 0 24px 60px -30px rgb(29 22 54 / 0.9), 0 0 0 1px rgb(242 215 166 / 0.25); }
+  .ai-form { display: flex; gap: 0.4rem; padding: 0.35rem; border-radius: 999px; background: rgb(255 243 228 / 0.08); border: 1px solid rgb(242 215 166 / 0.35); }
+  .ai-form:focus-within { border-color: #e6bf7c; }
+  .ai-form input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: #fff3dc; font: inherit; padding: 0.5rem 0.8rem; }
+  .ai-form input::placeholder { color: rgb(246 231 200 / 0.6); }
+  .ai-form button { flex: none; border: 0; border-radius: 999px; padding: 0.5rem 1.1rem; font: inherit; font-weight: 600; cursor: pointer; color: #17132e; background: linear-gradient(135deg, #f8e2b8, #e0b56f); }
+  .ai-chips { list-style: none; padding: 0; margin: 1rem 0 0.4rem; display: flex; flex-wrap: wrap; gap: 0.45rem; }
+  .ai-chips a { display: block; font-size: 0.86rem; padding: 0.35rem 0.8rem; border-radius: 99px; text-decoration: none; color: #f6e7c8; border: 1px solid rgb(242 215 166 / 0.3); transition: border-color 0.2s, background 0.2s; }
+  .ai-chips a:hover { color: #fff3dc; border-color: #e6bf7c; background: rgb(242 215 166 / 0.08); }
+  .ai-open { display: inline-block; margin-top: 0.6rem; font-weight: 600; color: #f2d7a6; text-decoration: none; }
+  .ai-open:hover { color: #fff3dc; }
 
   /* about me */
   .me { display: grid; grid-template-columns: 220px minmax(0, 1.4fr) minmax(0, 1fr); gap: 2.4rem; align-items: center; }
@@ -263,7 +313,7 @@ const T = pick({
 
   @media (max-width: 1080px) { .me { grid-template-columns: 180px minmax(0, 1fr); } .me-photo { width: 180px; height: 180px; } .me-tl { grid-column: 1 / -1; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); border-left: 0; padding-left: 0; } .me-tl li::before { display: none; } }
   @media (max-width: 860px) {
-    .split, .lib, .exam { grid-template-columns: minmax(0, 1fr); }
+    .split, .lib, .exam, .ai { grid-template-columns: minmax(0, 1fr); }
     .me { grid-template-columns: minmax(0, 1fr); gap: 1.4rem; text-align: left; }
     .me-photo { width: 140px; height: 140px; }
   }
