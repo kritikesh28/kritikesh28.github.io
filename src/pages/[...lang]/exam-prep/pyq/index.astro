@@ -1,6 +1,7 @@
 ---
 // The PYQ practice hub: every question bank, one card each. Guide: docs/19-pyq-practice.md
 import ExamLayout from '../../../../layouts/ExamLayout.astro';
+import QuizModes from '../../../../components/exam/QuizModes.astro';
 import { BANKS, inLang, pyqPath } from '../../../../pyq';
 import { paths, fmt } from '../../../../exam-prep';
 import { langFromUrl, langParams, pick } from '../../../../i18n/config';
@@ -57,4 +58,5 @@ const count = (b: (typeof BANKS)[number]) => b.groups.reduce((a, g) => a + g.sub
       </article>
     ))}
   </div>
+  <QuizModes n={10} whyOnly />
 </ExamLayout>

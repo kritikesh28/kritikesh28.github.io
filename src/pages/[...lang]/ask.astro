@@ -77,7 +77,7 @@ const words = pick({
 const config = { lang, api: SITE.aiUrl, words, library: L('/library/') };
 ---
 
-<Base title={T.title} description={T.description}>
+<Base title={T.title} description={T.description} noindex>
   <div class="ask" data-ask={JSON.stringify(config)}>
     <header class="ask-hero" data-hero>
       <div class="ask-mark"><LogoMark height={64} /></div>

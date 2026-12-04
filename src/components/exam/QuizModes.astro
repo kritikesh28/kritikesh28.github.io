@@ -6,11 +6,15 @@
 // time-per-question graph and a pat on the back for fast right answers. Nothing is saved: every test is one time.
 // Script: src/scripts/quiz-modes.ts. Guide: docs/19-pyq-practice.md, "Practice mode and Exam mode".
 import { langFromUrl, pick } from '../../i18n/config';
+import { pyqPath } from '../../pyq';
 
 // kind 'mcq': the real-question pages (questions already on the page). kind 'quick': the 5-question quick quiz of a
 // flip-card deck (PyqDeck.astro); exam mode then draws its own questions from the deck.
-interface Props { n: number; kind?: 'mcq' | 'quick' }
-const { n, kind = 'mcq' } = Astro.props;
+// whyOnly: render only the full "Why a timer?" card (the PYQ hub page, id="why-timer"). Every quiz page shows just its
+// short version with a link there: the long text on hundreds of pages was the same everywhere, which search engines
+// read as duplicate content ("Crawled - currently not indexed"). Guide: docs/08-fix-problems.md.
+interface Props { n: number; kind?: 'mcq' | 'quick'; whyOnly?: boolean }
+const { n, kind = 'mcq', whyOnly = false } = Astro.props;
 const lang = langFromUrl(Astro.url);
 const PER = 40;
 const mins = Math.ceil((n * PER) / 60);
@@ -73,14 +77,20 @@ const T = pick({
 const W = { reattempt: T.reattempt, total: T.total, this: T.this, skip: T.skip, next: T.next, finish: T.finish, timeUp: T.timeUp, evalH: T.evalH, score: T.score, used: T.used, of: T.of, sec: T.sec, lRight: T.lRight, lWrong: T.lWrong, lSkip: T.lSkip, l30: T.l30, p10: T.p10, p30: T.p30, p40: T.p40, pSkip: T.pSkip, pNone: T.pNone, review: T.review, again: T.again };
 ---
 
-<div class:list={['qm-box', kind === 'quick' && 'qm-quick']}>
-<aside class="qm-why">
-  <p class="qm-why-h">⏱️ {T.whyH}</p>
+{whyOnly ? (
+<aside class="qm-why" id="why-timer">
+  <h2 class="qm-why-h">⏱️ {T.whyH}</h2>
   <p class="qm-why-s">{T.whyShort}</p>
   <details>
     <summary>{T.more}</summary>
     <dl>{T.why.map(([h, p]) => <><dt>{h}</dt><dd>{p}</dd></>)}</dl>
   </details>
+</aside>
+) : (
+<div class:list={['qm-box', kind === 'quick' && 'qm-quick']}>
+<aside class="qm-why">
+  <p class="qm-why-h">⏱️ {T.whyH}</p>
+  <p class="qm-why-s">{T.whyShort} <a href={`${pyqPath(lang)}#why-timer`}>{T.more} →</a></p>
 </aside>
 
 <div class="qm" data-qm data-kind={kind} data-per={PER} data-mins={mins} data-w={JSON.stringify(W)}>
@@ -102,6 +112,7 @@ const W = { reattempt: T.reattempt, total: T.total, this: T.this, skip: T.skip, 
   <div class="qm-eval" data-qm-eval hidden></div>
 </div>
 </div>
+)}
 
 <script>
   import '../../scripts/quiz-modes';
@@ -118,7 +129,7 @@ const W = { reattempt: T.reattempt, total: T.total, this: T.this, skip: T.skip, 
   :global(.qm-review .ok) { color: var(--teal); font-weight: 600; }
   :global(.qm-review .no) { color: var(--coral); font-weight: 600; }
   .qm-why { max-width: 44rem; margin: 0 0 1rem; padding: 0.9rem 1.1rem; border-radius: var(--radius); border: 1px solid color-mix(in srgb, #c98a2b 30%, var(--line)); background: color-mix(in srgb, #c98a2b 7%, var(--surface)); font-size: 0.93rem; }
-  .qm-why-h { margin: 0 0 0.3rem; font-weight: 700; }
+  .qm-why-h { margin: 0 0 0.3rem; font-weight: 700; font-size: inherit; }
   .qm-why-s { margin: 0; color: var(--ink-soft); line-height: 1.6; }
   .qm-why summary { margin-top: 0.5rem; cursor: pointer; color: var(--accent); font-weight: 600; }
   .qm-why dl { margin: 0.6rem 0 0; }
