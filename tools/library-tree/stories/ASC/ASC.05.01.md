@@ -47,7 +47,7 @@ In **1996** NASA scientists announced that a Martian meteorite found in Antarcti
 
 ### What has Perseverance found?
 
-**Perseverance** landed in **Jezero Crater**, an ancient lake bed, in **February 2021**. In **2024** it sampled a rock nicknamed **Cheyava Falls** with "leopard spot" patterns that, on Earth, are often linked to microbes. In **September 2025** NASA described the sample as containing a **potential biosignature**, the clearest such sign yet, while stressing that non-biological explanations remain possible. Proof would likely require bringing samples to Earth, but the plan and budget for **Mars Sample Return** have been under review.
+**Perseverance** landed in **Jezero Crater**, an ancient lake bed, in **February 2021**. In **2024** it sampled a rock nicknamed **Cheyava Falls** with "leopard spot" patterns that, on Earth, are often linked to microbes. In **September 2025** NASA described the sample as containing a **potential biosignature**, the clearest such sign yet, while stressing that non-biological explanations remain possible. Proof would likely require bringing samples to Earth, but NASA's **Mars Sample Return** plan has been reported as cancelled, leaving China's **Tianwen-3** (planned launch around 2028) as the likely first to bring Martian rock home.
 
 ### Why are Europa and Enceladus so promising?
 
