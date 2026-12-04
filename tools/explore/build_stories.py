@@ -1,3 +1,5 @@
+import sys
+sys.dont_write_bytecode = True
 #!/usr/bin/env python3
 """Builds the Library's "full stories": the deep, question-by-question pages behind each shelf subtopic.
 
