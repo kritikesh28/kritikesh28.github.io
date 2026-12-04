@@ -69,6 +69,10 @@ const count = (n: Node): number => n.kids.reduce((a, k) => a + 1 + count(k), 0);
 const packOf = (id: string) => ciPack(id);
 const packed = rows.filter((r) => r.lvl > 1 && packOf(r.id)).length;
 const hasPyq = packed > 0 || pyqLinksFor(major.id, lang).length > 0 || !!packOf(major.id);
+// Search: a page that is only an outline ("notes coming soon", no PYQ practice) is kept out of Google (noindex, follow)
+// until it has its own notes or practice questions. Google was refusing these as "Crawled - currently not indexed".
+// Guide: docs/08-fix-problems.md, "Search Console: Crawled - currently not indexed".
+const noindex = !hasPyq;
 const desc = head.d ? head.d.slice(0, 150) : P.descFallback;
 ---
 
@@ -76,6 +80,7 @@ const desc = head.d ? head.d.slice(0, 150) : P.descFallback;
   title={`${major.t}: ${P.tail}`}
   description={desc}
   section="ci"
+  {noindex}
   subject={s.slug}
   major={major.slug}
   crumbs={[{ href: `${BASE}/`, label: P.home }, { href: `${CI}/`, label: P.ci }, { href: `${CI}/${s.slug}/`, label: s.name }, { label: `${i + 1}. ${major.t}` }]}

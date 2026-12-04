@@ -26,7 +26,7 @@ const t = useT(lang);
 const langs = [lang];
 ---
 
-<Base title={t('lib.tagTitle', { tag: label })} {langs}>
+<Base title={t('lib.tagTitle', { tag: label })} {langs} noindex>
   <div class="wrap">
     <p class="small muted"><a href={localizePath('/library/', lang)}>← {t('nav.library')}</a></p>
     <h1>#{label}</h1>

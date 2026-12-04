@@ -122,6 +122,7 @@ If a column or a sheet tab is renamed in a sheet, rename it in `tools/exam-prep/
 - **No private links:** papers are listed by name only. No Drive file IDs or links ever go on the site (the script leaves them out on purpose).
 - **Honest pages only in Google:** exams whose only analysed paper is a language paper (AEN, APO) are marked `noindex` and kept out of the sitemap.
 - **No `noindex` page in the sitemap (whole site):** `src/integrations/sitemap-noindex.mjs` runs after the sitemap is built, opens each listed page and removes any page whose robots tag says `noindex` (moved pages that forward, Hindi addresses of English-only pages). This keeps the Google Search Console error "Excluded by 'noindex' tag" away. Never remove it.
+- **Only real pages in Google (5 Dec 2026):** Curriculum Index topic pages that are only an outline (no PYQ practice yet) and the PYQ topic pages are `noindex, follow`, so Google stops reporting them as "Crawled - currently not indexed". Details and what to change when notes are written: docs/08-fix-problems.md, "Search Console: Crawled - currently not indexed".
 - **Security setting:** the site forbids inline `style="..."` written by scripts. Set `element.style.width = ...` in code instead.
 
 ## 7. How search and ranking work

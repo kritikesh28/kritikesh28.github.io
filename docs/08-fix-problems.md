@@ -50,3 +50,31 @@ Sign in to Formspree and check the form is active and the monthly limit isn't re
 - **The rebuild script prints far fewer topics than before:** a sheet tab or column was renamed. Rename it back, or change the name in `tools/exam-prep/build_data.py`.
 - **A bar, width or colour set by a script doesn't show:** the site's security setting blocks inline `style="..."`. Set `element.style` in the script instead.
 - **The IndexNow job fails with 403:** normal for a few days after the key is new. Run it again later (Actions › "Tell search engines about new pages (IndexNow)" › Run workflow). If it keeps failing, check that `public/a1a8670a13934983a9f2272ac3cd12f2.txt` still exists and holds the same 32 characters as its name.
+
+## Search Console: "Crawled - currently not indexed"
+
+**What it means:** Google visited the page and decided not to put it in search, for now. It is not a bug and not an error
+on the page. Google does this when a page looks thin, looks like other pages on the site, or when a young site has many
+more pages than Google trusts it with yet. A "Validate fix" can then "fail" simply because some pages are still waiting.
+
+**What we did (5 Dec 2026):** the site had about 4,300 addresses in the sitemap, and most of them were pages Google sees as
+weak. Now only real pages are offered to Google (about 2,400):
+
+| Pages | Why they were weak | Now |
+|---|---|---|
+| Curriculum Index topic pages with no notes and no PYQ practice (822 English + 822 Hindi) | only an outline and "notes coming soon" | `noindex, follow` until the page has PYQ practice (rule in `[major].astro`: `noindex = !hasPyq`) |
+| PYQ topic pages `/exam-prep/pyq/topic/…` (100 + 100) | the same flip cards as the full decks, plus "notes coming soon" | `noindex, follow` |
+| Library tag pages, site search, AI helper | a few links or an empty tool | `noindex, follow` |
+| "Why a timer, and why two?" (about 600 words) | the same text on every quiz and flip-card page | the full text lives once on `/exam-prep/pyq/#why-timer`; quiz pages show the short line and a link |
+
+Visitors still see every page and every link still works. `noindex` pages leave the sitemap automatically
+(`src/integrations/sitemap-noindex.mjs`). When you write notes for a Curriculum Index topic, change the `noindex` rule
+in `src/pages/[...lang]/exam-prep/curriculum-index/[subject]/[major].astro` so that page joins Google again.
+
+**In Search Console after the change is live:** Sitemaps › open `sitemap-index.xml` › "Resubmit"; then Pages ›
+"Crawled - currently not indexed" › "Validate fix" again. Use URL Inspection › "Request indexing" only for a few of the
+most important pages (home, Exam Prep, PYQ, Library), about 10 a day. Expect weeks, not days. Pages that now say
+`noindex` will move to "Excluded by 'noindex' tag": that is expected and fine for pages that are not in the sitemap.
+
+**Rule for new sections:** do not publish hundreds of empty or "coming soon" pages to Google. Give a page `noindex`
+until it has its own text, and keep big repeated text blocks on one page with a link to it.
