@@ -1,5 +1,5 @@
 ---
-// "Ask the Sparoows": the AI helper's own page. The round sparrow seal at the bottom right of every page opens it.
+// "Ask Sparows": the AI helper's own page. The round sparrow seal at the bottom right of every page opens it.
 // Visitors type, speak (voice note) or add a photo. Answers come from the site's pages first (with links), and from the web.
 // The page: here. Its logic: src/scripts/ask.ts. The backend that holds the AI key: chatbot-worker/ (setup in its README).
 import Base from '../../layouts/Base.astro';
@@ -13,9 +13,9 @@ const lang = langFromUrl(Astro.url);
 const L = (p: string) => localizePath(p, lang);
 const T = pick({
   en: {
-    title: 'Ask the Sparoows (AI helper)',
+    title: 'Ask Sparows (AI helper)',
     description: 'Ask anything by typing, speaking or sending a photo. The AI helper answers from Curious Sparoows pages first, with links, and from the web when needed.',
-    h1: 'Ask the Sparoows',
+    h1: 'Ask Sparows',
     sub: 'Type, speak or send a photo. Answers come from this site first, with links to the pages, and from the web when the site does not cover it.',
     chips: [
       'Explain the Big Bang in simple words',
@@ -28,9 +28,9 @@ const T = pick({
     note: 'AI can make mistakes. Check important facts on the linked pages. Your question is sent to Google’s Gemini AI to write the answer, so please do not share private details.',
   },
   hi: {
-    title: 'Sparoows से पूछिए (AI सहायक)',
+    title: 'Ask Sparows (AI सहायक)',
     description: 'कुछ भी पूछिए: लिखकर, बोलकर या फ़ोटो भेजकर। AI सहायक पहले Curious Sparoows के पन्नों से जवाब देता है, उनके लिंक के साथ, और ज़रूरत हो तो इंटरनेट से।',
-    h1: 'Sparoows से पूछिए',
+    h1: 'Ask Sparows',
     sub: 'लिखिए, बोलिए या फ़ोटो भेजिए। जवाब पहले इसी साइट से आता है, पन्नों के लिंक के साथ। साइट में न हो, तो इंटरनेट से।',
     chips: [
       'बिग बैंग आसान शब्दों में समझाइए',
@@ -46,7 +46,7 @@ const T = pick({
 // words the script needs, in the page's language
 const words = pick({
   en: {
-    you: 'You', ai: 'Sparoows AI', thinking: 'Reading the site and thinking…', listening: 'Listening… tap again to send', heard: 'You said',
+    you: 'You', ai: 'Ask Sparows', thinking: 'Reading the site and thinking…', listening: 'Listening… tap again to send', heard: 'You said',
     fromSite: 'From this site', fromWeb: 'From the web', readAloud: 'Read aloud', stop: 'Stop', copy: 'Copy', copied: 'Copied', share: 'Share',
     offline: 'The AI helper is not connected yet, so here are the closest pages on the site for your question:',
     offlineMedia: 'The AI helper is not connected yet, so it cannot read photos or voice notes. Please type your question.',
@@ -60,7 +60,7 @@ const words = pick({
     photoQ: 'What is in this photo? Explain it.', voiceQ: '(voice note)',
   },
   hi: {
-    you: 'आप', ai: 'Sparoows AI', thinking: 'साइट पढ़कर सोच रहा हूँ…', listening: 'सुन रहा हूँ… भेजने के लिए फिर से छुएँ', heard: 'आपने कहा',
+    you: 'आप', ai: 'Ask Sparows', thinking: 'साइट पढ़कर सोच रहा हूँ…', listening: 'सुन रहा हूँ… भेजने के लिए फिर से छुएँ', heard: 'आपने कहा',
     fromSite: 'इस साइट से', fromWeb: 'इंटरनेट से', readAloud: 'सुनिए', stop: 'रोकें', copy: 'कॉपी', copied: 'कॉपी हो गया', share: 'शेयर',
     offline: 'AI सहायक अभी जुड़ा नहीं है, इसलिए आपके सवाल के लिए साइट के सबसे करीबी पन्ने ये हैं:',
     offlineMedia: 'AI सहायक अभी जुड़ा नहीं है, इसलिए वह फ़ोटो या आवाज़ नहीं पढ़ सकता। कृपया अपना सवाल लिखिए।',
