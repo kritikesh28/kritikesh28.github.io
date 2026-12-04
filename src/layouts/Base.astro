@@ -352,7 +352,7 @@ const MENUS: Record<string, string> = { '/library/': 'lib-mega', '/exam-prep/': 
   }
   .bar { display: flex; align-items: center; gap: 0.6rem; min-height: 64px; flex-wrap: wrap; }
   /* the top bar is a little wider than the page, so six menus with drop-downs fit on one line */
-  .site-header .bar { max-width: 1300px; }
+  .site-header .bar { max-width: var(--max); }
   .brand { display: flex; align-items: center; gap: 0.6rem; color: var(--ink); text-decoration: none; font-family: var(--font-serif); font-weight: 600; font-size: 1.1rem; }
   .brand-name { font-size: 1.45rem; font-weight: 600; letter-spacing: 0.01em; line-height: 1; color: #3b2a1e; }
   .brand-name .oo { display: inline-block; width: 1.02em; height: 0.43em; margin: 0 0.02em; vertical-align: 0; overflow: visible; }

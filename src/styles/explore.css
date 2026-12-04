@@ -1,6 +1,6 @@
 /* Explore: the encyclopedic indexes. Calm, image-led, phone first. Guide: docs/16-explore.md */
 
-.x-wrap { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+.x-wrap { max-width: var(--max); margin: 0 auto; padding: 0 clamp(16px, 6.5vw, 128px); }
 .x-read { max-width: 70ch; }
 
 /* ---------- covers: a topic's own colours, or its picture when one is added ---------- */
@@ -202,7 +202,7 @@ html[lang='hi'] .x-hub-hero h1, html[lang='hi'] .x-topic-hero h1 { letter-spacin
 dialog.toc-sheet .x-toc .x-toc-topic { display: none; }
 
 /* ---------- reading page, three columns (14 Nov 2026): Parts | page | start here ---------- */
-.x-3col { max-width: 1380px; }
+.x-3col { max-width: none; }
 @media (min-width: 1000px) { .x-3col { grid-template-columns: 260px minmax(0, 1fr); gap: 2.6rem; } .x-3col .x-rail { grid-column: 2; } }
 @media (min-width: 1260px) { .x-3col { grid-template-columns: 260px minmax(0, 1fr) 250px; } .x-3col .x-rail { grid-column: 3; position: sticky; top: 84px; align-self: start; } }
 .x-toc .x-toc-topic small { display: block; font: 500 0.78rem/1.3 var(--font-sans); color: var(--ink-soft); margin-top: 0.1rem; }
