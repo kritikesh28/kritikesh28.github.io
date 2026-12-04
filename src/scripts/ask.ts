@@ -252,7 +252,7 @@ export function initAsk(signal: AbortSignal) {
     msg.querySelector<HTMLButtonElement>('[data-share]')?.addEventListener('click', async (e) => {
       const b = e.currentTarget as HTMLButtonElement;
       const q = (msg.previousElementSibling as HTMLElement | null)?.querySelector('.bubble')?.textContent?.trim() ?? '';
-      const body = `${q ? `❓ ${q}\n\n` : ''}${text()}\n\n— Ask Sparows, curioussparoows.com`;
+      const body = `${q ? `❓ ${q}\n\n` : ''}${text()}\n\n— Ask Sparoows, curioussparoows.com`;
       const url = location.origin + location.pathname;
       try {
         if (navigator.share) await navigator.share({ title: 'Curious Sparoows', text: body, url });
