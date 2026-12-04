@@ -134,7 +134,7 @@ def main():
                 url = story_url(slug, st['id'], st['title'])
                 pages = [render_page(pg, slug, linker, st['id'], lang) for pg in src['pages']]
                 if lang == 'hi':
-                    en_blocks = [p['blocks'] for p in index[slug][st['id']]]
+                    en_blocks = index[slug][st['id']]
                     bad = [k + 1 for k, (a, b) in enumerate(zip(en_blocks, [p['blocks'] for p in pages])) if a != b]
                     if bad:
                         print(f'  ! {slug} {st["id"]}: pages {bad} have a different number of blocks in Hindi (the language switch may land a little off)', file=sys.stderr)
@@ -142,7 +142,7 @@ def main():
                             'intro': be.inline(' '.join(src['intro'])) if src['intro'] else '', 'pages': pages,
                             'words': sum(p['words'] for p in pages)})
                 if lang == 'en':
-                    index.setdefault(slug, {})[st['id']] = pages
+                    index.setdefault(slug, {})[st['id']] = [p['blocks'] for p in pages]
             for s in out:
                 for p in s['pages']:
                     p.pop('blocks', None)

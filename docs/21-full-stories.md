@@ -56,8 +56,8 @@ Kritikesh's choice (4 Dec 2026): each batch goes live in English first and its H
 
 ## 5. Progress
 
-The order follows the shelves: Movies, Books, Music, Musical Instruments, Cooking, Gardening, Sports and Games, Technology, Crochet, Knitting, Embroidery, Sewing; inside a shelf, its Sections in order. Each Section goes live as one batch.
+Kritikesh widened the job on 5 Dec 2026: every section of the Library gets full stories, not only the 12 shelves. His chosen order: **the whole tree first** (the 46 disciplines and 1,557 topics of `src/data/library/taxonomy.json`, in the theme order of `src/library-map.ts`: Cosmos & Matter, Life & Health, Mind & Meaning, Society & Power, Past & Peoples, Words, Arts & Media, Technology & Work), **then the shelves** (Movies from MOV-02 on, Books, Music, Musical Instruments, Cooking, Gardening, Sports and Games, Technology, Crochet, Knitting, Embroidery, Sewing). Each batch goes live as soon as it is done.
 
 | Shelf | Stories live |
 | --- | --- |
-| Movies | MOV-01 Indian cinema: all 12 stories (MOV-01.1 to MOV-01.12, 61 pages), 4 Dec 2026 |
+| Movies | MOV-01 Indian cinema: all 12 stories (MOV-01.1 to MOV-01.12, 61 pages), English 4 Dec 2026, Hindi 5 Dec 2026 |

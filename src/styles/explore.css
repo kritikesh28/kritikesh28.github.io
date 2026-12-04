@@ -236,6 +236,8 @@ dialog.toc-sheet .x-toc .x-toc-topic { display: none; }
 .x-body p.short::before, .x-body p.remember::before { display: block; margin-bottom: 0.35rem; font: 700 0.72rem/1 var(--font-sans); letter-spacing: 0.16em; text-transform: uppercase; color: var(--c1); }
 .x-body p.short::before { content: 'Overview'; }
 .x-body p.remember::before { content: 'Summary'; }
+:lang(hi) .x-body p.short::before { content: 'सार'; letter-spacing: 0.04em; }
+:lang(hi) .x-body p.remember::before { content: 'याद रखें'; letter-spacing: 0.04em; }
 .x-body p.next-q { font-style: italic; color: var(--ink-soft); }
 .x-body > ul.entries > li.entry > div { font-size: 1.02rem; }
 
