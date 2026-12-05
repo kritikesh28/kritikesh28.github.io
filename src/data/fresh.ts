@@ -1,6 +1,7 @@
 // "Just hatched": the sliding panel of new uploads on the home page. 6 slides × 5 lines.
 // To announce something new: put a line at the TOP of the first slide and move the last line of each slide down,
-// so the newest is always first. Keep each line short (one breath), true, and linked to the real page.
+// so the newest is always first. For a whole batch (5 lines on one theme), add a new slide at the top and drop the
+// last slide instead, so every slide keeps a heading that fits its lines. Keep each line short (one breath), true, and linked to the real page.
 // `to` is a web address, or [shelf, n] for question n (counting from 0) of a shelf's first five questions.
 // Guide: docs/17-library-map.md, "Announce a new upload".
 
@@ -8,6 +9,16 @@ import { TOPICS } from '../explore';
 
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
+  {
+    en: 'Fresh on the tree: Physics done, Chemistry begins', hi: 'पेड़ पर ताज़ा: भौतिकी पूरी, रसायन शुरू',
+    lines: [
+      { en: 'Physics, the full story: all 50 topics, 150 pages, now open', hi: 'भौतिकी की पूरी कहानी: सभी 50 टॉपिक, 150 पन्ने, अब खुले', to: '/library/map/physics/' },
+      { en: 'How do we hear black holes collide? Gravitational waves and LIGO-India', hi: 'ब्लैक होलों की टक्कर हम कैसे सुनते हैं? गुरुत्वीय तरंगें और LIGO-इंडिया', to: '/library/map/physics/pps-10-02-gravitational-waves-hearing-the-ripples-of/' },
+      { en: 'The strange rules of the very small: quantum mechanics from 1900 to 2025', hi: 'अति सूक्ष्म संसार के अनोखे नियम: 1900 से 2025 तक क्वांटम यांत्रिकी', to: '/library/map/physics/pps-09-01-foundations-of-quantum-mechanics-the-strange/' },
+      { en: 'Chemistry opens: how a drop of ink became chromatography', hi: 'रसायन खुला: स्याही की एक बूँद क्रोमैटोग्राफ़ी कैसे बनी', to: '/library/map/chemistry/che-01-01-chromatography-separating-mixtures-one-molecule/' },
+      { en: "Proteins, and G. N. Ramachandran's plot that checks them all", hi: 'प्रोटीन, और जी. एन. रामचंद्रन का प्लॉट जो सबको जाँचता है', to: '/library/map/chemistry/che-02-04-protein-chemistry-the-molecules-that-do-life-s/' },
+    ],
+  },
   {
     en: 'The whole tree, planted', hi: 'पूरा पेड़ लग गया',
     lines: [
@@ -56,16 +67,6 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
       { en: 'How does the internet reach the phone in your hand?', hi: 'इंटरनेट आपके हाथ के फ़ोन तक कैसे पहुँचता है?', to: ['technology', 5] },
       { en: 'Is space really empty? Not quite', hi: 'क्या अंतरिक्ष सच में ख़ाली है? पूरी तरह नहीं', to: '/library/the-universe/is-space-really-empty/' },
       { en: 'Where did the atoms in your body come from?', hi: 'आपके शरीर के परमाणु कहाँ से आए?', to: '/library/the-universe/where-did-your-atoms-come-from/' },
-    ],
-  },
-  {
-    en: 'Big questions, small pages', hi: 'बड़े सवाल, छोटे पन्ने',
-    lines: [
-      { en: 'Why do we cry for people who do not exist?', hi: 'हम उन लोगों के लिए क्यों रोते हैं जो असल में हैं ही नहीं?', to: ['movies', 6] },
-      { en: 'What happens in your brain when you read?', hi: 'पढ़ते समय आपके दिमाग़ में क्या होता है?', to: ['books', 7] },
-      { en: 'Why does a song get stuck in your head?', hi: 'कोई गाना दिमाग़ में अटक क्यों जाता है?', to: ['music', 5] },
-      { en: 'Why do fans feel a win in their own body?', hi: 'जीत की ख़ुशी दर्शक अपने शरीर में क्यों महसूस करते हैं?', to: ['sports-and-games', 5] },
-      { en: 'Why does gardening make people calmer?', hi: 'बागवानी से लोग शांत क्यों हो जाते हैं?', to: ['gardening', 5] },
     ],
   },
 ];

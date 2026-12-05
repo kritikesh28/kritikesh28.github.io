@@ -37,7 +37,7 @@ The whole tree is at `/library/map/`. The six older trees of long reads (AI & ML
 
 **A new shelf goes live** (a new Encyclopedic Index or course). Add one line to `PLACE` in `src/library-map.ts` with its discipline code and branch code (find codes on `/library/map/<discipline>/`). It then appears in the menu, the sidebar, the tree, the discipline page and the shelf cards. If it has no line drawing yet, add one to `ShelfMotif.astro`.
 
-**Announce a new upload.** Edit `src/data/fresh.ts`: add the line at the top of the first slide and move the last line of each slide down one slide, so there are always 6 slides of 5 lines. Lines can point to a web address or to `[shelf, n]`, question n of a shelf (counted from 0).
+**Announce a new upload.** Edit `src/data/fresh.ts`: add the line at the top of the first slide and move the last line of each slide down one slide, so there are always 6 slides of 5 lines. For a whole batch on one theme, add a new slide at the top and drop the last slide instead (see docs/21, "Announce on the home page"). New courses go in `src/data/courses.ts`. Lines can point to a web address or to `[shelf, n]`, question n of a shelf (counted from 0).
 
 **Add curious questions.** Add lines to `src/data/questions/bank.en.txt` as `Topic | Question | Answer`. Answers must be complete, true and checked. The card shows each question once before any repeats (the order is remembered in the reader's browser). Hindi questions are in `src/data/curious-questions.hi.ts`.
 

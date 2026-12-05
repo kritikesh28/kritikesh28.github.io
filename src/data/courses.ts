@@ -1,0 +1,48 @@
+// "Newly added courses": the course cards in the Read deeper band at the bottom of the home page, NEWEST FIRST.
+// A course is a run of full stories you can read start to finish: a whole discipline of the Library tree, or a short course.
+// To add one, put it at the TOP of the list. For a tree discipline give `field` (e.g. 'CHE') and the page counts are
+// filled in from src/data/tree/ automatically; `growing: true` shows "more chapters coming" until it is complete.
+// Guide: docs/21-full-stories.md (part 6, "Announce on the home page").
+import { treeStats } from '../tree-stories';
+import { fieldSlug } from '../library-map';
+
+type Course = { field?: string; href?: string; growing?: boolean; k: [string, string]; title: [string, string]; text: [string, string] };
+
+export const NEW_COURSES: Course[] = [
+  {
+    field: 'CHE', growing: true,
+    k: ['New course · Chemistry', 'नया कोर्स · रसायन'],
+    title: ['Chemistry, the full story', 'रसायन की पूरी कहानी'],
+    text: ['From a drop of ink to protein machines: analytical chemistry and the chemistry of life so far.', 'स्याही की एक बूँद से प्रोटीन मशीनों तक: अब तक विश्लेषणात्मक रसायन और जीवन का रसायन।'],
+  },
+  {
+    field: 'PPS',
+    k: ['New course · Physics', 'नया कोर्स · भौतिकी'],
+    title: ['Physics, the full story', 'भौतिकी की पूरी कहानी'],
+    text: ['Sound, atoms, motion, light, quanta, relativity and heat, from the first ideas to 2025.', 'ध्वनि, परमाणु, गति, प्रकाश, क्वांटा, आपेक्षिकता और ऊष्मा, पहले विचारों से 2025 तक।'],
+  },
+  {
+    field: 'ASC',
+    k: ['Course · Astronomy & Cosmos', 'कोर्स · खगोल और ब्रह्मांड'],
+    title: ['Astronomy and the cosmos, the full story', 'खगोल और ब्रह्मांड की पूरी कहानी'],
+    text: ['Stars, planets, galaxies and the instruments that see them, with India\'s missions along the way.', 'तारे, ग्रह, आकाशगंगाएँ और उन्हें देखने वाले उपकरण, रास्ते में भारत के मिशनों के साथ।'],
+  },
+  {
+    href: '/library/the-universe/',
+    k: ['Short course · Astronomy', 'छोटा कोर्स · खगोल विज्ञान'],
+    title: ['The Universe: from the first second to you', 'ब्रह्मांड: पहले पल से आप तक'],
+    text: ['Twelve short steps, from the Big Bang to the atoms in your body.', 'बिग बैंग से आपके शरीर के परमाणुओं तक, बारह छोटे कदम।'],
+  },
+];
+
+/** The cards for one language, with links and live counts */
+export const getCourses = (lang: string) => {
+  const i = lang === 'hi' ? 1 : 0;
+  return NEW_COURSES.map((c) => {
+    const st = c.field ? treeStats(c.field) : undefined;
+    const count = st
+      ? i ? `${st.stories} टॉपिक · ${st.pages} पन्ने${c.growing ? ' · और अध्याय आ रहे हैं' : ''}` : `${st.stories} topics · ${st.pages} pages${c.growing ? ' · more chapters coming' : ''}`
+      : undefined;
+    return { href: c.field ? `/library/map/${fieldSlug(c.field)}/` : c.href!, k: c.k[i], title: c.title[i], text: c.text[i], count };
+  });
+};

@@ -71,6 +71,10 @@ Each topic of the tree (a code like `ASC.01.01`) gets one full story, written in
 - **Pages** `/library/map/<discipline>/<code>-<slug>/` and `/2/`, `/3/` … The discipline page shows "Read the full story" under each written topic and a count pill at the top; the story's right rail lists the branch, with unwritten topics marked "coming".
 - **Code** `src/tree-stories.ts`, `src/components/library/TreeStoryPage.astro`, route `src/pages/[...lang]/library/map/[field]/[...page].astro`.
 
+**Announce on the home page (his rule, 5 Dec 2026: do it with every batch from now on).**
+- *Just hatched* (top of the home page): `src/data/fresh.ts`. For a batch, add a new slide of 5 lines at the top (newest first) and drop the last slide, so there are always 6 slides; for a single item, add one line at the top of the first slide as in docs/17.
+- *Newly added courses* (Read deeper band at the bottom): `src/data/courses.ts`, newest first. A tree discipline is a course: give its `field` and the topic and page counts fill in by themselves; `growing: true` adds "more chapters coming" until the discipline is complete. Add a new card when a new discipline starts, and remove `growing` when it ends.
+
 | Discipline | Stories live |
 | --- | --- |
 | Astronomy & Cosmos (ASC) | ASC.01 Astronomy: all 5 topics (ASC.01.01 to ASC.01.05, 15 pages), English and Hindi 5 Dec 2026; ASC.02 Astrophysics: all 6 topics (ASC.02.01 to ASC.02.06, 18 pages), English and Hindi 5 Dec 2026; ASC.03 Cosmology: all 6 topics (ASC.03.01 to ASC.03.06, 18 pages), English and Hindi 5 Dec 2026; ASC.04 Planetary science: all 4 topics (ASC.04.01 to ASC.04.04, 12 pages), English and Hindi 5 Dec 2026; ASC.05 Space science and exploration: all 5 topics (ASC.05.01 to ASC.05.05, 15 pages), English and Hindi 5 Dec 2026; ASC.06 Theoretical and computational astrophysics: all 4 topics (ASC.06.01 to ASC.06.04, 12 pages), English and Hindi 5 Dec 2026 (ASC complete) |
