@@ -10,10 +10,10 @@ type Course = { field?: string; href?: string; growing?: boolean; k: [string, st
 
 export const NEW_COURSES: Course[] = [
   {
-    field: 'AMS', growing: true,
+    field: 'AMS',
     k: ['New course · Anatomy', 'नया कोर्स · शरीर-रचना'],
     title: ['Anatomy and structure, the full story', 'शरीर-रचना और संरचना की पूरी कहानी'],
-    text: ['From a bat\'s wing and a whale\'s flipper to tissues, organs and the shapes of proteins: comparative anatomy, histology, human anatomy, development and structural biology so far, the last branch growing.', 'चमगादड़ के पंख और व्हेल के फ़्लिपर से ऊतकों, अंगों और प्रोटीन के आकार तक: अब तक तुलनात्मक शरीर-रचना, ऊतक विज्ञान, मानव शरीर-रचना, भ्रूणीय विकास और संरचनात्मक जीवविज्ञान, आख़िरी शाखा बढ़ रही है।'],
+    text: ['From a bat\'s wing and a whale\'s flipper to tissues, organs and the shapes of proteins: all 5 branches, 25 full stories.', 'चमगादड़ के पंख और व्हेल के फ़्लिपर से ऊतकों, अंगों और प्रोटीन के आकार तक: सभी 5 शाखाएँ, 25 पूरी कहानियाँ।'],
   },
   {
     field: 'BIO',

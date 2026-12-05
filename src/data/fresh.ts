@@ -10,7 +10,17 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Biology done, Anatomy next', hi: 'पेड़ पर ताज़ा: जीव विज्ञान पूरा, अब शरीर-रचना',
+    en: 'Fresh on the tree: Anatomy done, Health next', hi: 'पेड़ पर ताज़ा: शरीर-रचना पूरी, अब स्वास्थ्य और चिकित्सा',
+    lines: [
+      { en: 'Sickle cells, prions and a folding funnel: how proteins find their shape', hi: 'सिकल कोशिकाएँ, प्रायन और वलन कीप: प्रोटीन अपना आकार कैसे पाते हैं', to: '/library/map/anatomy/ams-05-04-protein-structure-and-folding-from-a-string-to-a/' },
+      { en: 'Photo 51, Dorothy Hodgkin and Ramachandran: reading atoms from X-ray spots', hi: 'फ़ोटो 51, डोरोथी हॉजकिन और रामचंद्रन: एक्स-रे धब्बों से परमाणु पढ़ना', to: '/library/map/anatomy/ams-05-05-x-ray-crystallography-reading-atoms-from-spots/' },
+      { en: "A bat's wing and a whale's flipper: one body plan, many designs", hi: 'चमगादड़ का पंख और व्हेल का फ़्लिपर: एक शरीर-योजना, अनेक रूप', to: '/library/map/anatomy/ams-01-01-comparative-organ-systems-one-body-plan-many/' },
+      { en: 'The heart and its pipelines: chambers, valves and coronary arteries', hi: 'दिल और उसकी पाइपलाइनें: कक्ष, वाल्व और कोरोनरी धमनियाँ', to: '/library/map/anatomy/ams-03-01-cardiovascular-anatomy-the-heart-and-its/' },
+      { en: 'A map of the nervous system: cortex, cerebellum and spinal cord', hi: 'तंत्रिका तंत्र का नक्शा: प्रांतस्था, अनुमस्तिष्क और मेरुरज्जु', to: '/library/map/anatomy/ams-03-05-neuroanatomy-the-map-of-the-nervous-system/' },
+    ],
+  },
+  {
+    en: 'Anatomy, from organs to embryos and molecules', hi: 'शरीर-रचना, अंगों से भ्रूण और अणुओं तक',
     lines: [
       { en: 'The ribosome, the spliceosome and AlphaFold: machines inside the cell', hi: 'राइबोसोम, स्प्लाइसोसोम और अल्फ़ाफ़ोल्ड: कोशिका के भीतर की मशीनें', to: '/library/map/anatomy/ams-05-01-biomolecular-complexes-the-machines-inside-the/' },
       { en: 'Frozen in glassy ice: how cryo-EM pictured the coronavirus spike', hi: 'काँच जैसी बर्फ़ में जमे अणु: क्रायो-ईएम ने कोरोना स्पाइक कैसे देखा', to: '/library/map/anatomy/ams-05-02-cryo-electron-microscopy-photographing-frozen/' },
@@ -57,16 +67,6 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
       { en: 'From Accounting to Veterinary science: find your branch', hi: 'हिसाब-किताब से पशु चिकित्सा तक: अपनी शाखा ढूँढिए', to: '/library/#disciplines' },
       { en: 'Astronomy: follow the Universe from its first second, in 12 steps', hi: 'खगोल: ब्रह्मांड को उसके पहले पल से, 12 कदमों में', to: '/library/the-universe/' },
       { en: 'Where AI, climate and consciousness meet across subjects', hi: 'जहाँ AI, जलवायु और चेतना कई विषयों में मिलते हैं', to: '/library/map/#links' },
-    ],
-  },
-  {
-    en: 'Stories and sound', hi: 'कहानियाँ और सुर',
-    lines: [
-      { en: 'Did audiences really run from a train on screen?', hi: 'क्या लोग सच में पर्दे की ट्रेन से डरकर भागे थे?', to: ['movies', 1] },
-      { en: 'Why did India write its books on palm leaves?', hi: 'भारत ने अपनी किताबें ताड़ के पत्तों पर क्यों लिखीं?', to: ['books', 2] },
-      { en: 'Why does a raga change with the time of day?', hi: 'राग दिन के समय के साथ क्यों बदलता है?', to: ['music', 2] },
-      { en: 'Why does a sitar buzz, and why do we love it?', hi: 'सितार भनभनाता क्यों है, और हमें अच्छा क्यों लगता है?', to: ['musical-instruments', 4] },
-      { en: 'Why were silent films never silent?', hi: 'मूक फ़िल्में कभी मूक क्यों नहीं थीं?', to: ['movies', 4] },
     ],
   },
 ];
