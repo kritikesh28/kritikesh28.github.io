@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Biology done, Anatomy next', hi: 'पेड़ पर ताज़ा: जीव विज्ञान पूरा, अब शरीर-रचना',
     lines: [
+      { en: 'The ribosome, the spliceosome and AlphaFold: machines inside the cell', hi: 'राइबोसोम, स्प्लाइसोसोम और अल्फ़ाफ़ोल्ड: कोशिका के भीतर की मशीनें', to: '/library/map/anatomy/ams-05-01-biomolecular-complexes-the-machines-inside-the/' },
+      { en: 'Frozen in glassy ice: how cryo-EM pictured the coronavirus spike', hi: 'काँच जैसी बर्फ़ में जमे अणु: क्रायो-ईएम ने कोरोना स्पाइक कैसे देखा', to: '/library/map/anatomy/ams-05-02-cryo-electron-microscopy-photographing-frozen/' },
       { en: 'Why the heart beats at day 22 but lungs finish last: how organs are built', hi: 'दिल 22वें दिन धड़कता है पर फेफड़े सबसे बाद में तैयार: अंग कैसे बनते हैं', to: '/library/map/anatomy/ams-04-03-organogenesis-how-organs-are-built/' },
       { en: 'Frogs, Dolly and four genes: how a cell decides what to become, and turns back', hi: 'मेंढक, डॉली और चार जीन: कोशिका क्या बनेगी, और कैसे लौटती है', to: '/library/map/anatomy/ams-04-04-tissue-differentiation-how-a-cell-decides-what/' },
       { en: 'Flies with legs on their heads and one-eyed lambs: how embryos find head and tail', hi: 'सिर पर टाँगों वाली मक्खियाँ और एक आँख वाले मेमने: भ्रूण सिर और पूँछ कैसे पहचानता है', to: '/library/map/anatomy/ams-04-01-body-axes-and-pattern-formation-head-tail-back/' },
-      { en: 'Why folic acid before pregnancy prevents spina bifida: how the embryo folds', hi: 'गर्भ से पहले फ़ोलिक अम्ल स्पाइना बिफ़िडा क्यों रोकता है: भ्रूण कैसे मुड़ता है', to: '/library/map/anatomy/ams-04-02-embryonic-folding-from-flat-disc-to-body-tube/' },
-      { en: "R\u00f6ntgen's X-ray, India's ultrasound law and how MRI sees the brain", hi: 'रंटजन का एक्स-रे, भारत का अल्ट्रासाउंड क़ानून और MRI मस्तिष्क कैसे देखता है', to: '/library/map/anatomy/ams-03-07-surface-and-radiological-anatomy-seeing-inside/' },
     ],
   },
   {
