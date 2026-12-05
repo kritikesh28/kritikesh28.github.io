@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Physics done, Chemistry growing', hi: 'पेड़ पर ताज़ा: भौतिकी पूरी, रसायन बढ़ रहा',
     lines: [
+      { en: 'Green chemistry: how ibuprofen went from six steps to three and wasted less', hi: 'हरित रसायन: आइबुप्रोफ़ेन छह कदमों से तीन पर कैसे आया और कम कचरा बना', to: '/library/map/chemistry/che-04-01-atom-economy-and-process-design-chemistry-that/' },
       { en: 'Chemistry inside a computer: from MANIAC to AI-made materials', hi: 'कंप्यूटर के भीतर रसायन: MANIAC से AI-निर्मित पदार्थों तक', to: '/library/map/chemistry/che-03-01-atomistic-simulation-chemistry-inside-a-computer/' },
       { en: 'Quantum chemistry: why two hydrogens bond and two heliums do not', hi: 'क्वांटम रसायन: दो हाइड्रोजन जुड़ते हैं, दो हीलियम क्यों नहीं', to: '/library/map/chemistry/che-03-04-quantum-chemistry-explaining-the-chemical-bond/' },
       { en: 'Physics, the full story: all 50 topics, 150 pages, now open', hi: 'भौतिकी की पूरी कहानी: सभी 50 टॉपिक, 150 पन्ने, अब खुले', to: '/library/map/physics/' },
       { en: 'Chemistry opens: how a drop of ink became chromatography', hi: 'रसायन खुला: स्याही की एक बूँद क्रोमैटोग्राफ़ी कैसे बनी', to: '/library/map/chemistry/che-01-01-chromatography-separating-mixtures-one-molecule/' },
-      { en: "Proteins, and G. N. Ramachandran's plot that checks them all", hi: 'प्रोटीन, और जी. एन. रामचंद्रन का प्लॉट जो सबको जाँचता है', to: '/library/map/chemistry/che-02-04-protein-chemistry-the-molecules-that-do-life-s/' },
     ],
   },
   {
