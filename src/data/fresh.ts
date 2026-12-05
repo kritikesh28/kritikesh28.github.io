@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Maths done, Biology next', hi: 'पेड़ पर ताज़ा: गणित पूरा, अब जीवविज्ञान',
     lines: [
+      { en: 'Frog legs, brain waves and REM sleep: recording the living brain', hi: 'मेंढक की टाँगें, मस्तिष्क तरंगें और REM नींद: जीवित मस्तिष्क को दर्ज करना', to: '/library/map/biology/bio-11-05-neurophysiology-the-living-brain-at-work/' },
+      { en: 'Stress, oxytocin and the body clock: where the brain meets hormones', hi: 'तनाव, ऑक्सीटोसिन और शरीर की घड़ी: जहाँ मस्तिष्क हॉर्मोनों से मिलता है', to: '/library/map/biology/bio-11-04-neuroendocrinology-where-the-brain-meets/' },
       { en: "Loewi's dream, krait venom and caffeine: the brain's chemical messengers", hi: 'लेवी का सपना, करैत का विष और कैफ़ीन: मस्तिष्क के रासायनिक संदेशवाहक', to: '/library/map/biology/bio-11-03-neurochemistry-the-brain-s-chemical-messengers/' },
       { en: "Knee-jerks, place cells and a fly's whole brain: how neurons work together", hi: 'घुटने का झटका, स्थान कोशिकाएँ और मक्खी का पूरा मस्तिष्क: न्यूरॉन मिलकर कैसे काम करते हैं', to: '/library/map/biology/bio-11-02-neural-circuits-how-neurons-work-together/' },
       { en: 'Petunias, worms and mRNA vaccines: the surprising life of RNA', hi: 'पेटूनिया, कृमि और mRNA टीके: RNA का अनोखा जीवन', to: '/library/map/biology/bio-10-05-rna-biology-the-molecule-that-does-everything/' },
-      { en: 'Gels, PCR and Genome India: how labs see, copy and read DNA', hi: 'जेल, PCR और जीनोम इंडिया: प्रयोगशालाएँ DNA को कैसे देखती, नक़ल करतीं और पढ़ती हैं', to: '/library/map/biology/bio-10-04-molecular-techniques-seeing-copying-and-reading/' },
-      { en: 'From insulin bacteria to Bt cotton: how gene cloning changed India', hi: 'इंसुलिन बनाते जीवाणुओं से बीटी कपास तक: जीन क्लोनिंग ने भारत को कैसे बदला', to: '/library/map/biology/bio-10-03-molecular-cloning-and-recombinant-dna-cutting/' },
     ],
   },
   {
