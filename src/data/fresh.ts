@@ -10,7 +10,17 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Maths done, Biology next', hi: 'पेड़ पर ताज़ा: गणित पूरा, अब जीवविज्ञान',
+    en: 'Fresh on the tree: Biology done, Anatomy next', hi: 'पेड़ पर ताज़ा: जीव विज्ञान पूरा, अब शरीर-रचना',
+    lines: [
+      { en: 'Vultures, bustards and the Birdman of India: the science of birds', hi: 'गिद्ध, गोडावण और भारत के बर्डमैन: पक्षियों का विज्ञान', to: '/library/map/biology/bio-14-06-ornithology-the-science-of-birds/' },
+      { en: 'Tigers, Gir lions and the susu of the Ganga: the science of mammals', hi: 'बाघ, गिर के शेर और गंगा की सूंस: स्तनधारियों का विज्ञान', to: '/library/map/biology/bio-14-05-mammalogy-the-science-of-mammals/' },
+      { en: 'Mahseer, karimeen and the carp that changed fish farming: the science of fish', hi: 'महसीर, करिमीन और मछली पालन बदलने वाली कार्प: मछलियों का विज्ञान', to: '/library/map/biology/bio-14-04-ichthyology-the-science-of-fish/' },
+      { en: "Mendel's peas to the human genome: Biology's 83 full stories begin here", hi: 'मेंडल की मटर से मानव जीनोम तक: जीव विज्ञान की 83 पूरी कहानियाँ यहीं से', to: '/library/map/biology/bio-07-01-classical-and-mendelian-genetics-the-rules-of/' },
+      { en: 'How every living cell captures and spends energy: where Biology starts', hi: 'हर जीवित कोशिका ऊर्जा कैसे पकड़ती और ख़र्च करती है: जीव विज्ञान की शुरुआत', to: '/library/map/biology/bio-01-01-bioenergetics-how-living-things-capture-and/' },
+    ],
+  },
+  {
+    en: 'Biology, from plants to animals', hi: 'जीव विज्ञान, पौधों से जंतुओं तक',
     lines: [
       { en: "Gharials, olive ridleys and the purple frog: India's reptiles and amphibians", hi: 'घड़ियाल, ऑलिव रिडले और बैंगनी मेंढक: भारत के सरीसृप और उभयचर', to: '/library/map/biology/bio-14-03-herpetology-reptiles-and-amphibians/' },
       { en: 'Bee dances, dholes and paper wasps: why animals do what they do', hi: 'मधुमक्खी का नृत्य, ढोल और काग़ज़ी ततैये: जंतु जैसा करते हैं वैसा क्यों करते हैं', to: '/library/map/biology/bio-14-01-animal-behaviour-why-animals-do-what-they-do/' },
@@ -57,16 +67,6 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
       { en: 'Why does a raga change with the time of day?', hi: 'राग दिन के समय के साथ क्यों बदलता है?', to: ['music', 2] },
       { en: 'Why does a sitar buzz, and why do we love it?', hi: 'सितार भनभनाता क्यों है, और हमें अच्छा क्यों लगता है?', to: ['musical-instruments', 4] },
       { en: 'Why were silent films never silent?', hi: 'मूक फ़िल्में कभी मूक क्यों नहीं थीं?', to: ['movies', 4] },
-    ],
-  },
-  {
-    en: 'Living well', hi: 'अच्छा जीना',
-    lines: [
-      { en: 'How did the chilli reach India from America?', hi: 'मिर्च अमेरिका से भारत कैसे पहुँची?', to: ['cooking', 2] },
-      { en: 'How does a seed know which way is up?', hi: 'बीज को कैसे पता चलता है कि ऊपर किधर है?', to: ['gardening', 1] },
-      { en: 'How did chess travel from India to the whole world?', hi: 'शतरंज भारत से पूरी दुनिया में कैसे पहुँचा?', to: ['sports-and-games', 2] },
-      { en: "Why does grandma's food taste better? Science has an answer", hi: 'दादी के हाथ का खाना ज़्यादा स्वादिष्ट क्यों लगता है?', to: ['cooking', 5] },
-      { en: 'Can you grow real food on a balcony?', hi: 'क्या बालकनी में असली खाना उगाया जा सकता है?', to: ['gardening', 4] },
     ],
   },
 ];
