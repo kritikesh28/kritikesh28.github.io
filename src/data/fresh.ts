@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Maths done, Biology next', hi: 'पेड़ पर ताज़ा: गणित पूरा, अब जीवविज्ञान',
     lines: [
+      { en: 'The Indian scientist who co-discovered ATP, the energy coin of every cell', hi: 'वह भारतीय वैज्ञानिक जिन्होंने हर कोशिका के ऊर्जा-सिक्के ATP की खोज में हिस्सा लिया', to: '/library/map/biology/bio-01-01-bioenergetics-how-living-things-capture-and/' },
+      { en: 'Why ghee is solid but mustard oil flows: the biochemistry of fats', hi: 'घी जमा क्यों रहता है पर सरसों का तेल बहता क्यों है: वसा का जैव-रसायन', to: '/library/map/biology/bio-01-03-lipid-biochemistry-fats-oils-and-the-walls-of/' },
       { en: 'A British scientist chasing the monsoon helped found time-series forecasting', hi: 'मानसून के पीछे लगे एक ब्रिटिश वैज्ञानिक ने समय-शृंखला पूर्वानुमान की नींव रखी', to: '/library/map/mathematics/fms-08-09-time-series-analysis-understanding-data-that/' },
       { en: 'How a few thousand households can speak for 140 crore people', hi: 'कुछ हज़ार घर 140 करोड़ लोगों की बात कैसे कह सकते हैं', to: '/library/map/mathematics/fms-08-08-survey-sampling-how-a-few-thousand-can-speak-for/' },
       { en: 'Trees, forests and neural networks: how computers learn to predict', hi: 'वृक्ष, वन और न्यूरल नेटवर्क: कंप्यूटर भविष्यवाणी करना कैसे सीखते हैं', to: '/library/map/mathematics/fms-08-07-statistical-learning-teaching-computers-to/' },
-      { en: 'A lady, eight cups of tea and the birth of experimental design', hi: 'एक महिला, चाय के आठ प्याले और प्रयोग-अभिकल्पना का जन्म', to: '/library/map/mathematics/fms-08-03-experimental-design-planning-experiments-that/' },
-      { en: 'A game of solitaire that became the Monte Carlo method', hi: 'ताश का एक खेल जो मोंटे कार्लो विधि बन गया', to: '/library/map/mathematics/fms-07-05-simulation-and-stochastic-systems-computing-with/' },
     ],
   },
   {
