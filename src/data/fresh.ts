@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Maths done, Biology next', hi: 'पेड़ पर ताज़ा: गणित पूरा, अब जीवविज्ञान',
     lines: [
+      { en: 'Insulin, iodised salt and 101 million Indians: how hormones run the body', hi: 'इंसुलिन, आयोडीन युक्त नमक और 10.1 करोड़ भारतीय: हॉर्मोन शरीर कैसे चलाते हैं', to: '/library/map/biology/bio-12-02-endocrine-physiology-the-body-s-chemical-post/' },
+      { en: "Harvey's loop to India's heart burden: how the heart pumps", hi: 'हार्वे के चक्र से भारत के हृदय रोग बोझ तक: हृदय कैसे पंप करता है', to: '/library/map/biology/bio-12-01-cardiovascular-physiology-the-heart-and-its/' },
       { en: 'Frog legs, brain waves and REM sleep: recording the living brain', hi: 'मेंढक की टाँगें, मस्तिष्क तरंगें और REM नींद: जीवित मस्तिष्क को दर्ज करना', to: '/library/map/biology/bio-11-05-neurophysiology-the-living-brain-at-work/' },
       { en: 'Stress, oxytocin and the body clock: where the brain meets hormones', hi: 'तनाव, ऑक्सीटोसिन और शरीर की घड़ी: जहाँ मस्तिष्क हॉर्मोनों से मिलता है', to: '/library/map/biology/bio-11-04-neuroendocrinology-where-the-brain-meets/' },
       { en: "Loewi's dream, krait venom and caffeine: the brain's chemical messengers", hi: 'लेवी का सपना, करैत का विष और कैफ़ीन: मस्तिष्क के रासायनिक संदेशवाहक', to: '/library/map/biology/bio-11-03-neurochemistry-the-brain-s-chemical-messengers/' },
-      { en: "Knee-jerks, place cells and a fly's whole brain: how neurons work together", hi: 'घुटने का झटका, स्थान कोशिकाएँ और मक्खी का पूरा मस्तिष्क: न्यूरॉन मिलकर कैसे काम करते हैं', to: '/library/map/biology/bio-11-02-neural-circuits-how-neurons-work-together/' },
-      { en: 'Petunias, worms and mRNA vaccines: the surprising life of RNA', hi: 'पेटूनिया, कृमि और mRNA टीके: RNA का अनोखा जीवन', to: '/library/map/biology/bio-10-05-rna-biology-the-molecule-that-does-everything/' },
     ],
   },
   {
