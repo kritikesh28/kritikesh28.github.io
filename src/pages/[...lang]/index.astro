@@ -38,7 +38,8 @@ const T = pick({
     meText: 'A geographer and educator from Rawatbhata, Rajasthan, now learning applied AI. I have spent years preparing for exams and teaching others, and this site is everything I wish I had found along the way.',
     meChips: ['B.Sc. (Hons.) Geology, Delhi University', 'M.Sc. Geography', 'UGC-NET Geography', 'Applied AI, IIIT Bangalore'],
     meStory: 'Read my story →', meAbout: 'More about me',
-    tl: [['2018', 'Started preparing for UPSC and RAS, and tutoring students'], ['2021', 'Finished B.Sc. (Hons.) Geology at Hansraj College'], ['2025', 'Field research on poverty among the Bhil tribes'], ['2026', 'Applied AI at IIIT Bangalore, and Curious Sparoows']],
+    tl: [['2018', 'Started B.Sc. (Hons.) Geology at Hansraj College, Delhi'], ['2018', 'Began preparing for UPSC and RAS, and tutoring students'], ['2021', 'Finished B.Sc. (Hons.) Geology'], ['2021', 'First UPSC and RAS Prelims attempts'], ['2022', 'UPSC Prelims, second attempt'], ['2023', 'Began M.Sc. Geography at IGNOU; RAS Prelims again'], ['2024', 'Cleared CUET PG and PTET'], ['2025', 'Field research on poverty among the Bhil tribes of southern Rajasthan'], ['Jul 2026', 'Started Applied AI and Agentic AI at IIIT Bangalore'], ['Oct 2026', 'Curious Sparoows went live'], ['Nov 2026', 'The site in Hindi too; first ML project (predictive maintenance) live'], ['Dec 2026', 'Ask Sparoows, the AI helper, joins the site']],
+    tlHint: 'Scroll the timeline',
     libEyebrow: 'The Library', libTitle: 'Every big idea begins as a small question',
     libText: 'A growing library of everything people study, told in short pages that start from zero. Ask anything, start anywhere, and leave knowing something real.',
     libStart: 'Open the Library →', libBrowse: 'See the whole tree',
@@ -62,7 +63,8 @@ const T = pick({
     meText: 'रावतभाटा, राजस्थान से भूगोलवेत्ता और एजुकेटर, अब अप्लाइड AI सीखने की राह पर। बरसों परीक्षाओं की तैयारी और दूसरों को पढ़ाने के बाद, यह साइट वह सब है जो उस सफ़र में मिल जाना चाहिए था।',
     meChips: ['बी.एससी. (ऑनर्स) भूविज्ञान, दिल्ली विश्वविद्यालय', 'एम.एससी. भूगोल', 'UGC-NET भूगोल', 'अप्लाइड AI, IIIT बैंगलोर'],
     meStory: 'मेरी कहानी पढ़िए →', meAbout: 'मेरे बारे में और',
-    tl: [['2018', 'UPSC और RAS की तैयारी, और विद्यार्थियों को पढ़ाना शुरू'], ['2021', 'हंसराज कॉलेज से बी.एससी. (ऑनर्स) भूविज्ञान पूरी'], ['2025', 'भील जनजातियों में गरीबी पर फ़ील्ड रिसर्च'], ['2026', 'IIIT बैंगलोर में अप्लाइड AI, और Curious Sparoows']],
+    tl: [['2018', 'हंसराज कॉलेज, दिल्ली में बी.एससी. (ऑनर्स) भूविज्ञान शुरू'], ['2018', 'UPSC और RAS की तैयारी, और विद्यार्थियों को पढ़ाना शुरू'], ['2021', 'बी.एससी. (ऑनर्स) भूविज्ञान पूरी'], ['2021', 'UPSC और RAS प्रारंभिक परीक्षा, पहला प्रयास'], ['2022', 'UPSC प्रारंभिक परीक्षा, दूसरा प्रयास'], ['2023', 'IGNOU से एम.एससी. भूगोल शुरू; RAS प्रारंभिक फिर से'], ['2024', 'CUET PG और PTET पास'], ['2025', 'दक्षिणी राजस्थान की भील जनजातियों में गरीबी पर फ़ील्ड रिसर्च'], ['जुलाई 2026', 'IIIT बैंगलोर में अप्लाइड AI और एजेंटिक AI शुरू'], ['अक्टूबर 2026', 'Curious Sparoows लाइव हुई'], ['नवंबर 2026', 'साइट हिंदी में भी; पहला ML प्रोजेक्ट (प्रेडिक्टिव मेंटेनेंस) लाइव'], ['दिसंबर 2026', 'AI सहायक Ask Sparoows साइट पर आया']],
+    tlHint: 'टाइमलाइन स्क्रॉल कीजिए',
     libEyebrow: 'लाइब्रेरी', libTitle: 'हर बड़ा विचार एक छोटे सवाल से शुरू होता है',
     libText: 'इंसान जो कुछ भी पढ़ता है, उसकी एक बढ़ती लाइब्रेरी, छोटे पन्नों में, बिल्कुल शुरुआत से। कुछ भी पूछिए, कहीं से भी शुरू कीजिए, और कुछ सच्चा सीखकर जाइए।',
     libStart: 'लाइब्रेरी खोलें →', libBrowse: 'पूरा पेड़ देखें',
@@ -123,9 +125,15 @@ const T = pick({
           <a class="btn ghost" href={L('/about/')}>{T.meAbout}</a>
         </p>
       </div>
-      <ol class="me-tl">
-        {T.tl.map(([y, x]) => <li><b>{y}</b><span>{x}</span></li>)}
-      </ol>
+      {/* the timeline as a small scroller: three dates at a time, scroll (wheel, swipe or the arrows) for the next ones */}
+      <div class="tl" data-tl>
+        <button type="button" class="tl-arrow up" data-tl-up aria-label={T.tlHint}>↑</button>
+        <ol class="me-tl" data-tl-list tabindex="0" aria-label={T.tlHint}>
+          {T.tl.map(([y, x]) => <li><b>{y}</b><span>{x}</span></li>)}
+        </ol>
+        <button type="button" class="tl-arrow down" data-tl-down aria-label={T.tlHint}>↓</button>
+        <p class="tl-hint" aria-hidden="true"><span class="mouse"><span class="wheel"></span></span>{T.tlHint}</p>
+      </div>
     </div>
   </section>
 
@@ -230,6 +238,33 @@ const T = pick({
   </div>
 </Base>
 
+<script>
+  import { onPage } from '../../scripts/page';
+  // the "About me" timeline scroller: fades the edge that has more to read, and the arrows step one entry up or down
+  onPage((signal) => {
+    const root = document.querySelector<HTMLElement>('[data-tl]');
+    if (!root) return;
+    const list = root.querySelector<HTMLElement>('[data-tl-list]')!;
+    const items = [...list.children] as HTMLElement[];
+    const up = root.querySelector<HTMLButtonElement>('[data-tl-up]')!;
+    const down = root.querySelector<HTMLButtonElement>('[data-tl-down]')!;
+    const row = () => items[0].offsetHeight;
+    const at = () => Math.round(list.scrollTop / row());
+    const mark = () => {
+      const top = list.scrollTop < 4, end = list.scrollTop + list.clientHeight >= list.scrollHeight - 4;
+      root.classList.toggle('at-top', top); root.classList.toggle('at-end', end);
+      up.disabled = top; down.disabled = end;
+    };
+    const go = (i: number) => list.scrollTo({ top: i * row(), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    up.addEventListener('click', () => go(at() - 1), { signal });
+    down.addEventListener('click', () => go(at() + 1), { signal });
+    list.addEventListener('keydown', (e) => { if (e.key === 'ArrowDown') { e.preventDefault(); go(at() + 1); } if (e.key === 'ArrowUp') { e.preventDefault(); go(at() - 1); } }, { signal });
+    let raf = 0;
+    list.addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(mark); }, { passive: true, signal });
+    list.scrollTop = 0; mark();
+  });
+</script>
+
 <style>
   /* the bands: one soft pastel flowing into the next, with no edge between sections (his wish, 19 Nov 2026).
      Each band starts in its own colour and melts, by its bottom, into the colour the next band starts with.
@@ -307,9 +342,28 @@ const T = pick({
   .me-chips { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
   .me-chips li { font-size: 0.82rem; padding: 0.25rem 0.7rem; border-radius: 99px; background: var(--surface); border: 1px solid color-mix(in srgb, var(--gold) 35%, var(--line)); }
   .me-links, .row-links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.2rem; }
-  .me-tl { list-style: none; margin: 0; padding: 0 0 0 1.2rem; border-left: 2px solid color-mix(in srgb, var(--gold) 45%, var(--line)); display: grid; gap: 1rem; }
-  .me-tl li { position: relative; display: grid; gap: 0.1rem; font-size: 0.92rem; line-height: 1.45; color: var(--ink-soft); }
-  .me-tl li::before { content: ''; position: absolute; left: calc(-1.2rem - 6px); top: 0.35rem; width: 10px; height: 10px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 3px var(--c); }
+  /* the timeline scroller: exactly three entries show; the list scrolls and snaps one entry at a time.
+     Top and bottom fade out, a little mouse with a rolling wheel says "scroll here", and the arrows step through it. */
+  .tl { position: relative; display: grid; justify-items: start; gap: 0.5rem; }
+  .me-tl { --row: 5.4rem; list-style: none; margin: 0; padding: 0 0 0 1.4rem; height: calc(var(--row) * 3); width: 100%; overflow-y: auto; scroll-snap-type: y mandatory; overscroll-behavior: contain; scrollbar-width: none;
+    border-left: 2px solid color-mix(in srgb, var(--gold) 45%, var(--line)); display: grid; grid-auto-rows: var(--row);
+    mask-image: linear-gradient(180deg, transparent 0, #000 12%, #000 80%, transparent 100%); outline: none; }
+  .tl.at-top .me-tl { mask-image: linear-gradient(180deg, #000 0, #000 80%, transparent 100%); }
+  .tl.at-end .me-tl { mask-image: linear-gradient(180deg, transparent 0, #000 12%, #000 100%); }
+  .me-tl::-webkit-scrollbar { display: none; }
+  .me-tl:focus-visible { box-shadow: 0 0 0 2px var(--gold); border-radius: 8px; }
+  .me-tl li { position: relative; display: grid; align-content: center; gap: 0.15rem; scroll-snap-align: start; font-size: 0.93rem; line-height: 1.45; color: var(--ink-soft); }
+  .me-tl li:hover b { color: #b07e55; }
+  .me-tl li::before { content: ''; position: absolute; left: calc(-1.4rem - 6px); top: 50%; margin-top: -5px; width: 10px; height: 10px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 3px var(--c); transition: transform 0.3s; }
+  .me-tl li:hover::before { transform: scale(1.5); }
+  .tl-arrow { width: 30px; height: 30px; margin-left: calc(-15px + 1px); border-radius: 50%; border: 1px solid color-mix(in srgb, var(--gold) 55%, var(--line)); background: var(--surface); color: var(--ink); cursor: pointer; font-size: 0.9rem; line-height: 1; transition: background 0.2s, transform 0.2s; }
+  .tl-arrow:hover { background: color-mix(in srgb, var(--gold) 25%, var(--surface)); transform: scale(1.08); }
+  .tl-arrow:disabled { opacity: 0.3; cursor: default; transform: none; }
+  .tl-hint { display: flex; align-items: center; gap: 0.5rem; margin: 0.2rem 0 0; font-size: 0.76rem; letter-spacing: 0.14em; text-transform: uppercase; color: #b07e55; }
+  :global(html[lang='hi']) .tl-hint { letter-spacing: 0.02em; font-size: 0.85rem; }
+  .mouse { position: relative; width: 16px; height: 24px; border: 1.5px solid currentColor; border-radius: 9px; }
+  .wheel { position: absolute; left: 50%; top: 4px; width: 2px; height: 5px; margin-left: -1px; border-radius: 2px; background: currentColor; animation: tl-roll 1.6s ease-in-out infinite; }
+  @keyframes tl-roll { 0% { opacity: 0; transform: translateY(-2px); } 40% { opacity: 1; } 100% { opacity: 0; transform: translateY(8px); } }
   .me-tl b { font-family: var(--font-serif); font-size: 1.05rem; color: var(--ink); }
 
   .lib { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 2.5rem; align-items: center; }
@@ -342,12 +396,12 @@ const T = pick({
   .course .k { letter-spacing: 0.12em; text-transform: uppercase; color: #e8c584; }
   .course .go { margin-top: auto; padding-top: 0.6rem; font-weight: 600; color: #f2d7a6; }
 
-  @media (max-width: 1080px) { .me { grid-template-columns: 180px minmax(0, 1fr); } .me-photo { width: 180px; height: 180px; } .me-tl { grid-column: 1 / -1; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); border-left: 0; padding-left: 0; } .me-tl li::before { display: none; } }
+  @media (max-width: 1080px) { .me { grid-template-columns: 180px minmax(0, 1fr); } .me-photo { width: 180px; height: 180px; } .tl { grid-column: 1 / -1; max-width: 34rem; } }
   @media (max-width: 860px) {
     .split, .lib, .exam, .ai { grid-template-columns: minmax(0, 1fr); }
     .me { grid-template-columns: minmax(0, 1fr); gap: 1.4rem; text-align: left; }
     .me-photo { width: 140px; height: 140px; }
   }
   @media (max-width: 480px) { .subj ul { grid-template-columns: minmax(0, 1fr); } }
-  @media (prefers-reduced-motion: reduce) { .me-ring { animation: none; } }
+  @media (prefers-reduced-motion: reduce) { .me-ring, .wheel { animation: none; } .me-tl { scroll-behavior: auto; } }
 </style>
