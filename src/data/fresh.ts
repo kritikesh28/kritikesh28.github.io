@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Maths done, Biology next', hi: 'पेड़ पर ताज़ा: गणित पूरा, अब जीवविज्ञान',
     lines: [
+      { en: "How cholera jams a cell's switch: the story of cell signalling", hi: 'हैज़ा कोशिका का स्विच कैसे अटका देता है: कोशिका संकेतन की कहानी', to: '/library/map/biology/bio-03-04-cell-signalling-how-cells-talk-and-listen/' },
+      { en: "The cell's postal service: address labels, parcels and Nobel-winning zips", hi: 'कोशिका की डाक सेवा: पते के लेबल, पार्सल और नोबेल जीतने वाली ज़िपें', to: '/library/map/biology/bio-03-06-intracellular-transport-the-cell-s-postal/' },
       { en: 'Elephants carry about 20 copies of a cancer-guarding gene: the cell cycle explained', hi: 'हाथियों में कैंसर से बचाने वाले जीन की लगभग 20 प्रतियाँ: कोशिका चक्र की कहानी', to: '/library/map/biology/bio-03-02-the-cell-cycle-and-its-checkpoints-how-a-cell/' },
       { en: 'Why every egg and sperm is unique: mitosis, meiosis and cytokinesis', hi: 'हर अंडाणु और शुक्राणु अनोखा क्यों: समसूत्री, अर्धसूत्री विभाजन और कोशिका-द्रव्य विभाजन', to: '/library/map/biology/bio-03-03-cell-division-mitosis-meiosis-and-cytokinesis/' },
       { en: 'Bacteria that blink: building genetic clocks from a computer model', hi: 'टिमटिमाते जीवाणु: कंप्यूटर मॉडल से बनी आनुवंशिक घड़ियाँ', to: '/library/map/biology/bio-02-05-systems-biology-modelling-life-as-a-network-of/' },
-      { en: 'Mapping every cell in the body: the rise of single-cell omics', hi: 'शरीर की हर कोशिका का नक्शा: एकल-कोशिका ओमिक्स का उदय', to: '/library/map/biology/bio-02-04-omics-data-analysis-reading-all-the-molecules-at/' },
-      { en: 'Whales are cousins of hippos: what DNA family trees reveal', hi: 'व्हेल दरियाई घोड़े की रिश्तेदार हैं: DNA के वंश-वृक्ष क्या बताते हैं', to: '/library/map/biology/bio-02-03-molecular-phylogenetics-reading-family-trees-in/' },
     ],
   },
   {
