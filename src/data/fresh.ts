@@ -10,7 +10,17 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Chemistry done, Maths growing', hi: 'पेड़ पर ताज़ा: रसायन पूरा, गणित बढ़ रहा',
+    en: 'Fresh on the tree: Maths done, Biology next', hi: 'पेड़ पर ताज़ा: गणित पूरा, अब जीवविज्ञान',
+    lines: [
+      { en: 'A British scientist chasing the monsoon helped found time-series forecasting', hi: 'मानसून के पीछे लगे एक ब्रिटिश वैज्ञानिक ने समय-शृंखला पूर्वानुमान की नींव रखी', to: '/library/map/mathematics/fms-08-09-time-series-analysis-understanding-data-that/' },
+      { en: 'How a few thousand households can speak for 140 crore people', hi: 'कुछ हज़ार घर 140 करोड़ लोगों की बात कैसे कह सकते हैं', to: '/library/map/mathematics/fms-08-08-survey-sampling-how-a-few-thousand-can-speak-for/' },
+      { en: 'Trees, forests and neural networks: how computers learn to predict', hi: 'वृक्ष, वन और न्यूरल नेटवर्क: कंप्यूटर भविष्यवाणी करना कैसे सीखते हैं', to: '/library/map/mathematics/fms-08-07-statistical-learning-teaching-computers-to/' },
+      { en: 'A lady, eight cups of tea and the birth of experimental design', hi: 'एक महिला, चाय के आठ प्याले और प्रयोग-अभिकल्पना का जन्म', to: '/library/map/mathematics/fms-08-03-experimental-design-planning-experiments-that/' },
+      { en: 'A game of solitaire that became the Monte Carlo method', hi: 'ताश का एक खेल जो मोंटे कार्लो विधि बन गया', to: '/library/map/mathematics/fms-07-05-simulation-and-stochastic-systems-computing-with/' },
+    ],
+  },
+  {
+    en: 'Maths and statistics, from chance to choices', hi: 'गणित और सांख्यिकी, संयोग से निर्णय तक',
     lines: [
       { en: '23 people, a shared birthday and the Monty Hall puzzle: probability', hi: '23 लोग, एक जैसा जन्मदिन और मॉन्टी हॉल पहेली: प्रायिकता', to: '/library/map/mathematics/fms-08-05-probability-theory-the-mathematics-of-chance/' },
       { en: 'Why India celebrates Mahalanobis: patterns in many measurements', hi: 'भारत महालनोबिस को क्यों याद करता है: बहुत-से मापों में पैटर्न', to: '/library/map/mathematics/fms-08-04-multivariate-analysis-finding-patterns-among/' },
@@ -57,16 +67,6 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
       { en: 'How did chess travel from India to the whole world?', hi: 'शतरंज भारत से पूरी दुनिया में कैसे पहुँचा?', to: ['sports-and-games', 2] },
       { en: "Why does grandma's food taste better? Science has an answer", hi: 'दादी के हाथ का खाना ज़्यादा स्वादिष्ट क्यों लगता है?', to: ['cooking', 5] },
       { en: 'Can you grow real food on a balcony?', hi: 'क्या बालकनी में असली खाना उगाया जा सकता है?', to: ['gardening', 4] },
-    ],
-  },
-  {
-    en: 'One thread, four crafts', hi: 'एक धागा, चार कलाएँ',
-    lines: [
-      { en: "Why can't a machine crochet the way it knits?", hi: 'मशीन क्रोशिया वैसे क्यों नहीं कर पाती जैसे बुनाई करती है?', to: ['crochet', 1] },
-      { en: 'Is knitting a kind of computer code?', hi: 'क्या बुनाई भी एक तरह का कंप्यूटर कोड है?', to: ['knitting', 4] },
-      { en: 'How is chikankari, the shadow-work of Lucknow, made?', hi: 'लखनऊ की चिकनकारी कैसे बनती है?', to: ['embroidery', 2] },
-      { en: 'Why was the sewing machine called a freedom machine?', hi: 'सिलाई मशीन को आज़ादी की मशीन क्यों कहा गया?', to: ['sewing', 3] },
-      { en: 'Why does every phulkari tell a family story?', hi: 'हर फुलकारी एक परिवार की कहानी क्यों कहती है?', to: ['embroidery', 3] },
     ],
   },
 ];
