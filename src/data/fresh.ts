@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Maths done, Biology next', hi: 'पेड़ पर ताज़ा: गणित पूरा, अब जीवविज्ञान',
     lines: [
+      { en: 'Whales are cousins of hippos: what DNA family trees reveal', hi: 'व्हेल दरियाई घोड़े की रिश्तेदार हैं: DNA के वंश-वृक्ष क्या बताते हैं', to: '/library/map/biology/bio-02-03-molecular-phylogenetics-reading-family-trees-in/' },
+      { en: 'From a 5,400-letter virus to the complete human genome in 2022', hi: '5,400 अक्षरों वाले वायरस से 2022 के पूरे मानव जीनोम तक', to: '/library/map/biology/bio-02-02-genome-assembly-and-annotation-putting-the-book/' },
       { en: 'About 10 crore Indians have diabetes: the chemistry of metabolism', hi: 'लगभग 10 करोड़ भारतीयों को मधुमेह: चयापचय का रसायन', to: '/library/map/biology/bio-01-04-metabolism-the-chemical-map-of-life/' },
       { en: 'The Ramachandran plot: an Indian tool that checks every protein shape', hi: 'रामचंद्रन प्लॉट: हर प्रोटीन आकार जाँचने वाला एक भारतीय औज़ार', to: '/library/map/biology/bio-01-06-protein-chemistry-the-molecules-that-do-life-s/' },
       { en: 'The Indian scientist who co-discovered ATP, the energy coin of every cell', hi: 'वह भारतीय वैज्ञानिक जिन्होंने हर कोशिका के ऊर्जा-सिक्के ATP की खोज में हिस्सा लिया', to: '/library/map/biology/bio-01-01-bioenergetics-how-living-things-capture-and/' },
-      { en: 'Why ghee is solid but mustard oil flows: the biochemistry of fats', hi: 'घी जमा क्यों रहता है पर सरसों का तेल बहता क्यों है: वसा का जैव-रसायन', to: '/library/map/biology/bio-01-03-lipid-biochemistry-fats-oils-and-the-walls-of/' },
-      { en: 'A British scientist chasing the monsoon helped found time-series forecasting', hi: 'मानसून के पीछे लगे एक ब्रिटिश वैज्ञानिक ने समय-शृंखला पूर्वानुमान की नींव रखी', to: '/library/map/mathematics/fms-08-09-time-series-analysis-understanding-data-that/' },
     ],
   },
   {
