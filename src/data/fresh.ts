@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Chemistry done, Maths growing', hi: 'पेड़ पर ताज़ा: रसायन पूरा, गणित बढ़ रहा',
     lines: [
+      { en: 'Seven bridges, four colours: how graph theory maps our connections', hi: 'सात पुल, चार रंग: ग्राफ़ सिद्धांत हमारे जुड़ावों का नक्शा कैसे बनाता है', to: '/library/map/mathematics/fms-04-05-graph-theory-the-mathematics-of-connections/' },
+      { en: 'Kidney swaps and delivery routes: choosing the best among billions', hi: 'किडनी की अदला-बदली और डिलीवरी के रास्ते: अरबों में से सबसे अच्छा चुनना', to: '/library/map/mathematics/fms-04-04-discrete-optimisation-the-best-choice-among/' },
       { en: 'IIT Kanpur, 2002: three researchers who cracked a prime puzzle', hi: 'आईआईटी कानपुर, 2002: अभाज्य संख्याओं की पहेली सुलझाने वाले तीन शोधकर्ता', to: '/library/map/mathematics/fms-04-03-cryptography-foundations-the-mathematics-of/' },
       { en: 'Why your Aadhaar number ends in a check digit, and how codes fix errors', hi: 'आपका आधार नंबर एक जाँच-अंक पर क्यों ख़त्म होता है, और कोड ग़लतियाँ कैसे सुधारते हैं', to: '/library/map/mathematics/fms-04-01-coding-theory-sending-messages-that-survive/' },
       { en: 'Why a rounding error of 0.34 seconds let a missile through in 1991', hi: '1991 में 0.34 सेकंड की पूर्णांकन त्रुटि ने एक मिसाइल को कैसे निकल जाने दिया', to: '/library/map/mathematics/fms-03-06-numerical-analysis-getting-reliable-answers-from/' },
-      { en: 'Karmarkar, Dantzig and the maths of the best possible choice', hi: 'करमरकर, डैंट्ज़िग और सबसे अच्छे चुनाव का गणित', to: '/library/map/mathematics/fms-03-07-optimisation-finding-the-best-possible-choice/' },
-      { en: '9 in 10 F&O traders lose money: what the maths of risk says', hi: '10 में से 9 F&O ट्रेडर पैसा गँवाते हैं: जोखिम का गणित क्या कहता है', to: '/library/map/mathematics/fms-03-03-mathematical-finance-pricing-risk-and-time/' },
     ],
   },
   {
