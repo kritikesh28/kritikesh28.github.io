@@ -202,12 +202,18 @@ const T = pick({
 </Base>
 
 <style>
-  .credits { max-width: 52rem; margin-top: 1.5rem; }
-  .cr-head { text-align: center; margin-bottom: 2rem; }
+  /* full width with ~1 inch sides (Kritikesh, 5 Dec 2026): sections are separate hairline cards, two across */
+  .credits { margin-top: 1.5rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 26px); align-items: start; }
+  .cr-head { grid-column: 1 / -1; text-align: center; margin: 0 auto 1rem; max-width: 60rem; }
+  .credits > section { margin: 0; padding: clamp(1.1rem, 1.8vw, 1.7rem); border-radius: 22px; background: var(--surface); border: 1px solid color-mix(in srgb, var(--gold) 38%, var(--line)); box-shadow: 0 18px 40px -30px rgb(29 22 54 / 0.35); }
+  .credits > section > h2:first-child { margin-top: 0; }
+  .credits > section:has(#mine-h), .credits > section:has(#pyq-h), .credits > section:has(#read-h) { grid-column: 1 / -1; }
+  .credits .bib { display: block; columns: 2 22rem; column-gap: 2.4rem; }
+  .credits .bib li { break-inside: avoid; margin-bottom: 0.7rem; }
+  @media (max-width: 860px) { .credits { grid-template-columns: minmax(0, 1fr); } }
   .cr-head h1 { margin: 0.2rem 0 0.7rem; }
   .lede { font-family: var(--font-serif); font-size: 1.12rem; line-height: 1.7; color: var(--ink-soft); }
   .links a { color: var(--accent); }
-  section { margin: 0 0 2.2rem; }
   section > p { line-height: 1.7; }
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
   @media (max-width: 640px) { .two { grid-template-columns: 1fr; } }
@@ -228,7 +234,7 @@ const T = pick({
   .cp, .pledge { padding: 1.2rem 1.4rem; border-radius: 18px; border: 1px solid var(--line); background: var(--surface); }
   .cp ol { padding-left: 1.3rem; display: grid; gap: 0.5rem; line-height: 1.6; }
   .note { font-size: 0.88rem; color: var(--ink-soft); font-style: italic; }
-  .pledge { background: color-mix(in srgb, var(--coral) 7%, var(--surface)); }
+  .credits > .pledge { background: color-mix(in srgb, var(--coral) 7%, var(--surface)); }
   .pledge h3 { margin: 1.2rem 0 0.3rem; }
   .quiet { font-family: var(--font-serif); font-size: 1.08rem; }
 </style>

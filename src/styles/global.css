@@ -87,7 +87,7 @@ blockquote { margin: 1.2rem 0; padding: 0.2rem 1rem; border-left: 3px solid var(
 hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
 
 .wrap { max-width: var(--max); margin: 0 auto; padding: 0 clamp(16px, 6.5vw, 128px); }
-.narrow { max-width: 960px; }
+.narrow { max-width: 1280px; }
 .muted { color: var(--ink-soft); }
 .small { font-size: 0.9rem; }
 .eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.78rem; font-weight: 600; color: var(--ink-soft); }
@@ -129,8 +129,10 @@ a.chip:hover { color: var(--accent); }
 .card img { border-radius: 10px; border: 1px solid var(--line); }
 .card p { margin: 0; }
 
-/* reading text stays a little narrower than the page, so lines are easy to follow */
-.prose { max-width: 960px; }
+/* reading pages use the page width too, with ~1 inch sides (Kritikesh, 5 Dec 2026); the text grows a little on
+   wide screens so the longer lines stay easy to follow */
+.prose { max-width: 1280px; }
+@media (min-width: 1200px) { .prose { font-size: 1.08rem; line-height: 1.8; } }
 .prose img { border-radius: 10px; margin: 1rem 0; }
 
 main { padding: 2rem 0 4rem; }
