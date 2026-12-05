@@ -13,7 +13,7 @@ export const NEW_COURSES: Course[] = [
     field: 'AMS', growing: true,
     k: ['New course · Anatomy', 'नया कोर्स · शरीर-रचना'],
     title: ['Anatomy and structure, the full story', 'शरीर-रचना और संरचना की पूरी कहानी'],
-    text: ['From a bat\'s wing and a whale\'s flipper to tissues, organs and the shapes of proteins: comparative anatomy, histology, human anatomy and development so far, more branches coming.', 'चमगादड़ के पंख और व्हेल के फ़्लिपर से ऊतकों, अंगों और प्रोटीन के आकार तक: अब तक तुलनात्मक शरीर-रचना, ऊतक विज्ञान, मानव शरीर-रचना और भ्रूणीय विकास, और शाखाएँ आ रही हैं।'],
+    text: ['From a bat\'s wing and a whale\'s flipper to tissues, organs and the shapes of proteins: comparative anatomy, histology, human anatomy, development and structural biology so far, the last branch growing.', 'चमगादड़ के पंख और व्हेल के फ़्लिपर से ऊतकों, अंगों और प्रोटीन के आकार तक: अब तक तुलनात्मक शरीर-रचना, ऊतक विज्ञान, मानव शरीर-रचना, भ्रूणीय विकास और संरचनात्मक जीवविज्ञान, आख़िरी शाखा बढ़ रही है।'],
   },
   {
     field: 'BIO',
