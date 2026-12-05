@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Maths done, Biology next', hi: 'पेड़ पर ताज़ा: गणित पूरा, अब जीवविज्ञान',
     lines: [
+      { en: "Gharials, olive ridleys and the purple frog: India's reptiles and amphibians", hi: 'घड़ियाल, ऑलिव रिडले और बैंगनी मेंढक: भारत के सरीसृप और उभयचर', to: '/library/map/biology/bio-14-03-herpetology-reptiles-and-amphibians/' },
+      { en: 'Bee dances, dholes and paper wasps: why animals do what they do', hi: 'मधुमक्खी का नृत्य, ढोल और काग़ज़ी ततैये: जंतु जैसा करते हैं वैसा क्यों करते हैं', to: '/library/map/biology/bio-14-01-animal-behaviour-why-animals-do-what-they-do/' },
       { en: "Hortus Malabaricus to 20,000 flowering plants: naming India's green world", hi: 'हॉर्टस मलाबारिकस से 20,000 फूलदार पौधों तक: भारत की हरी दुनिया का नामकरण', to: '/library/map/biology/bio-13-05-plant-taxonomy-naming-and-sorting-the-green/' },
       { en: 'Chhui-mui, pitcher plants and neem-coated urea: how a plant stays alive', hi: 'छुईमुई, घटपर्णी और नीम-लेपित यूरिया: पौधा जीवित कैसे रहता है', to: '/library/map/biology/bio-13-04-plant-physiology-how-a-plant-stays-alive/' },
       { en: "Neelakurinji, mautam and Darwin's seedlings: how plants grow and bloom", hi: 'नीलकुरिंजी, मौतम और डार्विन के अंकुर: पौधे कैसे बढ़ते और खिलते हैं', to: '/library/map/biology/bio-13-03-plant-development-from-seed-to-flower/' },
-      { en: 'Millets, maize and RuBisCO: how leaves turn sunlight into food', hi: 'बाजरा, मक्का और रूबिस्को: पत्तियाँ धूप को भोजन में कैसे बदलती हैं', to: '/library/map/biology/bio-13-01-photosynthesis-turning-sunlight-into-food/' },
-      { en: 'Thin air, TB and Delhi smog: how breathing works and what harms it', hi: 'पतली हवा, टीबी और दिल्ली का स्मॉग: साँस कैसे चलती है और उसे क्या नुक़सान पहुँचाता है', to: '/library/map/biology/bio-12-06-respiratory-physiology-every-breath-you-take/' },
     ],
   },
   {

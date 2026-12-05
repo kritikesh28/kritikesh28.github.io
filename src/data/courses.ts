@@ -13,7 +13,7 @@ export const NEW_COURSES: Course[] = [
     field: 'BIO', growing: true,
     k: ['New course · Biology', 'नया कोर्स · जीव विज्ञान'],
     title: ['Biology, the full story', 'जीव विज्ञान की पूरी कहानी'],
-    text: ['From the energy in every cell to genes, ecosystems and immunity: biochemistry, bioinformatics, cell biology, development, ecology, evolution, genetics, immunology, microbiology, molecular biology, neuroscience, physiology and plant biology so far, more branches coming.', 'हर कोशिका की ऊर्जा से जीन, पारितंत्र और प्रतिरक्षा तक: अब तक जैव-रसायन, जैव-सूचना विज्ञान, कोशिका जीव विज्ञान, परिवर्धन, पारिस्थितिकी, विकास, आनुवंशिकी, प्रतिरक्षा विज्ञान, सूक्ष्मजीव विज्ञान, आण्विक जीव विज्ञान, तंत्रिका विज्ञान, शरीरक्रिया विज्ञान और पादप जीव विज्ञान, और शाखाएँ आ रही हैं।'],
+    text: ['From the energy in every cell to genes, ecosystems and immunity: biochemistry, bioinformatics, cell biology, development, ecology, evolution, genetics, immunology, microbiology, molecular biology, neuroscience, physiology, plant biology and zoology so far, more branches coming.', 'हर कोशिका की ऊर्जा से जीन, पारितंत्र और प्रतिरक्षा तक: अब तक जैव-रसायन, जैव-सूचना विज्ञान, कोशिका जीव विज्ञान, परिवर्धन, पारिस्थितिकी, विकास, आनुवंशिकी, प्रतिरक्षा विज्ञान, सूक्ष्मजीव विज्ञान, आण्विक जीव विज्ञान, तंत्रिका विज्ञान, शरीरक्रिया विज्ञान, पादप जीव विज्ञान और प्राणि विज्ञान, और शाखाएँ आ रही हैं।'],
   },
   {
     field: 'FMS',
