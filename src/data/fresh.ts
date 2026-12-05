@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Physics done, Chemistry growing', hi: 'पेड़ पर ताज़ा: भौतिकी पूरी, रसायन बढ़ रहा',
     lines: [
+      { en: "How a German lab dye ended India's indigo farms, and Champaran", hi: 'कैसे एक जर्मन प्रयोगशाला के रंग ने भारत की नील खेती ख़त्म की, और चंपारण', to: '/library/map/chemistry/che-06-01-aromaticity-and-aromatic-compounds-the-puzzle-of/' },
+      { en: "Sarpagandha to reserpine: India's plants in the medicine chest", hi: 'सर्पगंधा से रिसर्पीन तक: दवाओं के ख़ज़ाने में भारत के पौधे', to: '/library/map/chemistry/che-06-03-natural-products-chemistry-medicines-from-plants/' },
       { en: 'The 2025 Nobel materials: crystals full of holes that pull water from air', hi: '2025 के नोबेल वाले पदार्थ: छेदों से भरे क्रिस्टल जो हवा से पानी खींचते हैं', to: '/library/map/chemistry/che-05-04-solid-state-and-materials-chemistry-designing/' },
       { en: "Why has Delhi's iron pillar not rusted in 1,600 years?", hi: 'दिल्ली के लौह स्तंभ पर 1,600 साल में जंग क्यों नहीं लगी?', to: '/library/map/chemistry/che-05-05-transition-metal-chemistry-the-colourful-heart/' },
-      { en: 'Green chemistry: how ibuprofen went from six steps to three and wasted less', hi: 'हरित रसायन: आइबुप्रोफ़ेन छह कदमों से तीन पर कैसे आया और कम कचरा बना', to: '/library/map/chemistry/che-04-01-atom-economy-and-process-design-chemistry-that/' },
       { en: 'Physics, the full story: all 50 topics, 150 pages, now open', hi: 'भौतिकी की पूरी कहानी: सभी 50 टॉपिक, 150 पन्ने, अब खुले', to: '/library/map/physics/' },
-      { en: 'Chemistry opens: how a drop of ink became chromatography', hi: 'रसायन खुला: स्याही की एक बूँद क्रोमैटोग्राफ़ी कैसे बनी', to: '/library/map/chemistry/che-01-01-chromatography-separating-mixtures-one-molecule/' },
     ],
   },
   {
