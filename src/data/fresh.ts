@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Chemistry done, Maths growing', hi: 'पेड़ पर ताज़ा: रसायन पूरा, गणित बढ़ रहा',
     lines: [
+      { en: 'Can a ball be cut up and rebuilt into two? The strange maths of size', hi: 'क्या एक गेंद काटकर दो बन सकती है? आकार का अजीब गणित', to: '/library/map/mathematics/fms-02-04-measure-theory-how-to-measure-almost-anything/' },
+      { en: 'Madhava found infinite series in Kerala 250 years before Europe', hi: 'माधव ने यूरोप से 250 साल पहले केरल में अनंत श्रेणियाँ खोजीं', to: '/library/map/mathematics/fms-02-05-real-analysis-making-calculus-rigorous/' },
       { en: 'How a study of heat ended up inside your MP3s and JPEGs', hi: 'ऊष्मा का एक अध्ययन आपकी MP3 और JPEG के भीतर कैसे पहुँचा', to: '/library/map/mathematics/fms-02-03-harmonic-analysis-breaking-the-world-into-waves/' },
       { en: 'The "impossible" square root of −1 that now runs power grids', hi: '−1 का "असंभव" वर्गमूल जो आज बिजली ग्रिड चलाता है', to: '/library/map/mathematics/fms-02-01-complex-analysis-calculus-with-imaginary-numbers/' },
       { en: 'Maths begins: why 1729 is not a dull number, and the story of primes', hi: 'गणित शुरू: 1729 कोई नीरस संख्या क्यों नहीं, और अभाज्य संख्याओं की कहानी', to: '/library/map/mathematics/fms-01-04-number-theory-the-secret-life-of-whole-numbers/' },
-      { en: 'Where did x come from? 4,000 years of algebra, from Babylon to Bhaskara', hi: 'x कहाँ से आया? बेबीलोन से भास्कर तक बीजगणित के 4,000 साल', to: '/library/map/mathematics/fms-01-02-elementary-and-intermediate-algebra-the-story-of/' },
-      { en: 'Chemistry, the full story: all 39 topics, 117 pages, now open', hi: 'रसायन की पूरी कहानी: सभी 39 टॉपिक, 117 पन्ने, अब खुले', to: '/library/map/chemistry/' },
     ],
   },
   {
