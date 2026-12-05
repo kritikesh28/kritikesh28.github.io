@@ -69,7 +69,7 @@ An atomic clock locks a laser or microwave signal to the exact frequency at whic
 
 ### What can quantum sensors do?
 
-**Nitrogen-vacancy centres**, single missing atoms in diamond, act as tiny magnetometers working at room temperature. Atom interferometers measure gravity precisely enough to find underground cavities or minerals. India's National Quantum Mission includes a hub for **quantum sensing and metrology** at **IIT Bombay**.
+**Nitrogen-vacancy centres**, a nitrogen atom sitting beside a missing carbon atom in diamond, act as tiny magnetometers working at room temperature. Atom interferometers measure gravity precisely enough to find underground cavities or minerals. India's National Quantum Mission includes a hub for **quantum sensing and metrology** at **IIT Bombay**.
 
 **Did you know?** Optical atomic clocks are so sensitive that raising one by just **2 cm** makes it tick measurably faster, as Einstein's general relativity predicts for weaker gravity.
 
