@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Chemistry done, Maths growing', hi: 'पेड़ पर ताज़ा: रसायन पूरा, गणित बढ़ रहा',
     lines: [
+      { en: 'Why a rounding error of 0.34 seconds let a missile through in 1991', hi: '1991 में 0.34 सेकंड की पूर्णांकन त्रुटि ने एक मिसाइल को कैसे निकल जाने दिया', to: '/library/map/mathematics/fms-03-06-numerical-analysis-getting-reliable-answers-from/' },
+      { en: 'Karmarkar, Dantzig and the maths of the best possible choice', hi: 'करमरकर, डैंट्ज़िग और सबसे अच्छे चुनाव का गणित', to: '/library/map/mathematics/fms-03-07-optimisation-finding-the-best-possible-choice/' },
       { en: '9 in 10 F&O traders lose money: what the maths of risk says', hi: '10 में से 9 F&O ट्रेडर पैसा गँवाते हैं: जोखिम का गणित क्या कहता है', to: '/library/map/mathematics/fms-03-03-mathematical-finance-pricing-risk-and-time/' },
       { en: 'How a leopard gets its spots: Turing and the equations of life', hi: 'तेंदुए को धब्बे कैसे मिलते हैं: ट्यूरिंग और जीवन के समीकरण', to: '/library/map/mathematics/fms-03-02-mathematical-biology-equations-of-life/' },
       { en: 'Can a ball be cut up and rebuilt into two? The strange maths of size', hi: 'क्या एक गेंद काटकर दो बन सकती है? आकार का अजीब गणित', to: '/library/map/mathematics/fms-02-04-measure-theory-how-to-measure-almost-anything/' },
-      { en: 'Madhava found infinite series in Kerala 250 years before Europe', hi: 'माधव ने यूरोप से 250 साल पहले केरल में अनंत श्रेणियाँ खोजीं', to: '/library/map/mathematics/fms-02-05-real-analysis-making-calculus-rigorous/' },
-      { en: 'How a study of heat ended up inside your MP3s and JPEGs', hi: 'ऊष्मा का एक अध्ययन आपकी MP3 और JPEG के भीतर कैसे पहुँचा', to: '/library/map/mathematics/fms-02-03-harmonic-analysis-breaking-the-world-into-waves/' },
     ],
   },
   {
