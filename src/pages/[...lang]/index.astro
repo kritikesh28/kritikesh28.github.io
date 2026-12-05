@@ -28,6 +28,7 @@ const L = (p: string) => localizePath(p, lang);
 const posts = (await getPosts(lang)).slice(0, 3);
 const projects = (await getProjects(lang)).slice(0, 3);
 const subjects = subjectsIn(lang);
+const FOREST = '<svg viewBox="0 0 1440 400" preserveAspectRatio="none"><path class="f1" d="M-20 400 L-20 250 L-20 250 L-4 172 L12 250 Q17 189 40 189 Q63 189 69 247.06082830887306 L69 250.52550852249922 L78 169 L88 250.52550852249922 Q91 199 106 199 Q120 199 124 249.71871333735987 L124 252.37719372544927 L140 167 L157 252.37719372544927 L157 246.7442735218519 L170 160 L183 246.7442735218519 L183 245.31872437411045 L196 204 L208 245.31872437411045 Q214 199 238 199 Q262 199 268 241.97902436938688 L268 238.74942286787868 L281 184 L293 238.74942286787868 Q300 176 325 176 Q350 176 356 233.0072993310696 Q364 191 395 191 Q426 191 433 230 Q440 162 468 162 Q496 162 504 230 Q510 184 538 184 Q565 184 572 230 Q579 178 610 178 Q641 178 648 231.0509672737227 L648 232.11899436951333 L659 152 L670 232.11899436951333 L670 231.09076236112261 L684 156 L697 231.09076236112261 Q703 180 725 180 Q748 180 754 233.18459232715054 Q760 184 781 184 Q803 184 809 236.52590370715228 L809 230.88080327475518 L824 142 L838 230.88080327475518 Q843 179 860 179 Q878 179 882 231.99900803931587 Q889 173 913 173 Q938 173 944 237.78392768977827 Q952 179 985 179 Q1018 179 1026 234.57004122653444 L1026 234.07962200946247 L1039 146 L1053 234.07962200946247 Q1060 164 1090 164 Q1121 164 1128 230 Q1134 178 1159 178 Q1183 178 1189 232.88604094199835 L1189 231.99912909825616 L1205 163 L1221 231.99912909825616 Q1227 183 1251 183 Q1274 183 1280 230 Q1287 174 1313 174 Q1340 174 1346 230 L1346 230 L1357 181 L1368 230 Q1375 168 1405 168 Q1435 168 1442 231.0135304493413 L1442 234.81077889606956 L1458 161 L1474 234.81077889606956 L1460 400 Z"/><path class="f2" d="M-20 400 L-20 290 Q-10 261 28 261 Q66 261 75 290 Q83 239 117 239 Q150 239 158 285.01846394190704 Q166 239 196 239 Q227 239 234 282.71610143297676 Q241 231 266 231 Q292 231 298 278.61669587603444 Q306 245 335 245 Q364 245 371 284.55453063143136 L371 281.7734195312233 L380 219 L389 281.7734195312233 Q398 238 435 238 Q472 238 481 279.5950010654674 L481 280.32112539778535 L490 224 L500 280.32112539778535 Q509 230 549 230 Q588 230 597 275.96149411362296 Q606 224 641 224 Q675 224 684 272.1436160755007 Q693 240 727 240 Q762 240 770 277.0227398742714 Q775 235 796 235 Q816 235 821 282.7944587511369 Q829 244 857 244 Q886 244 893 285.37626952998636 Q902 253 937 253 Q973 253 982 290.4742543951212 Q988 252 1016 252 Q1043 252 1049 295.06846541809625 Q1056 266 1084 266 Q1112 266 1119 300 Q1124 245 1144 245 Q1165 245 1170 297.8960069252268 Q1176 241 1200 241 Q1223 241 1229 295.1136570800246 Q1236 252 1265 252 Q1293 252 1300 297.5881267564359 L1300 298.6434632979697 L1311 233 L1322 298.6434632979697 Q1326 250 1345 250 Q1363 250 1368 300 Q1373 252 1394 252 Q1415 252 1421 300 Q1426 261 1449 261 Q1472 261 1478 294.7051067567839 L1460 400 Z"/><path class="f3" d="M-20 400 L-20 330 Q-13 299 16 299 Q44 299 51 330 Q61 267 100 267 Q139 267 149 300 Q154 258 176 258 Q198 258 204 294.7863463108778 Q211 252 239 252 Q267 252 274 291.89859448281385 Q286 262 332 262 Q377 262 389 291.5417565730832 Q395 261 421 261 Q447 261 454 293.21057425961317 Q463 263 499 263 Q536 263 545 297.6271179453327 Q551 265 574 265 Q598 265 604 299.6840556497678 Q611 279 642 279 Q672 279 679 300 Q688 266 723 266 Q759 266 768 300 Q778 262 820 262 Q862 262 873 300 Q884 270 929 270 Q973 270 985 298.7395608480089 Q996 278 1043 278 Q1090 278 1102 300 Q1109 256 1137 256 Q1165 256 1171 295.631626322408 Q1181 269 1221 269 Q1261 269 1271 294.86556872193717 Q1279 268 1312 268 Q1344 268 1352 294.9524845278859 Q1362 258 1400 258 Q1439 258 1448 295.9733738167502 Q1461 261 1509 261 Q1557 261 1569 298.1571594563698 L1460 400 Z"/></svg>';
 const T = pick({
   en: {
     aiEyebrow: 'New · AI helper', aiTitle: 'Ask Sparoows',
@@ -165,6 +166,13 @@ const T = pick({
   </section>
 
   <section id="explore" class="band b-tree">
+    {/* FOREST (Kritikesh, 5 Dec 2026: "a complete forest vibe"): misty tree lines, soft light through the leaves and
+        drifting fireflies behind the banyan. Decorative only. */}
+    <div class="forest" aria-hidden="true">
+      <span class="rays"></span>
+      <Fragment set:html={FOREST} />
+      {Array.from({ length: 14 }, () => <i class="ff"></i>)}
+    </div>
     <div class="wrap reveal">
       <div class="split">
         <div>
@@ -306,8 +314,8 @@ const T = pick({
   .b-me { --band-edge: #d9a24a; --e: #d9a24a; --p: #fbefdc; --ne: #8f7be8; --np: #ece7fb; }
   .b-story { --band-edge: #8f7be8; --e: #8f7be8; --p: #ece7fb; --ne: #d77a9a; --np: #fbe4ec; padding-top: 0; }
   .b-mmkb { --band-edge: #d77a9a; --e: #d77a9a; --p: #fbe4ec; --ne: #3fa58a; --np: #e1f3ec; padding-block: clamp(2rem, 4.5vw, 3rem); }
-  .b-lib { --band-edge: #3fa58a; --e: #3fa58a; --p: #e1f3ec; --ne: #d0a72e; --np: #fcf3d6; }
-  .b-tree { --band-edge: #d0a72e; --e: #d0a72e; --p: #fcf3d6; --ne: #3f7fc4; --np: #e2eefb; }
+  .b-lib { --band-edge: #3fa58a; --e: #3fa58a; --p: #e1f3ec; --ne: #4f8a5b; --np: #dfeedb; }
+  .b-tree { --band-edge: #4f8a5b; --e: #4f8a5b; --p: #dfeedb; --ne: #3f7fc4; --np: #e2eefb; }
   .b-exam { --band-edge: #3f7fc4; --e: #3f7fc4; --p: #e2eefb; --ne: #e0876a; --np: #fde8df; }
   .b-live { --band-edge: #e0876a; --e: #e0876a; --p: #fde8df; --ne: #2f9aa0; --np: #ddf1f1; }
   .b-pf { --band-edge: #2f9aa0; --e: #2f9aa0; --p: #ddf1f1; --ne: #8f7be8; --np: #efe9fc; }
@@ -406,4 +414,26 @@ const T = pick({
   }
   @media (max-width: 480px) { .subj ul { grid-template-columns: minmax(0, 1fr); } }
   @media (prefers-reduced-motion: reduce) { .me-ring, .wheel { animation: none; } .me-tl { scroll-behavior: auto; } }
+
+  /* the forest band behind the banyan */
+  .b-tree { overflow: hidden; isolation: isolate; }
+  .forest { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+  .forest :global(svg) { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 46%; }
+  .forest :global(.f1) { fill: color-mix(in srgb, #7fa58a 22%, var(--bg)); }
+  .forest :global(.f2) { fill: color-mix(in srgb, #5e8f6a 30%, var(--bg)); }
+  .forest :global(.f3) { fill: color-mix(in srgb, #3f7350 38%, var(--bg)); }
+  .rays { position: absolute; inset: -10% 0 0 30%; background: repeating-linear-gradient(115deg, rgb(255 236 180 / 0.0) 0 60px, rgb(255 236 180 / 0.16) 60px 110px, rgb(255 236 180 / 0) 110px 190px);
+    mask-image: radial-gradient(70% 70% at 60% 0%, #000, transparent 75%); }
+  .ff { position: absolute; width: 5px; height: 5px; border-radius: 50%; background: #f4d27a; box-shadow: 0 0 10px 3px rgb(244 210 122 / 0.6); opacity: 0; }
+  @media (prefers-reduced-motion: no-preference) { .ff { animation: ff 9s ease-in-out infinite; } }
+  .ff:nth-of-type(1) { left: 8%; top: 70%; } .ff:nth-of-type(2) { left: 18%; top: 82%; animation-delay: -2s; } .ff:nth-of-type(3) { left: 27%; top: 64%; animation-delay: -5s; }
+  .ff:nth-of-type(4) { left: 36%; top: 88%; animation-delay: -1s; } .ff:nth-of-type(5) { left: 44%; top: 74%; animation-delay: -7s; } .ff:nth-of-type(6) { left: 52%; top: 58%; animation-delay: -3s; }
+  .ff:nth-of-type(7) { left: 61%; top: 85%; animation-delay: -6s; } .ff:nth-of-type(8) { left: 69%; top: 66%; animation-delay: -4s; } .ff:nth-of-type(9) { left: 77%; top: 80%; animation-delay: -8s; }
+  .ff:nth-of-type(10) { left: 85%; top: 60%; animation-delay: -2.5s; } .ff:nth-of-type(11) { left: 92%; top: 76%; animation-delay: -5.5s; } .ff:nth-of-type(12) { left: 13%; top: 52%; animation-delay: -6.5s; }
+  .ff:nth-of-type(13) { left: 48%; top: 92%; animation-delay: -3.5s; } .ff:nth-of-type(14) { left: 96%; top: 90%; animation-delay: -7.5s; }
+  @keyframes ff { 0% { opacity: 0; transform: translate(0, 0); } 30% { opacity: 0.9; } 60% { opacity: 0.3; transform: translate(14px, -26px); } 100% { opacity: 0; transform: translate(-6px, -48px); } }
+  :global(:root[data-theme='dark']) .forest :global(.f1) { fill: color-mix(in srgb, #4f7a5c 14%, var(--bg)); }
+  :global(:root[data-theme='dark']) .forest :global(.f2) { fill: color-mix(in srgb, #3f6a4c 20%, var(--bg)); }
+  :global(:root[data-theme='dark']) .forest :global(.f3) { fill: color-mix(in srgb, #2f5a3c 28%, var(--bg)); }
+  :global(:root[data-theme='dark']) .rays { opacity: 0.12; }
 </style>
