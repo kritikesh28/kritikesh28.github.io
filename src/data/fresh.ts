@@ -12,10 +12,10 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Physics done, Chemistry growing', hi: 'पेड़ पर ताज़ा: भौतिकी पूरी, रसायन बढ़ रहा',
     lines: [
+      { en: 'Bags, buckets and bulletproof vests: how polymer chains decide', hi: 'थैली, बाल्टी और बुलेटप्रूफ़ जैकेट: बहुलक शृंखलाएँ कैसे तय करती हैं', to: '/library/map/chemistry/che-08-02-polymer-structure-and-properties-why-plastics/' },
+      { en: 'Only 9% of plastic waste gets recycled: can chemistry fix it?', hi: 'केवल 9% प्लास्टिक कचरा रीसायकल होता है: क्या रसायन इसे सुधार सकता है?', to: '/library/map/chemistry/che-08-03-polymer-synthesis-linking-small-molecules-into/' },
       { en: 'Why food cooks slowly in Leh, and how a pressure cooker wins', hi: 'लेह में खाना देर से क्यों पकता है, और प्रेशर कुकर कैसे जीतता है', to: '/library/map/chemistry/che-07-07-thermodynamics-and-chemical-equilibrium-which/' },
       { en: 'How alum clears muddy water: the chemistry of surfaces', hi: 'फिटकरी मटमैला पानी कैसे साफ़ करती है: सतहों का रसायन', to: '/library/map/chemistry/che-07-06-surface-chemistry-where-substances-meet/' },
-      { en: 'From a frog\'s twitching leg to your phone battery: electrochemistry', hi: 'मेंढक की फड़कती टाँग से आपके फ़ोन की बैटरी तक: विद्युत-रसायन', to: '/library/map/chemistry/che-07-02-electrochemistry-where-chemistry-meets/' },
-      { en: 'Mirror-image molecules: why one form of a drug heals and its twin harms', hi: 'दर्पण-प्रतिबिंब अणु: किसी दवा का एक रूप ठीक क्यों करता है और उसका जुड़वाँ नुक़सान', to: '/library/map/chemistry/che-06-05-stereochemistry-the-left-and-right-hands-of/' },
       { en: 'Physics, the full story: all 50 topics, 150 pages, now open', hi: 'भौतिकी की पूरी कहानी: सभी 50 टॉपिक, 150 पन्ने, अब खुले', to: '/library/map/physics/' },
     ],
   },
