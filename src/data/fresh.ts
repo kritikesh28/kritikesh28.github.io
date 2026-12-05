@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Chemistry done, Maths growing', hi: 'पेड़ पर ताज़ा: रसायन पूरा, गणित बढ़ रहा',
     lines: [
+      { en: 'Why a coffee mug and a doughnut are the same shape', hi: 'कॉफ़ी मग और डोनट एक ही आकार क्यों हैं', to: '/library/map/mathematics/fms-05-05-general-topology-the-mathematics-of-closeness/' },
+      { en: 'Baudhayana, Euclid and the day parallel lines learned to meet', hi: 'बौधायन, यूक्लिड और वह दिन जब समांतर रेखाएँ मिलने लगीं', to: '/library/map/mathematics/fms-05-04-euclidean-and-non-euclidean-geometry-what-if/' },
       { en: 'A retired hobbyist found a tile that never repeats: the 2023 hat', hi: 'एक सेवानिवृत्त शौक़ीन ने कभी न दोहराने वाली टाइल खोजी: 2023 की हैट', to: '/library/map/mathematics/fms-05-03-discrete-geometry-packing-tiling-and-counting/' },
       { en: 'How Radhanath Sikdar found Everest with the geometry of a curved Earth', hi: 'राधानाथ सिकदार ने वक्र पृथ्वी की ज्यामिति से एवरेस्ट कैसे खोजा', to: '/library/map/mathematics/fms-05-02-differential-geometry-the-mathematics-of-curved/' },
       { en: 'Seven bridges, four colours: how graph theory maps our connections', hi: 'सात पुल, चार रंग: ग्राफ़ सिद्धांत हमारे जुड़ावों का नक्शा कैसे बनाता है', to: '/library/map/mathematics/fms-04-05-graph-theory-the-mathematics-of-connections/' },
-      { en: 'Kidney swaps and delivery routes: choosing the best among billions', hi: 'किडनी की अदला-बदली और डिलीवरी के रास्ते: अरबों में से सबसे अच्छा चुनना', to: '/library/map/mathematics/fms-04-04-discrete-optimisation-the-best-choice-among/' },
-      { en: 'IIT Kanpur, 2002: three researchers who cracked a prime puzzle', hi: 'आईआईटी कानपुर, 2002: अभाज्य संख्याओं की पहेली सुलझाने वाले तीन शोधकर्ता', to: '/library/map/mathematics/fms-04-03-cryptography-foundations-the-mathematics-of/' },
     ],
   },
   {
