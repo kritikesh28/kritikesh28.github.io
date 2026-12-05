@@ -10,10 +10,10 @@ type Course = { field?: string; href?: string; growing?: boolean; k: [string, st
 
 export const NEW_COURSES: Course[] = [
   {
-    field: 'FMS', growing: true,
+    field: 'FMS',
     k: ['New course · Mathematics', 'नया कोर्स · गणित'],
     title: ['Mathematics and statistics, the full story', 'गणित और सांख्यिकी की पूरी कहानी'],
-    text: ['From Babylonian tablets to Ramanujan and the maths inside AI: algebra so far, more branches coming.', 'बेबीलोन की पट्टियों से रामानुजन और AI के भीतर के गणित तक: अब तक बीजगणित, और शाखाएँ आ रही हैं।'],
+    text: ['From Babylonian tablets to Ramanujan and the maths inside AI: algebra, analysis, applied and discrete maths, geometry, logic, operations research and statistics.', 'बेबीलोन की पट्टियों से रामानुजन और AI के भीतर के गणित तक: बीजगणित, विश्लेषण, अनुप्रयुक्त और विविक्त गणित, ज्यामिति, तर्कशास्त्र, ऑपरेशंस रिसर्च और सांख्यिकी।'],
   },
   {
     field: 'CHE',
