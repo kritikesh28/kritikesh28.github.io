@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Maths done, Biology next', hi: 'पेड़ पर ताज़ा: गणित पूरा, अब जीवविज्ञान',
     lines: [
+      { en: 'Why Mizoram fears bamboo flowers: the rat famine called mautam', hi: 'मिज़ोरम बाँस के फूलों से क्यों डरता है: मौतम नाम का चूहा-अकाल', to: '/library/map/biology/bio-05-03-evolutionary-ecology-how-interactions-shape/' },
+      { en: "About three-quarters of the world's wild tigers live in India: community ecology", hi: 'दुनिया के लगभग तीन-चौथाई जंगली बाघ भारत में: सामुदायिक पारिस्थितिकी', to: '/library/map/biology/bio-05-01-community-ecology-how-species-live-together/' },
       { en: 'A worm regrown from 1/279th of itself: stem cells and regeneration', hi: 'अपने 1/279वें हिस्से से फिर उगा कृमि: स्टेम कोशिकाएँ और पुनर्जनन', to: '/library/map/biology/bio-04-05-stem-cells-and-regeneration-the-body-s-repair/' },
       { en: 'Why gastrulation, not birth, is the most important time of your life', hi: 'जन्म नहीं, गैस्ट्रुलेशन आपके जीवन का सबसे अहम समय क्यों है', to: '/library/map/biology/bio-04-04-morphogenesis-how-tissues-fold-stretch-and-shape/' },
       { en: 'Ranked last in school biology, he later won a Nobel: how cells choose their fate', hi: 'स्कूल जीव विज्ञान में आख़िरी, फिर नोबेल: कोशिकाएँ अपना भाग्य कैसे चुनती हैं', to: '/library/map/biology/bio-04-01-cell-differentiation-how-one-cell-becomes-many/' },
-      { en: 'A gene named after Sonic the Hedgehog builds your fingers', hi: 'सोनिक द हेजहॉग के नाम वाला जीन आपकी उँगलियाँ बनाता है', to: '/library/map/biology/bio-04-02-embryonic-patterning-how-an-embryo-maps-its-body/' },
-      { en: 'About 20 km of thread in a tennis ball: how the nucleus packs your DNA', hi: 'टेनिस गेंद में लगभग 20 किमी धागा: केंद्रक आपका DNA कैसे समेटता है', to: '/library/map/biology/bio-03-08-organelles-the-rooms-inside-the-cell/' },
     ],
   },
   {
