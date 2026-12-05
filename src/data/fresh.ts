@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Anatomy done, Health next', hi: 'पेड़ पर ताज़ा: शरीर-रचना पूरी, अब स्वास्थ्य और चिकित्सा',
     lines: [
+      { en: "Einthoven's ECG to Gr\u00fcntzig's balloon: how cardiology cares for the heart", hi: 'आइंटहोवन के ईसीजी से ग्रुएंट्ज़िग के बैलून तक: हृदय रोग विज्ञान दिल की देखभाल कैसे करता है', to: '/library/map/health/hsm-02-01-cardiology-caring-for-the-heart/' },
+      { en: 'Stubborn ringworm, leprosy and vitiligo: what dermatology knows about skin', hi: 'ज़िद्दी दाद, कुष्ठ और सफ़ेद दाग़: त्वचा के बारे में त्वचा विज्ञान क्या जानता है', to: '/library/map/health/hsm-02-02-dermatology-the-science-of-skin-hair-and-nails/' },
       { en: 'Stockholm gymnastics to ACL rehab: how physiotherapy heals through movement', hi: 'स्टॉकहोम जिम्नास्टिक से घुटने के लिगामेंट तक: फ़िज़ियोथेरेपी गति से कैसे ठीक करती है', to: '/library/map/health/hsm-01-03-physiotherapy-healing-through-movement/' },
       { en: "Broca's patient \"Tan\", stuttering and safe swallowing: speech therapy", hi: 'ब्रोका का मरीज़ "टैन", हकलाना और सुरक्षित निगलना: स्पीच थेरेपी', to: '/library/map/health/hsm-01-04-speech-and-language-therapy-helping-people-talk/' },
       { en: 'Hair cells, audiograms and cochlear implants: how hearing is tested and restored', hi: 'हेयर सेल, ऑडियोग्राम और कॉक्लियर इम्प्लांट: सुनने की जाँच और इलाज', to: '/library/map/health/hsm-01-01-audiology-how-we-hear-and-how-hearing-is-tested/' },
-      { en: 'Buttons, ramps and grab bars: how occupational therapy gives back everyday life', hi: 'बटन, रैंप और ग्रैब बार: ऑक्यूपेशनल थेरेपी रोज़मर्रा की ज़िंदगी कैसे लौटाती है', to: '/library/map/health/hsm-01-02-occupational-therapy-helping-people-do-the/' },
-      { en: 'Sickle cells, prions and a folding funnel: how proteins find their shape', hi: 'सिकल कोशिकाएँ, प्रायन और वलन कीप: प्रोटीन अपना आकार कैसे पाते हैं', to: '/library/map/anatomy/ams-05-04-protein-structure-and-folding-from-a-string-to-a/' },
     ],
   },
   {
