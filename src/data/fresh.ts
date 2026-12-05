@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Chemistry done, Maths next', hi: 'पेड़ पर ताज़ा: रसायन पूरा, अब गणित',
     lines: [
+      { en: 'Maths begins: why 1729 is not a dull number, and the story of primes', hi: 'गणित शुरू: 1729 कोई नीरस संख्या क्यों नहीं, और अभाज्य संख्याओं की कहानी', to: '/library/map/mathematics/fms-01-04-number-theory-the-secret-life-of-whole-numbers/' },
+      { en: 'Where did x come from? 4,000 years of algebra, from Babylon to Bhaskara', hi: 'x कहाँ से आया? बेबीलोन से भास्कर तक बीजगणित के 4,000 साल', to: '/library/map/mathematics/fms-01-02-elementary-and-intermediate-algebra-the-story-of/' },
       { en: 'Chemistry, the full story: all 39 topics, 117 pages, now open', hi: 'रसायन की पूरी कहानी: सभी 39 टॉपिक, 117 पन्ने, अब खुले', to: '/library/map/chemistry/' },
       { en: "Marie Curie's notebooks are still radioactive: the story of isotopes", hi: 'मैरी क्यूरी की नोटबुक आज भी रेडियोधर्मी हैं: समस्थानिकों की कहानी', to: '/library/map/chemistry/che-09-01-isotopes-and-radioactivity-when-atoms-change/' },
       { en: 'Fission worked out on a walk in the snow: Lise Meitner and the split atom', hi: 'बर्फ़ में टहलते हुए सुलझा विखंडन: लीज़ माइटनर और टूटा परमाणु', to: '/library/map/chemistry/che-09-02-nuclear-reactions-and-radiochemistry-splitting/' },
-      { en: 'Only 9% of plastic waste gets recycled: can chemistry fix it?', hi: 'केवल 9% प्लास्टिक कचरा रीसायकल होता है: क्या रसायन इसे सुधार सकता है?', to: '/library/map/chemistry/che-08-03-polymer-synthesis-linking-small-molecules-into/' },
-      { en: 'Physics, the full story: all 50 topics, 150 pages, now open', hi: 'भौतिकी की पूरी कहानी: सभी 50 टॉपिक, 150 पन्ने, अब खुले', to: '/library/map/physics/' },
     ],
   },
   {
