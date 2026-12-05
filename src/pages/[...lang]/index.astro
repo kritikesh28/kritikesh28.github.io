@@ -17,6 +17,7 @@ import { subjectsIn, GLYPH, STATS, fmt } from '../../exam-prep';
 import ChaptersCard from '../../components/aspirants/ChaptersCard.astro';
 import { PF_SECTIONS, pfName, pfUrl } from '../../portfolio.config';
 import { getPosts, getProjects } from '../../lib';
+import { getCourses } from '../../data/courses';
 import { langFromUrl, langParams, localizePath, pick } from '../../i18n/config';
 
 export const getStaticPaths = () => langParams().map((params) => ({ params }));
@@ -48,7 +49,7 @@ const T = pick({
     epGo: 'Start Exam Prep →', epAll: 'All subjects',
     liveEyebrow: 'Live project', liveTitle: 'Where New York takes a taxi, hour by hour',
     pfEyebrow: 'Portfolio', pfTitle: 'Things I build, study and make', pfAll: 'All work →', pfSoon: 'coming soon',
-    rdEyebrow: 'Read deeper', rdTitle: 'A course, and long reads', rdText: 'When two minutes is not enough: a short course and longer essays, each now sitting on its own branch of the tree.',
+    rdEyebrow: 'Read deeper', rdTitle: 'Newly added courses, and long reads', rdText: 'When two minutes is not enough: whole courses you can read start to finish, newest first, and longer essays, each sitting on its own branch of the tree.',
     rdCourseK: 'Short course · Astronomy', rdCourse: 'The Universe: from the first second to you', rdCourseX: 'Twelve short steps, from the Big Bang to the atoms in your body.', rdCourseGo: 'Start the course →',
   },
   hi: {
@@ -72,7 +73,7 @@ const T = pick({
     epGo: 'परीक्षा तैयारी शुरू करें →', epAll: 'सारे विषय',
     liveEyebrow: 'लाइव प्रोजेक्ट', liveTitle: 'न्यूयॉर्क में लोग टैक्सी कहाँ से लेते हैं, घंटे-दर-घंटे',
     pfEyebrow: 'मेरा काम', pfTitle: 'जो बनाया, पढ़ा और रचा', pfAll: 'सारा काम →', pfSoon: 'जल्द',
-    rdEyebrow: 'गहराई से पढ़िए', rdTitle: 'एक कोर्स, और लंबे लेख', rdText: 'जब दो मिनट काफ़ी न हों: एक छोटा कोर्स और लंबे लेख, हर एक अब पेड़ की अपनी शाखा पर।',
+    rdEyebrow: 'गहराई से पढ़िए', rdTitle: 'नए जुड़े कोर्स, और लंबे लेख', rdText: 'जब दो मिनट काफ़ी न हों: शुरू से अंत तक पढ़े जा सकने वाले पूरे कोर्स, सबसे नया पहले, और लंबे लेख, हर एक पेड़ की अपनी शाखा पर।',
     rdCourseK: 'छोटा कोर्स · खगोल विज्ञान', rdCourse: 'ब्रह्मांड: पहले पल से आप तक', rdCourseX: 'बिग बैंग से आपके शरीर के परमाणुओं तक, बारह छोटे कदम।', rdCourseGo: 'कोर्स शुरू करें →',
   },
 }, lang);
@@ -211,12 +212,15 @@ const T = pick({
       <h2>{T.rdTitle}</h2>
       <p class="muted narrow">{T.rdText}</p>
       <div class="deep">
-        <a class="course" href={L('/library/the-universe/')}>
-          <span class="small k">{T.rdCourseK}</span>
-          <strong>{T.rdCourse}</strong>
-          <span class="small">{T.rdCourseX}</span>
-          <span class="go">{T.rdCourseGo}</span>
-        </a>
+        {getCourses(lang).map((c) => (
+          <a class="course" href={L(c.href)}>
+            <span class="small k">{c.k}</span>
+            <strong>{c.title}</strong>
+            <span class="small">{c.text}</span>
+            {c.count && <span class="small n">{c.count}</span>}
+            <span class="go">{T.rdCourseGo}</span>
+          </a>
+        ))}
         {posts.map((post) => <PostCard post={post} />)}
       </div>
     </div>
@@ -334,6 +338,7 @@ const T = pick({
   .course { display: flex; flex-direction: column; gap: 0.4rem; padding: 1.3rem; border-radius: 20px; text-decoration: none; color: #f6e7c8; background: radial-gradient(120% 120% at 100% 0%, #3a2c6b, #1d1636 60%, #15112b); transition: transform 0.25s; }
   .course:hover { color: #f6e7c8; transform: translateY(-3px); }
   .course strong { font-family: var(--font-serif); font-size: 1.3rem; color: #fff3dc; line-height: 1.25; }
+  .course .n { color: #d9c7f2; }
   .course .k { letter-spacing: 0.12em; text-transform: uppercase; color: #e8c584; }
   .course .go { margin-top: auto; padding-top: 0.6rem; font-weight: 600; color: #f2d7a6; }
 
