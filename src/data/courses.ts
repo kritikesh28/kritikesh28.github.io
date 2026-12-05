@@ -10,6 +10,12 @@ type Course = { field?: string; href?: string; growing?: boolean; k: [string, st
 
 export const NEW_COURSES: Course[] = [
   {
+    field: 'HSM', growing: true,
+    k: ['New course · Health', 'नया कोर्स · स्वास्थ्य'],
+    title: ['Health and medicine, the full story', 'स्वास्थ्य और चिकित्सा की पूरी कहानी'],
+    text: ['From hearing tests and therapy to the heart, vaccines and hospitals: allied health and rehabilitation so far, more branches coming.', 'सुनने की जाँच और थेरेपी से दिल, टीकों और अस्पतालों तक: अब तक सहायक स्वास्थ्य और पुनर्वास, और शाखाएँ आ रही हैं।'],
+  },
+  {
     field: 'AMS',
     k: ['New course · Anatomy', 'नया कोर्स · शरीर-रचना'],
     title: ['Anatomy and structure, the full story', 'शरीर-रचना और संरचना की पूरी कहानी'],
