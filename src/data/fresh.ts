@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Maths done, Biology next', hi: 'पेड़ पर ताज़ा: गणित पूरा, अब जीवविज्ञान',
     lines: [
+      { en: 'Thin air, TB and Delhi smog: how breathing works and what harms it', hi: 'पतली हवा, टीबी और दिल्ली का स्मॉग: साँस कैसे चलती है और उसे क्या नुक़सान पहुँचाता है', to: '/library/map/biology/bio-12-06-respiratory-physiology-every-breath-you-take/' },
+      { en: 'Heatwaves and a 1971 salt-sugar drink: how the body stays steady', hi: 'लू और 1971 का नमक-चीनी घोल: शरीर स्थिर कैसे रहता है', to: '/library/map/biology/bio-12-04-homeostasis-keeping-the-inner-world-steady/' },
       { en: 'Insulin, iodised salt and 101 million Indians: how hormones run the body', hi: 'इंसुलिन, आयोडीन युक्त नमक और 10.1 करोड़ भारतीय: हॉर्मोन शरीर कैसे चलाते हैं', to: '/library/map/biology/bio-12-02-endocrine-physiology-the-body-s-chemical-post/' },
       { en: "Harvey's loop to India's heart burden: how the heart pumps", hi: 'हार्वे के चक्र से भारत के हृदय रोग बोझ तक: हृदय कैसे पंप करता है', to: '/library/map/biology/bio-12-01-cardiovascular-physiology-the-heart-and-its/' },
       { en: 'Frog legs, brain waves and REM sleep: recording the living brain', hi: 'मेंढक की टाँगें, मस्तिष्क तरंगें और REM नींद: जीवित मस्तिष्क को दर्ज करना', to: '/library/map/biology/bio-11-05-neurophysiology-the-living-brain-at-work/' },
-      { en: 'Stress, oxytocin and the body clock: where the brain meets hormones', hi: 'तनाव, ऑक्सीटोसिन और शरीर की घड़ी: जहाँ मस्तिष्क हॉर्मोनों से मिलता है', to: '/library/map/biology/bio-11-04-neuroendocrinology-where-the-brain-meets/' },
-      { en: "Loewi's dream, krait venom and caffeine: the brain's chemical messengers", hi: 'लेवी का सपना, करैत का विष और कैफ़ीन: मस्तिष्क के रासायनिक संदेशवाहक', to: '/library/map/biology/bio-11-03-neurochemistry-the-brain-s-chemical-messengers/' },
     ],
   },
   {
