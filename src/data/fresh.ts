@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Chemistry done, Maths growing', hi: 'पेड़ पर ताज़ा: रसायन पूरा, गणित बढ़ रहा',
     lines: [
+      { en: '23 people, a shared birthday and the Monty Hall puzzle: probability', hi: '23 लोग, एक जैसा जन्मदिन और मॉन्टी हॉल पहेली: प्रायिकता', to: '/library/map/mathematics/fms-08-05-probability-theory-the-mathematics-of-chance/' },
+      { en: 'Why India celebrates Mahalanobis: patterns in many measurements', hi: 'भारत महालनोबिस को क्यों याद करता है: बहुत-से मापों में पैटर्न', to: '/library/map/mathematics/fms-08-04-multivariate-analysis-finding-patterns-among/' },
       { en: 'A positive test, but only a 9% chance of disease? Bayes explains', hi: 'टेस्ट पॉज़िटिव, फिर भी बीमारी की संभावना केवल 9%? बेज़ समझाते हैं', to: '/library/map/mathematics/fms-08-01-bayesian-statistics-updating-beliefs-with/' },
       { en: 'Ice cream and drownings: how statistics tells cause from coincidence', hi: 'आइसक्रीम और डूबना: सांख्यिकी कारण और संयोग में फ़र्क़ कैसे करती है', to: '/library/map/mathematics/fms-08-02-causal-inference-telling-cause-from-coincidence/' },
       { en: 'Why a counter busy 90% of the time makes a huge line: queueing theory', hi: '90% व्यस्त काउंटर पर लंबी कतार क्यों: कतार सिद्धांत', to: '/library/map/mathematics/fms-07-04-queueing-theory-the-mathematics-of-waiting/' },
-      { en: 'A game of solitaire that became the Monte Carlo method', hi: 'ताश का एक खेल जो मोंटे कार्लो विधि बन गया', to: '/library/map/mathematics/fms-07-05-simulation-and-stochastic-systems-computing-with/' },
-      { en: 'One shallow setting that sank U-boats: how operations research began', hi: 'एक छोटा बदलाव जिसने पनडुब्बियाँ डुबोईं: ऑपरेशंस रिसर्च की शुरुआत', to: '/library/map/mathematics/fms-07-02-integer-and-combinatorial-optimisation/' },
     ],
   },
   {
