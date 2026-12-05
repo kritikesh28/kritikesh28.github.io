@@ -73,7 +73,7 @@
 
 **क्या आप जानते हैं?** फल-मक्खियों में **eyeless** नामक एक मुख्य जीन को ग़लत जगह चालू करने से पैरों या पंखों पर अतिरिक्त आँखें उग सकती हैं।
 
-**स्रोत:** [Gene regulatory network (Wikipedia)](https://en.wikipedia.org/wiki/Gene_regulatory_network) · [Eric H. Davidson (Wikipedia)](https://en.wikipedia.org/wiki/Eric_H._Davidson) · [Network motif (Wikipedia)](https://en.wikipedia.org/wiki/Network_motif) · [Mary-Claire King (Wikipedia)](https://en.wikipedia.org/wiki/Mary-Claire_King) · [Eyeless (Wikipedia)](https://en.wikipedia.org/wiki/Eyeless)
+**स्रोत:** [Gene regulatory network (Wikipedia)](https://en.wikipedia.org/wiki/Gene_regulatory_network) · [Eric H. Davidson (Wikipedia)](https://en.wikipedia.org/wiki/Eric_H._Davidson) · [Network motif (Wikipedia)](https://en.wikipedia.org/wiki/Network_motif) · [Mary-Claire King (Wikipedia)](https://en.wikipedia.org/wiki/Mary-Claire_King) · [PAX6 (Wikipedia)](https://en.wikipedia.org/wiki/PAX6)
 
 **अगला:** नियमन एक ऐसे जीनोम पर काम करता है जिसकी अपनी बनावट है। जीनोम कैसे व्यवस्थित है, जीनों और दोहरावों से लेकर तीन आयामों में मुड़े गुणसूत्रों तक?
 
