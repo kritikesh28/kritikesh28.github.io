@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Chemistry done, Maths growing', hi: 'पेड़ पर ताज़ा: रसायन पूरा, गणित बढ़ रहा',
     lines: [
+      { en: '9 in 10 F&O traders lose money: what the maths of risk says', hi: '10 में से 9 F&O ट्रेडर पैसा गँवाते हैं: जोखिम का गणित क्या कहता है', to: '/library/map/mathematics/fms-03-03-mathematical-finance-pricing-risk-and-time/' },
+      { en: 'How a leopard gets its spots: Turing and the equations of life', hi: 'तेंदुए को धब्बे कैसे मिलते हैं: ट्यूरिंग और जीवन के समीकरण', to: '/library/map/mathematics/fms-03-02-mathematical-biology-equations-of-life/' },
       { en: 'Can a ball be cut up and rebuilt into two? The strange maths of size', hi: 'क्या एक गेंद काटकर दो बन सकती है? आकार का अजीब गणित', to: '/library/map/mathematics/fms-02-04-measure-theory-how-to-measure-almost-anything/' },
       { en: 'Madhava found infinite series in Kerala 250 years before Europe', hi: 'माधव ने यूरोप से 250 साल पहले केरल में अनंत श्रेणियाँ खोजीं', to: '/library/map/mathematics/fms-02-05-real-analysis-making-calculus-rigorous/' },
       { en: 'How a study of heat ended up inside your MP3s and JPEGs', hi: 'ऊष्मा का एक अध्ययन आपकी MP3 और JPEG के भीतर कैसे पहुँचा', to: '/library/map/mathematics/fms-02-03-harmonic-analysis-breaking-the-world-into-waves/' },
-      { en: 'The "impossible" square root of −1 that now runs power grids', hi: '−1 का "असंभव" वर्गमूल जो आज बिजली ग्रिड चलाता है', to: '/library/map/mathematics/fms-02-01-complex-analysis-calculus-with-imaginary-numbers/' },
-      { en: 'Maths begins: why 1729 is not a dull number, and the story of primes', hi: 'गणित शुरू: 1729 कोई नीरस संख्या क्यों नहीं, और अभाज्य संख्याओं की कहानी', to: '/library/map/mathematics/fms-01-04-number-theory-the-secret-life-of-whole-numbers/' },
     ],
   },
   {
