@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Chemistry done, Maths growing', hi: 'पेड़ पर ताज़ा: रसायन पूरा, गणित बढ़ रहा',
     lines: [
+      { en: 'Some infinities are bigger than others: Cantor and Hilbert\'s hotel', hi: 'कुछ अनंत दूसरों से बड़े होते हैं: कैंटर और हिल्बर्ट का होटल', to: '/library/map/mathematics/fms-06-04-set-theory-collections-infinity-and-the/' },
+      { en: 'How a proof can be a computer program: type theory explained', hi: 'कोई प्रमाण कंप्यूटर प्रोग्राम कैसे हो सकता है: टाइप सिद्धांत', to: '/library/map/mathematics/fms-06-05-type-theory-where-proofs-and-programs-meet/' },
       { en: 'What can a computer never do? Turing answered at 24, in 1936', hi: 'कंप्यूटर कभी क्या नहीं कर सकता? ट्यूरिंग ने 1936 में, 24 की उम्र में, बताया', to: '/library/map/mathematics/fms-06-01-computability-and-recursion-theory-what-can-a/' },
       { en: 'Smoke on the hill: Nyaya logic, Gödel and AI that checks proofs', hi: 'पहाड़ी पर धुआँ: न्याय तर्क, गोडेल और प्रमाण जाँचने वाली AI', to: '/library/map/mathematics/fms-06-02-formal-proof-and-proof-theory-making-reasoning/' },
       { en: 'Why a coffee mug and a doughnut are the same shape', hi: 'कॉफ़ी मग और डोनट एक ही आकार क्यों हैं', to: '/library/map/mathematics/fms-05-05-general-topology-the-mathematics-of-closeness/' },
-      { en: 'Baudhayana, Euclid and the day parallel lines learned to meet', hi: 'बौधायन, यूक्लिड और वह दिन जब समांतर रेखाएँ मिलने लगीं', to: '/library/map/mathematics/fms-05-04-euclidean-and-non-euclidean-geometry-what-if/' },
-      { en: 'A retired hobbyist found a tile that never repeats: the 2023 hat', hi: 'एक सेवानिवृत्त शौक़ीन ने कभी न दोहराने वाली टाइल खोजी: 2023 की हैट', to: '/library/map/mathematics/fms-05-03-discrete-geometry-packing-tiling-and-counting/' },
     ],
   },
   {
