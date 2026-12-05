@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Maths done, Biology next', hi: 'पेड़ पर ताज़ा: गणित पूरा, अब जीवविज्ञान',
     lines: [
+      { en: 'Ranked last in school biology, he later won a Nobel: how cells choose their fate', hi: 'स्कूल जीव विज्ञान में आख़िरी, फिर नोबेल: कोशिकाएँ अपना भाग्य कैसे चुनती हैं', to: '/library/map/biology/bio-04-01-cell-differentiation-how-one-cell-becomes-many/' },
+      { en: 'A gene named after Sonic the Hedgehog builds your fingers', hi: 'सोनिक द हेजहॉग के नाम वाला जीन आपकी उँगलियाँ बनाता है', to: '/library/map/biology/bio-04-02-embryonic-patterning-how-an-embryo-maps-its-body/' },
       { en: 'About 20 km of thread in a tennis ball: how the nucleus packs your DNA', hi: 'टेनिस गेंद में लगभग 20 किमी धागा: केंद्रक आपका DNA कैसे समेटता है', to: '/library/map/biology/bio-03-08-organelles-the-rooms-inside-the-cell/' },
       { en: 'Why soap kills viruses, and how an Indian-tested salt-sugar drink saved millions', hi: 'साबुन वायरस को क्यों मारता है, और भारत में परखे नमक-चीनी घोल ने लाखों जानें कैसे बचाईं', to: '/library/map/biology/bio-03-07-membrane-biology-the-thin-skin-that-makes-a-cell/' },
       { en: "How cholera jams a cell's switch: the story of cell signalling", hi: 'हैज़ा कोशिका का स्विच कैसे अटका देता है: कोशिका संकेतन की कहानी', to: '/library/map/biology/bio-03-04-cell-signalling-how-cells-talk-and-listen/' },
-      { en: "The cell's postal service: address labels, parcels and Nobel-winning zips", hi: 'कोशिका की डाक सेवा: पते के लेबल, पार्सल और नोबेल जीतने वाली ज़िपें', to: '/library/map/biology/bio-03-06-intracellular-transport-the-cell-s-postal/' },
-      { en: 'Elephants carry about 20 copies of a cancer-guarding gene: the cell cycle explained', hi: 'हाथियों में कैंसर से बचाने वाले जीन की लगभग 20 प्रतियाँ: कोशिका चक्र की कहानी', to: '/library/map/biology/bio-03-02-the-cell-cycle-and-its-checkpoints-how-a-cell/' },
     ],
   },
   {
