@@ -75,6 +75,6 @@
 
 **स्रोत:** [Analytic number theory (Wikipedia)](https://en.wikipedia.org/wiki/Analytic_number_theory) · [Riemann hypothesis (Wikipedia)](https://en.wikipedia.org/wiki/Riemann_hypothesis) · [Prime number theorem (Wikipedia)](https://en.wikipedia.org/wiki/Prime_number_theorem) · [RSA (cryptosystem) (Wikipedia)](https://en.wikipedia.org/wiki/RSA_(cryptosystem)) · [Largest known prime number (Wikipedia)](https://en.wikipedia.org/wiki/Largest_known_prime_number)
 
-**अगला:** पूर्ण संख्याओं से अब हम सीमाओं और चिकने बदलाव की सतत दुनिया में चलते हैं। गणितज्ञों ने कलन को कसा हुआ कैसे बनाया, और वास्तविक विश्लेषण क्या है?
+**अगला:** पूर्ण संख्याओं से अब हम कलन की सतत दुनिया में चलते हैं। जब कलन −1 के "काल्पनिक" वर्गमूल से मिलता है तो क्या होता है, और सम्मिश्र विश्लेषण इतना सुंदर क्यों है?
 
 ?? RSA तंत्र किस पर टिका है? || अभाज्य दुर्लभ हैं || *बड़े अभाज्यों को गुणा करना आसान, पर गुणनफल के गुणनखंड करना बहुत कठिन है || सभी संख्याएँ अभाज्य हैं || यह बैंकिंग और मैसेजिंग को सुरक्षित रखता है।

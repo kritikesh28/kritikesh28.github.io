@@ -75,6 +75,6 @@ The largest known primes are usually **Mersenne primes**, of the form 2ᵖ − 1
 
 **Sources:** [Analytic number theory (Wikipedia)](https://en.wikipedia.org/wiki/Analytic_number_theory) · [Riemann hypothesis (Wikipedia)](https://en.wikipedia.org/wiki/Riemann_hypothesis) · [Prime number theorem (Wikipedia)](https://en.wikipedia.org/wiki/Prime_number_theorem) · [RSA (cryptosystem) (Wikipedia)](https://en.wikipedia.org/wiki/RSA_(cryptosystem)) · [Largest known prime number (Wikipedia)](https://en.wikipedia.org/wiki/Largest_known_prime_number)
 
-**Next:** From whole numbers we move to the continuous world of limits and smooth change. How did mathematicians make calculus rigorous, and what is real analysis?
+**Next:** From whole numbers we move to the continuous world of calculus. What happens when calculus meets the "imaginary" square root of −1, and why is complex analysis so beautiful?
 
 ?? What does the RSA system rely on? || Primes are rare || *Multiplying large primes is easy but factorising the product is very hard || All numbers are prime || It secures banking and messaging.
