@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Biology done, Anatomy next', hi: 'पेड़ पर ताज़ा: जीव विज्ञान पूरा, अब शरीर-रचना',
     lines: [
+      { en: 'Why appendicitis pain starts at the navel: mapping the body', hi: 'अपेंडिसाइटिस का दर्द नाभि से क्यों शुरू होता है: शरीर का नक्शा', to: '/library/map/anatomy/ams-03-03-gross-and-regional-anatomy-mapping-the-body/' },
+      { en: "Sushruta, Vesalius and Kolkata's first dissection in 1836: anatomy at the bedside", hi: 'सुश्रुत, वेसेलियस और 1836 में कोलकाता का पहला विच्छेदन: बिस्तर के पास शरीर-रचना', to: '/library/map/anatomy/ams-03-02-clinical-and-applied-anatomy-anatomy-at-the/' },
       { en: 'Why chicken legs are dark and breasts pale: how muscle works', hi: 'चिकन की टाँग गहरी और सीना हल्का क्यों: पेशी कैसे काम करती है', to: '/library/map/anatomy/ams-02-04-muscle-tissue-how-the-body-moves/' },
       { en: "86 billion neurons, a squid's giant axon and Loewi's dream: nervous tissue", hi: '8,600 करोड़ न्यूरॉन, स्क्विड का विशाल एक्सॉन और लोवी का सपना: तंत्रिका ऊतक', to: '/library/map/anatomy/ams-02-05-nervous-tissue-cells-that-carry-messages/' },
       { en: 'Why haematoxylin turns nuclei blue: how tissue slides are made and read', hi: 'हेमाटॉक्सिलिन केंद्रक को नीला क्यों करता है: ऊतक की स्लाइड कैसे बनती और पढ़ी जाती है', to: '/library/map/anatomy/ams-02-03-histological-staining-and-microscopy-seeing-the/' },
-      { en: 'Collagen, cartilage and the thin-fat Indian baby: what holds the body together', hi: 'कोलेजन, उपास्थि और पतला-मोटा भारतीय शिशु: शरीर को क्या जोड़े रखता है', to: '/library/map/anatomy/ams-02-01-connective-tissues-what-holds-the-body-together/' },
-      { en: "A bat's wing, a whale's flipper and your arm: one body plan, many designs", hi: 'चमगादड़ का पंख, व्हेल का फ़्लिपर और आपकी बाँह: एक ढाँचा, अनेक रूप', to: '/library/map/anatomy/ams-01-01-comparative-organ-systems-one-body-plan-many/' },
     ],
   },
   {
