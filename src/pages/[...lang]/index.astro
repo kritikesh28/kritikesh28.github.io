@@ -8,6 +8,7 @@ import ProjectCard from '../../components/ProjectCard.astro';
 import PosterHero from '../../components/PosterHero.astro';
 import LibraryTree from '../../components/library/LibraryTree.astro';
 import JustHatched from '../../components/JustHatched.astro';
+import UpdateLog from '../../components/UpdateLog.astro';
 import LiveDemo from '../../components/LiveDemo.astro';
 import CtaBand from '../../components/CtaBand.astro';
 import QuestionCard from '../../components/QuestionCard.astro';
@@ -159,7 +160,7 @@ const T = pick({
           <a class="btn ghost" href={L('/library/map/')}>{T.libBrowse}</a>
         </p>
       </div>
-      <QuestionCard />
+      <div class="lib-side"><QuestionCard /><UpdateLog /></div>
     </div>
   </section>
 
@@ -367,6 +368,7 @@ const T = pick({
   .me-tl b { font-family: var(--font-serif); font-size: 1.05rem; color: var(--ink); }
 
   .lib { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 2.5rem; align-items: center; }
+  .lib-side { min-width: 0; }
   .lib h2 { margin-bottom: 0.4rem; }
   .split { display: grid; grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr); gap: 2rem; align-items: center; }
   .shelf-row, .pf-row { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; margin: 1.4rem 0 0; }

@@ -1,0 +1,94 @@
+---
+// The update log on the home page (Library band): every change since the site began, newest first, five lines at a
+// time in a small scroller (wheel, swipe, arrows or keys). Lines live in src/data/updates.ts.
+import { UPDATES } from '../data/updates';
+import { langFromUrl, localizePath } from '../i18n/config';
+const lang = langFromUrl(Astro.url);
+const hi = lang === 'hi';
+const L = (p: string) => localizePath(p, lang);
+const fmt = new Intl.DateTimeFormat(hi ? 'hi-IN' : 'en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+const day = (d: string) => fmt.format(new Date(d + 'T00:00:00Z'));
+const first = day(UPDATES[UPDATES.length - 1].d);
+const W = hi
+  ? { title: 'अपडेट लॉग', sub: `${first} से अब तक ${UPDATES.length} बदलाव`, hint: 'स्क्रॉल करके सारे अपडेट देखिए', up: 'नए अपडेट', down: 'पुराने अपडेट', newest: 'सबसे नया' }
+  : { title: 'Update log', sub: `${UPDATES.length} updates since ${first}`, hint: 'Scroll for every update', up: 'Newer updates', down: 'Older updates', newest: 'Newest' };
+---
+
+<section class="ul" aria-label={W.title} data-ul>
+  <header class="ul-head">
+    <span class="ul-pulse" aria-hidden="true"></span>
+    <span class="ul-title">{W.title}</span>
+    <span class="ul-sub">{W.sub}</span>
+    <span class="ul-arrows">
+      <button type="button" data-ul-up aria-label={W.up}>↑</button>
+      <button type="button" data-ul-down aria-label={W.down}>↓</button>
+    </span>
+  </header>
+  <ol class="ul-list" data-ul-list tabindex="0" aria-label={W.title}>
+    {UPDATES.map((u, i) => (
+      <li><a href={L(u.to)}><time datetime={u.d}>{day(u.d)}</time><span>{hi ? u.hi : u.en}</span>{i === 0 && <em>{W.newest}</em>}</a></li>
+    ))}
+  </ol>
+  <p class="ul-hint" aria-hidden="true"><span class="mouse"><span class="wheel"></span></span>{W.hint}</p>
+</section>
+
+<script>
+  import { onPage } from '../scripts/page';
+  onPage((signal) => {
+    const root = document.querySelector<HTMLElement>('[data-ul]');
+    if (!root) return;
+    const list = root.querySelector<HTMLElement>('[data-ul-list]')!;
+    const items = [...list.children] as HTMLElement[];
+    const up = root.querySelector<HTMLButtonElement>('[data-ul-up]')!;
+    const down = root.querySelector<HTMLButtonElement>('[data-ul-down]')!;
+    const row = () => items[0].offsetHeight;
+    const at = () => Math.round(list.scrollTop / row());
+    const mark = () => {
+      const top = list.scrollTop < 4, end = list.scrollTop + list.clientHeight >= list.scrollHeight - 4;
+      root.classList.toggle('at-top', top); root.classList.toggle('at-end', end);
+      up.disabled = top; down.disabled = end;
+    };
+    const go = (i: number) => list.scrollTo({ top: i * row(), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    up.addEventListener('click', () => go(at() - 1), { signal });
+    down.addEventListener('click', () => go(at() + 1), { signal });
+    list.addEventListener('keydown', (e) => { if (e.key === 'ArrowDown') { e.preventDefault(); go(at() + 1); } if (e.key === 'ArrowUp') { e.preventDefault(); go(at() - 1); } }, { signal });
+    let raf = 0;
+    list.addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(mark); }, { passive: true, signal });
+    mark();
+  });
+</script>
+
+<style>
+  .ul { margin-top: clamp(14px, 1.6vw, 22px); padding: 1rem 1.2rem 0.8rem; border-radius: 22px; background: var(--surface);
+    border: 1px solid color-mix(in srgb, var(--gold) 38%, var(--line)); box-shadow: 0 18px 40px -30px rgb(29 22 54 / 0.35); }
+  .ul-head { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; padding-bottom: 0.6rem; border-bottom: 1px solid color-mix(in srgb, var(--gold) 30%, var(--line)); }
+  .ul-pulse { width: 8px; height: 8px; border-radius: 50%; background: #3fa58a; box-shadow: 0 0 0 0 rgb(63 165 138 / 0.6); animation: ul-pulse 2.2s infinite; }
+  @keyframes ul-pulse { 70% { box-shadow: 0 0 0 9px rgb(63 165 138 / 0); } 100% { box-shadow: 0 0 0 0 rgb(63 165 138 / 0); } }
+  .ul-title { font: 700 1.1rem/1.2 var(--font-serif); color: var(--ink); }
+  .ul-sub { font-size: 0.82rem; color: var(--ink-soft); }
+  .ul-arrows { margin-left: auto; display: flex; gap: 0.35rem; }
+  .ul-arrows button { width: 28px; height: 28px; border-radius: 50%; border: 1px solid color-mix(in srgb, var(--gold) 55%, var(--line)); background: var(--surface); color: var(--ink); cursor: pointer; line-height: 1; transition: background 0.2s, transform 0.2s; }
+  .ul-arrows button:hover { background: color-mix(in srgb, var(--gold) 25%, var(--surface)); transform: scale(1.08); }
+  .ul-arrows button:disabled { opacity: 0.3; cursor: default; transform: none; }
+
+  /* five rows show; the list scrolls and snaps one row at a time, its edges fading where there is more */
+  .ul-list { --row: 3.3rem; list-style: none; margin: 0; padding: 0; height: calc(var(--row) * 5); overflow-y: auto; scroll-snap-type: y mandatory; overscroll-behavior: contain; scrollbar-width: none;
+    mask-image: linear-gradient(180deg, transparent 0, #000 10%, #000 82%, transparent 100%); outline: none; }
+  .ul.at-top .ul-list { mask-image: linear-gradient(180deg, #000 0, #000 82%, transparent 100%); }
+  .ul.at-end .ul-list { mask-image: linear-gradient(180deg, transparent 0, #000 10%, #000 100%); }
+  .ul-list::-webkit-scrollbar { display: none; }
+  .ul-list:focus-visible { box-shadow: 0 0 0 2px var(--gold); border-radius: 8px; }
+  .ul-list li { height: var(--row); scroll-snap-align: start; border-bottom: 1px dashed color-mix(in srgb, var(--gold) 28%, var(--line)); }
+  .ul-list a { display: flex; align-items: center; gap: 0.9rem; height: 100%; padding: 0 0.3rem; color: var(--ink); text-decoration: none; font-size: 0.92rem; transition: padding 0.2s, background 0.2s; }
+  .ul-list a:hover, .ul-list a:focus-visible { padding-left: 0.7rem; background: color-mix(in srgb, var(--gold) 9%, transparent); }
+  .ul-list time { flex: none; width: 5.8rem; font-size: 0.76rem; letter-spacing: 0.04em; color: #b07e55; font-variant-numeric: tabular-nums; }
+  .ul-list span { min-width: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-height: 1.3; }
+  .ul-list em { flex: none; margin-left: auto; font-style: normal; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.15rem 0.5rem; border-radius: 99px; background: #e1f3ec; color: #2c7a64; }
+  .ul-hint { display: flex; align-items: center; gap: 0.5rem; margin: 0.55rem 0 0; font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase; color: #b07e55; }
+  :global(html[lang='hi']) .ul-hint { letter-spacing: 0.02em; font-size: 0.84rem; }
+  .mouse { position: relative; width: 14px; height: 21px; border: 1.5px solid currentColor; border-radius: 8px; }
+  .wheel { position: absolute; left: 50%; top: 3px; width: 2px; height: 4px; margin-left: -1px; border-radius: 2px; background: currentColor; animation: ul-roll 1.6s ease-in-out infinite; }
+  @keyframes ul-roll { 0% { opacity: 0; transform: translateY(-2px); } 40% { opacity: 1; } 100% { opacity: 0; transform: translateY(7px); } }
+  @media (max-width: 560px) { .ul-list { --row: 3.6rem; } .ul-list a { flex-wrap: wrap; align-content: center; gap: 0 0.6rem; } .ul-list span { flex-basis: 100%; -webkit-line-clamp: 2; font-size: 0.88rem; line-height: 1.3; } .ul-list em { display: none; } }
+  @media (prefers-reduced-motion: reduce) { .ul-pulse, .wheel { animation: none; } }
+</style>
