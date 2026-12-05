@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Maths done, Biology next', hi: 'पेड़ पर ताज़ा: गणित पूरा, अब जीवविज्ञान',
     lines: [
+      { en: 'Bacteria that blink: building genetic clocks from a computer model', hi: 'टिमटिमाते जीवाणु: कंप्यूटर मॉडल से बनी आनुवंशिक घड़ियाँ', to: '/library/map/biology/bio-02-05-systems-biology-modelling-life-as-a-network-of/' },
+      { en: 'Mapping every cell in the body: the rise of single-cell omics', hi: 'शरीर की हर कोशिका का नक्शा: एकल-कोशिका ओमिक्स का उदय', to: '/library/map/biology/bio-02-04-omics-data-analysis-reading-all-the-molecules-at/' },
       { en: 'Whales are cousins of hippos: what DNA family trees reveal', hi: 'व्हेल दरियाई घोड़े की रिश्तेदार हैं: DNA के वंश-वृक्ष क्या बताते हैं', to: '/library/map/biology/bio-02-03-molecular-phylogenetics-reading-family-trees-in/' },
       { en: 'From a 5,400-letter virus to the complete human genome in 2022', hi: '5,400 अक्षरों वाले वायरस से 2022 के पूरे मानव जीनोम तक', to: '/library/map/biology/bio-02-02-genome-assembly-and-annotation-putting-the-book/' },
       { en: 'About 10 crore Indians have diabetes: the chemistry of metabolism', hi: 'लगभग 10 करोड़ भारतीयों को मधुमेह: चयापचय का रसायन', to: '/library/map/biology/bio-01-04-metabolism-the-chemical-map-of-life/' },
-      { en: 'The Ramachandran plot: an Indian tool that checks every protein shape', hi: 'रामचंद्रन प्लॉट: हर प्रोटीन आकार जाँचने वाला एक भारतीय औज़ार', to: '/library/map/biology/bio-01-06-protein-chemistry-the-molecules-that-do-life-s/' },
-      { en: 'The Indian scientist who co-discovered ATP, the energy coin of every cell', hi: 'वह भारतीय वैज्ञानिक जिन्होंने हर कोशिका के ऊर्जा-सिक्के ATP की खोज में हिस्सा लिया', to: '/library/map/biology/bio-01-01-bioenergetics-how-living-things-capture-and/' },
     ],
   },
   {
