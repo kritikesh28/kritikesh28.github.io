@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Maths done, Biology next', hi: 'पेड़ पर ताज़ा: गणित पूरा, अब जीवविज्ञान',
     lines: [
+      { en: 'Why calico cats are patchy: epigenetics switches genes without changing them', hi: 'केलिको बिल्लियाँ चितकबरी क्यों होती हैं: एपिजेनेटिक्स बिना बदले जीन बंद करता है', to: '/library/map/biology/bio-07-02-epigenetics-switching-genes-on-and-off-without/' },
+      { en: 'A monk, his peas and a 3:1 ratio: the rules of inheritance', hi: 'एक भिक्षु, उसकी मटर और 3:1 अनुपात: वंशागति के नियम', to: '/library/map/biology/bio-07-01-classical-and-mendelian-genetics-the-rules-of/' },
       { en: "Whales' closest living relatives are hippos: drawing the tree of life", hi: 'व्हेल के सबसे क़रीबी जीवित रिश्तेदार दरियाई घोड़े हैं: जीवन का वृक्ष', to: '/library/map/biology/bio-06-06-phylogenetics-and-systematics-drawing-and-naming/' },
       { en: 'Dinosaur eggs in Gujarat and the lava of the Deccan: mass extinctions', hi: 'गुजरात में डायनासोर के अंडे और दक्कन का लावा: सामूहिक विलुप्तियाँ', to: '/library/map/biology/bio-06-04-macroevolution-and-speciation-how-new-species/' },
       { en: 'A founder of evolutionary genetics who became an Indian citizen', hi: 'विकासवादी आनुवंशिकी के एक संस्थापक जो भारतीय नागरिक बने', to: '/library/map/biology/bio-06-03-evolutionary-genetics-evolution-written-in-gene/' },
-      { en: 'Darwin predicted a moth he had never seen, and he was right: coevolution', hi: 'डार्विन ने एक अनदेखे पतंगे की भविष्यवाणी की, और सही निकले: सह-विकास', to: '/library/map/biology/bio-06-02-coevolution-when-species-evolve-together/' },
-      { en: "From a few dozen to 891: how Gujarat's Asiatic lions bounced back", hi: 'कुछ दर्जन से 891 तक: गुजरात के एशियाई शेर कैसे लौटे', to: '/library/map/biology/bio-05-05-population-ecology-how-populations-grow-shrink/' },
     ],
   },
   {
