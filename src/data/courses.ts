@@ -10,10 +10,10 @@ type Course = { field?: string; href?: string; growing?: boolean; k: [string, st
 
 export const NEW_COURSES: Course[] = [
   {
-    field: 'CHE', growing: true,
+    field: 'CHE',
     k: ['New course · Chemistry', 'नया कोर्स · रसायन'],
     title: ['Chemistry, the full story', 'रसायन की पूरी कहानी'],
-    text: ['From a drop of ink to protein machines: analytical chemistry and the chemistry of life so far.', 'स्याही की एक बूँद से प्रोटीन मशीनों तक: अब तक विश्लेषणात्मक रसायन और जीवन का रसायन।'],
+    text: ['From a drop of ink to splitting the atom: analysis, life, green, inorganic, organic, physical, polymer and nuclear chemistry.', 'स्याही की एक बूँद से परमाणु विखंडन तक: विश्लेषण, जीवन, हरित, अकार्बनिक, कार्बनिक, भौतिक, बहुलक और नाभिकीय रसायन।'],
   },
   {
     field: 'PPS',
