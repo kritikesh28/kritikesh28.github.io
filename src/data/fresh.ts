@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Maths done, Biology next', hi: 'पेड़ पर ताज़ा: गणित पूरा, अब जीवविज्ञान',
     lines: [
+      { en: "Whales' closest living relatives are hippos: drawing the tree of life", hi: 'व्हेल के सबसे क़रीबी जीवित रिश्तेदार दरियाई घोड़े हैं: जीवन का वृक्ष', to: '/library/map/biology/bio-06-06-phylogenetics-and-systematics-drawing-and-naming/' },
+      { en: 'Dinosaur eggs in Gujarat and the lava of the Deccan: mass extinctions', hi: 'गुजरात में डायनासोर के अंडे और दक्कन का लावा: सामूहिक विलुप्तियाँ', to: '/library/map/biology/bio-06-04-macroevolution-and-speciation-how-new-species/' },
       { en: 'A founder of evolutionary genetics who became an Indian citizen', hi: 'विकासवादी आनुवंशिकी के एक संस्थापक जो भारतीय नागरिक बने', to: '/library/map/biology/bio-06-03-evolutionary-genetics-evolution-written-in-gene/' },
       { en: 'Darwin predicted a moth he had never seen, and he was right: coevolution', hi: 'डार्विन ने एक अनदेखे पतंगे की भविष्यवाणी की, और सही निकले: सह-विकास', to: '/library/map/biology/bio-06-02-coevolution-when-species-evolve-together/' },
       { en: "From a few dozen to 891: how Gujarat's Asiatic lions bounced back", hi: 'कुछ दर्जन से 891 तक: गुजरात के एशियाई शेर कैसे लौटे', to: '/library/map/biology/bio-05-05-population-ecology-how-populations-grow-shrink/' },
-      { en: 'Panna lost every tiger by 2009, then won them back: restoration ecology', hi: 'पन्ना ने 2009 तक सारे बाघ खोए, फिर वापस पाए: पुनर्स्थापन पारिस्थितिकी', to: '/library/map/biology/bio-05-06-restoration-ecology-healing-damaged-ecosystems/' },
-      { en: 'Why Mizoram fears bamboo flowers: the rat famine called mautam', hi: 'मिज़ोरम बाँस के फूलों से क्यों डरता है: मौतम नाम का चूहा-अकाल', to: '/library/map/biology/bio-05-03-evolutionary-ecology-how-interactions-shape/' },
     ],
   },
   {
