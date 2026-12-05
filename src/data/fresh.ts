@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Biology done, Anatomy next', hi: 'पेड़ पर ताज़ा: जीव विज्ञान पूरा, अब शरीर-रचना',
     lines: [
+      { en: 'Why haematoxylin turns nuclei blue: how tissue slides are made and read', hi: 'हेमाटॉक्सिलिन केंद्रक को नीला क्यों करता है: ऊतक की स्लाइड कैसे बनती और पढ़ी जाती है', to: '/library/map/anatomy/ams-02-03-histological-staining-and-microscopy-seeing-the/' },
+      { en: 'Collagen, cartilage and the thin-fat Indian baby: what holds the body together', hi: 'कोलेजन, उपास्थि और पतला-मोटा भारतीय शिशु: शरीर को क्या जोड़े रखता है', to: '/library/map/anatomy/ams-02-01-connective-tissues-what-holds-the-body-together/' },
       { en: "A bat's wing, a whale's flipper and your arm: one body plan, many designs", hi: 'चमगादड़ का पंख, व्हेल का फ़्लिपर और आपकी बाँह: एक ढाँचा, अनेक रूप', to: '/library/map/anatomy/ams-01-01-comparative-organ-systems-one-body-plan-many/' },
       { en: 'How a fossil from Kashmir explained where whales came from', hi: 'कश्मीर के एक जीवाश्म ने कैसे बताया कि व्हेल कहाँ से आईं', to: '/library/map/anatomy/ams-01-02-evolutionary-morphology-how-body-shapes-change/' },
       { en: 'Vultures, bustards and the Birdman of India: the science of birds', hi: 'गिद्ध, गोडावण और भारत के बर्डमैन: पक्षियों का विज्ञान', to: '/library/map/biology/bio-14-06-ornithology-the-science-of-birds/' },
-      { en: 'Tigers, Gir lions and the susu of the Ganga: the science of mammals', hi: 'बाघ, गिर के शेर और गंगा की सूंस: स्तनधारियों का विज्ञान', to: '/library/map/biology/bio-14-05-mammalogy-the-science-of-mammals/' },
-      { en: 'Mahseer, karimeen and the carp that changed fish farming: the science of fish', hi: 'महसीर, करिमीन और मछली पालन बदलने वाली कार्प: मछलियों का विज्ञान', to: '/library/map/biology/bio-14-04-ichthyology-the-science-of-fish/' },
     ],
   },
   {
