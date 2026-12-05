@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Maths done, Biology next', hi: 'पेड़ पर ताज़ा: गणित पूरा, अब जीवविज्ञान',
     lines: [
+      { en: 'Petunias, worms and mRNA vaccines: the surprising life of RNA', hi: 'पेटूनिया, कृमि और mRNA टीके: RNA का अनोखा जीवन', to: '/library/map/biology/bio-10-05-rna-biology-the-molecule-that-does-everything/' },
+      { en: 'Gels, PCR and Genome India: how labs see, copy and read DNA', hi: 'जेल, PCR और जीनोम इंडिया: प्रयोगशालाएँ DNA को कैसे देखती, नक़ल करतीं और पढ़ती हैं', to: '/library/map/biology/bio-10-04-molecular-techniques-seeing-copying-and-reading/' },
       { en: 'From insulin bacteria to Bt cotton: how gene cloning changed India', hi: 'इंसुलिन बनाते जीवाणुओं से बीटी कपास तक: जीन क्लोनिंग ने भारत को कैसे बदला', to: '/library/map/biology/bio-10-03-molecular-cloning-and-recombinant-dna-cutting/' },
       { en: "Khorana's code and Ramakrishnan's ribosome: how a gene becomes a protein", hi: 'खुराना का कोड और रामकृष्णन का राइबोसोम: जीन प्रोटीन कैसे बनता है', to: '/library/map/biology/bio-10-02-gene-expression-from-gene-to-protein/' },
       { en: 'Tobacco sap, Nipah and HIV: how viruses take over our cells', hi: 'तंबाकू का रस, निपाह और एचआईवी: वायरस हमारी कोशिकाओं पर कैसे कब्ज़ा करते हैं', to: '/library/map/biology/bio-09-05-virology-the-smallest-invaders/' },
-      { en: "Ross in Secunderabad to kala-azar's retreat: India and its parasites", hi: 'सिकंदराबाद में रॉस से कालाज़ार की वापसी तक: भारत और परजीवी', to: '/library/map/biology/bio-09-04-parasitology-life-at-someone-else-s-expense/' },
-      { en: 'Why Lonar lake turned pink in 2020: the microbes that run the planet', hi: '2020 में लोनार झील गुलाबी क्यों हुई: धरती चलाने वाले सूक्ष्मजीव', to: '/library/map/biology/bio-09-02-environmental-microbiology-the-microbes-that-run/' },
     ],
   },
   {
