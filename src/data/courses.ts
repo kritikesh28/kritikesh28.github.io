@@ -10,6 +10,12 @@ type Course = { field?: string; href?: string; growing?: boolean; k: [string, st
 
 export const NEW_COURSES: Course[] = [
   {
+    field: 'BIO', growing: true,
+    k: ['New course · Biology', 'नया कोर्स · जीव विज्ञान'],
+    title: ['Biology, the full story', 'जीव विज्ञान की पूरी कहानी'],
+    text: ['From the energy in every cell to genes, ecosystems and immunity: biochemistry so far, more branches coming.', 'हर कोशिका की ऊर्जा से जीन, पारितंत्र और प्रतिरक्षा तक: अब तक जैव-रसायन, और शाखाएँ आ रही हैं।'],
+  },
+  {
     field: 'FMS',
     k: ['New course · Mathematics', 'नया कोर्स · गणित'],
     title: ['Mathematics and statistics, the full story', 'गणित और सांख्यिकी की पूरी कहानी'],
