@@ -9,38 +9,74 @@ import { langFromUrl, localizePath } from '../../i18n/config';
 const lang = langFromUrl(Astro.url);
 const hi = lang === 'hi';
 const L = (p: string) => localizePath(p, lang);
-const PICK = ['counting-days', 'room-needs-cleaning', 'relatives', 'night-before', 'missed-by-few', 'friends-settled', 'phone-reels', 'age-running-out', 'stuck-on-one', 'strange-questions', 'first-instinct'];
+const PICK = ['counting-days', 'room-needs-cleaning', 'relatives', 'night-before', 'missed-by-few', 'friends-settled', 'phone-reels', 'age-running-out', 'stuck-on-one', 'strange-questions', 'first-instinct', 'lonely-room', 'not-intelligent', 'quit-or-continue'];
 const all = TALKS.flatMap((t) => t.qs);
 const cards = PICK.map((id) => all.find((q) => q.id === id)).filter((q) => q !== undefined).map((q) => {
   const first = (hi ? q.a.hi : q.a.en)[0];
   const lines = first.split(/(?<=[.?!।])\s+/).slice(0, 2).join(' ');
   return { id: q.id, q: hi ? q.q.hi : q.q.en, a: lines };
 });
+// "How do you feel today?": each mood turns the deck to the talk about it (ids must be in PICK)
+const MOODS: [string, string, string][] = hi
+  ? [['📱', 'ध्यान नहीं लगता', 'phone-reels'], ['👀', 'दूसरों से तुलना', 'friends-settled'], ['😟', 'परीक्षा का डर', 'night-before'], ['💔', 'थोड़े से रह गया', 'missed-by-few'], ['⏳', 'उम्र निकल रही है', 'age-running-out'], ['🌙', 'अकेला लगता है', 'lonely-room'], ['🤔', 'छोड़ दूँ क्या?', 'quit-or-continue']]
+  : [['📱', 'Can’t focus', 'phone-reels'], ['👀', 'Comparing myself', 'friends-settled'], ['😟', 'Scared of the exam', 'night-before'], ['💔', 'Missed by a little', 'missed-by-few'], ['⏳', 'Running out of age', 'age-running-out'], ['🌙', 'Feeling lonely', 'lonely-room'], ['🤔', 'Should I quit?', 'quit-or-continue']];
+const topics = TALKS.map((t) => ({ icon: t.icon, title: hi ? t.title.hi : t.title.en, first: t.qs[0]?.id }));
+const nTalks = all.length;
 const W = hi
-  ? { kick: 'Mere Man Ki Baat…', tap: 'पलटिए, मेरा जवाब पढ़िए', more: 'पूरी बात पढ़िए →', next: 'एक और', all: 'सारी बातें', tag: 'जो हर अभ्यर्थी महसूस करता है' }
-  : { kick: 'Mere Man Ki Baat…', tap: 'Turn over for my answer', more: 'Read the whole talk →', next: 'Another one', all: 'All the talks', tag: 'What every aspirant feels' };
+  ? { kick: 'Mere Man Ki Baat…', tag: 'जो हर अभ्यर्थी महसूस करता है, पर कहता नहीं', intro: 'चाय की टपरी जैसी बातें: सलाह नहीं, बस वह जो मैंने महसूस किया, कितने दिन चला, और किसने मदद की।',
+      nT: 'बातें', nTo: 'विषय', nM: 'मिनट हर एक', tap: 'पलटिए, मेरा जवाब पढ़िए', more: 'पूरी बात पढ़िए →', next: 'एक और ↻', all: 'सारी बातें →',
+      mood: 'आज मन कैसा है?', moodSub: 'चुनिए, कार्ड उसी बात पर पलट जाएगा।', shelf: 'सब विषय', shareH: 'आपकी बात?', shareT: 'अपनी परेशानी लिखिए, नाम के बिना भी। अगली बात उसी पर होगी।', shareGo: 'लिखिए →' }
+  : { kick: 'Mere Man Ki Baat…', tag: 'What every aspirant feels, and few say out loud', intro: 'Talks like at a chai tapri: never advice, just what I felt, how long it lasted, and who helped me through it.',
+      nT: 'talks', nTo: 'topics', nM: 'min each', tap: 'Turn over for my answer', more: 'Read the whole talk →', next: 'Another one ↻', all: 'All the talks →',
+      mood: 'How is your mind today?', moodSub: 'Pick one and the card turns to that talk.', shareH: 'Your turn?', shareT: 'Write your own problem, even without your name. The next talk can be about it.', shareGo: 'Write to me →', shelf: 'All topics' };
 ---
 
+{/* An airy collage of separate cards (Kritikesh, 5 Dec 2026: "fill the space, but not completely; do something innovative"):
+    the intro, the flip card, a mood picker that turns the card to the right talk, the topic shelf, and an invitation. */}
 <div class="cc" data-cc>
-  <div class="cc-side">
+  <div class="k k-intro">
     <p class="cc-kick" lang="hi-Latn">{W.kick}</p>
     <p class="cc-tag">{W.tag}</p>
-    <p class="cc-btns">
-      <button type="button" class="cc-next" data-cc-next>{W.next} ↻</button>
-      <a href={L('/aspirants/')}>{W.all}</a>
-    </p>
+    <p class="cc-intro">{W.intro}</p>
+    <ul class="cc-nums">
+      <li><b>{nTalks}</b><span>{W.nT}</span></li>
+      <li><b>{TALKS.length}</b><span>{W.nTo}</span></li>
+      <li><b>3–5</b><span>{W.nM}</span></li>
+    </ul>
+    <a class="cc-all" href={L('/aspirants/')}>{W.all}</a>
   </div>
-  <ul class="cc-deck">
-    {cards.map((c, i) => (
-      <li class="cc-card" data-cc-card hidden={i > 0}>
-        <button type="button" class="cc-flip" aria-pressed="false" data-cc-flip>
-          <span class="cc-face cc-front"><span class="cc-q">“{c.q}”</span><span class="cc-hint">{W.tap}</span></span>
-          <span class="cc-face cc-back"><span class="cc-a">{c.a}</span></span>
-        </button>
-        <a class="cc-more" href={L(`/aspirants/#${c.id}`)}>{W.more}</a>
-      </li>
-    ))}
-  </ul>
+
+  <div class="k k-deck">
+    <ul class="cc-deck">
+      {cards.map((c, i) => (
+        <li class="cc-card" data-cc-card data-id={c.id} hidden={i > 0}>
+          <button type="button" class="cc-flip" aria-pressed="false" data-cc-flip>
+            <span class="cc-face cc-front"><span class="cc-q">“{c.q}”</span><span class="cc-hint">{W.tap}</span></span>
+            <span class="cc-face cc-back"><span class="cc-a">{c.a}</span></span>
+          </button>
+          <a class="cc-more" href={L(`/aspirants/#${c.id}`)}>{W.more}</a>
+        </li>
+      ))}
+    </ul>
+    <button type="button" class="cc-next" data-cc-next>{W.next}</button>
+  </div>
+
+  <div class="k k-mood">
+    <p class="cc-h">{W.mood}</p>
+    <p class="cc-sub">{W.moodSub}</p>
+    <ul class="cc-moods">{MOODS.map(([e, t, id]) => <li><a href={L(`/aspirants/#${id}`)} data-mood={id}><span aria-hidden="true">{e}</span>{t}</a></li>)}</ul>
+  </div>
+
+  <div class="k k-shelf">
+    <p class="cc-h small-h">{W.shelf}</p>
+    <ul class="cc-topics">{topics.map((t) => <li><a href={L(`/aspirants/#${t.first}`)}><span aria-hidden="true">{t.icon}</span>{t.title}</a></li>)}</ul>
+  </div>
+
+  <a class="k k-share" href={L('/aspirants/#share')}>
+    <span class="cc-h">{W.shareH}</span>
+    <span class="cc-sub">{W.shareT}</span>
+    <span class="cc-go">{W.shareGo}</span>
+  </a>
 </div>
 
 <script>
@@ -50,45 +86,97 @@ const W = hi
     if (!root) return;
     root.classList.add('js');
     const cards = [...root.querySelectorAll<HTMLElement>('[data-cc-card]')];
+    const moods = [...root.querySelectorAll<HTMLAnchorElement>('[data-mood]')];
     let at = 0;
     const show = (i: number) => {
       at = (i + cards.length) % cards.length;
       cards.forEach((c, k) => { c.hidden = k !== at; c.querySelector('[data-cc-flip]')?.setAttribute('aria-pressed', 'false'); });
+      moods.forEach((m) => m.toggleAttribute('aria-current', m.dataset.mood === cards[at].dataset.id));
     };
     root.querySelectorAll<HTMLButtonElement>('[data-cc-flip]').forEach((b) =>
       b.addEventListener('click', () => b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true'))));
     root.querySelector('[data-cc-next]')?.addEventListener('click', () => show(at + 1));
+    moods.forEach((m) => m.addEventListener('click', (e) => {
+      const i = cards.findIndex((c) => c.dataset.id === m.dataset.mood);
+      if (i < 0) return;
+      e.preventDefault();
+      show(i);
+    }));
     show(Math.floor(Math.random() * cards.length));
   });
 </script>
 
 <style>
-  .cc { display: grid; grid-template-columns: minmax(0, 14rem) minmax(0, 1fr); gap: 1.6rem; align-items: center; margin-top: 2.4rem; padding: 1.3rem 1.4rem;
-    border-radius: 20px; border: 1px solid color-mix(in srgb, #c98a2b 28%, var(--line)); background: color-mix(in srgb, var(--surface) 80%, transparent); }
-  .cc-kick { margin: 0; font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: 1.7rem; line-height: 1.1; color: var(--ink); }
-  .cc-tag { margin: 0.3rem 0 0.9rem; font-size: 0.9rem; color: var(--ink-soft); }
-  .cc-btns { display: flex; gap: 1rem; align-items: center; margin: 0; font-size: 0.9rem; }
-  .cc-next { display: none; font: inherit; font-weight: 600; color: #a8701f; background: none; border: 0; padding: 0; cursor: pointer; }
-  .cc.js .cc-next { display: inline; }
-  .cc-btns a { color: var(--ink-soft); }
-  .cc-deck { list-style: none; margin: 0; padding: 0; }
+  /* separate cards with open space between them, each with a fine gold hairline */
+  .cc { --hl: color-mix(in srgb, var(--gold) 38%, var(--line));
+    display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 26px); align-items: stretch; }
+  .k { position: relative; padding: clamp(1.1rem, 1.8vw, 1.7rem); border-radius: 22px; background: var(--surface); border: 1px solid var(--hl);
+    box-shadow: 0 18px 40px -30px rgb(29 22 54 / 0.35); transition: transform 0.35s cubic-bezier(0.3, 0.7, 0.2, 1), border-color 0.35s, box-shadow 0.35s; }
+  .k:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--gold) 70%, var(--line)); box-shadow: 0 26px 50px -30px rgb(29 22 54 / 0.45); }
+  .k-intro { grid-column: span 4; grid-row: span 2; display: flex; flex-direction: column; }
+  .k-deck { grid-column: span 5; grid-row: span 2; display: flex; flex-direction: column; justify-content: center; background: transparent; border-style: dashed; box-shadow: none; }
+  .k-deck:hover { transform: none; }
+  .k-mood { grid-column: span 3; grid-row: span 2; }
+  .k-shelf { grid-column: span 8; }
+  .k-share { grid-column: span 4; display: flex; flex-direction: column; gap: 0.35rem; text-decoration: none; color: inherit;
+    background: linear-gradient(150deg, #1d1636, #2c1f52 60%, #3b2546); border-color: rgb(242 215 166 / 0.3); overflow: hidden; }
+  .k-share::after { content: ''; position: absolute; inset: auto 0 0 0; height: 3px; background: linear-gradient(90deg, #8f7be8, #f08e70, #e0b45e); }
+
+  .cc-kick { margin: 0; font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: clamp(1.9rem, 2.8vw, 2.6rem); line-height: 1.05; color: var(--ink); }
+  .cc-tag { margin: 0.5rem 0 0.8rem; font-size: 0.95rem; font-weight: 600; color: #b07e55; }
+  .cc-intro { margin: 0; font-family: var(--font-serif); font-size: 1rem; line-height: 1.7; color: var(--ink-soft); }
+  .cc-nums { list-style: none; margin: auto 0 0; padding: 1.2rem 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem; border-top: 1px solid var(--hl); }
+  .cc-nums li { display: grid; }
+  .cc-nums b { font: 600 clamp(1.6rem, 2.4vw, 2.2rem)/1 var(--font-serif); color: var(--ink); }
+  .cc-nums span { font-size: 0.8rem; color: var(--ink-soft); }
+  .cc-all { margin-top: 1rem; font-weight: 700; color: #b07e55; text-decoration: none; }
+  .cc-all:hover { text-decoration: underline; }
+
+  .cc-h { margin: 0; font: 700 1.2rem/1.25 var(--font-serif); color: var(--ink); }
+  .k-share .cc-h { color: #fff; font-size: 1.35rem; }
+  .small-h { font: 600 0.76rem/1.4 var(--font-sans); letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 0.7rem; }
+  :global(html[lang='hi']) .small-h { letter-spacing: 0.02em; font-size: 0.88rem; }
+  .cc-sub { margin: 0.3rem 0 0.8rem; font-size: 0.88rem; line-height: 1.5; color: var(--ink-soft); }
+  .k-share .cc-sub { color: #d9d2ee; margin: 0; }
+  .cc-go { margin-top: auto; padding-top: 0.6rem; font-weight: 700; color: #e0b45e; }
+
+  .cc-moods { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.4rem; }
+  .cc-moods a { display: flex; align-items: center; gap: 0.6rem; padding: 0.5rem 0.7rem; border-radius: 12px; font-size: 0.92rem; color: var(--ink); text-decoration: none;
+    border: 1px solid transparent; transition: background 0.2s, border-color 0.2s, padding 0.2s; }
+  .cc-moods a:hover, .cc-moods a:focus-visible { background: color-mix(in srgb, #fbe4ec 60%, transparent); padding-left: 0.95rem; }
+  .cc-moods a[aria-current] { border-color: color-mix(in srgb, #d77a9a 55%, transparent); background: color-mix(in srgb, #fbe4ec 70%, transparent); font-weight: 600; }
+  :global(:root[data-theme='dark']) .cc-moods a:hover, :global(:root[data-theme='dark']) .cc-moods a[aria-current] { background: rgb(215 122 154 / 0.14); }
+
+  .cc-topics { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .cc-topics a { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.42rem 0.85rem; border-radius: 999px; border: 1px solid var(--hl); font-size: 0.88rem; color: var(--ink); text-decoration: none; transition: border-color 0.2s, transform 0.2s; }
+  .cc-topics a:hover, .cc-topics a:focus-visible { border-color: var(--gold); transform: translateY(-1px); }
+
+  /* the flip card, with two paper cards peeking behind it like a small deck */
+  .cc-deck { list-style: none; margin: 0; padding: 0; position: relative; }
+  .cc-flip { position: relative; }
+  .cc-flip::before, .cc-flip::after { content: ''; position: absolute; inset: 10px 14px -10px; border-radius: 18px; background: #f3e4c8; border: 1px solid #ead7b3; transform: rotate(2.5deg); z-index: -1; }
+  .cc-flip::after { inset: 18px 26px -18px; transform: rotate(-3deg); background: #efdcc0; z-index: -2; }
+  .k-deck { isolation: isolate; }
   .cc:not(.js) .cc-card[hidden] { display: none; }
-  .cc-flip { display: grid; width: 100%; min-height: 9.5rem; padding: 0; border: 0; background: none; cursor: pointer; perspective: 1200px; text-align: left; font: inherit; color: inherit; }
-  .cc-face { grid-area: 1 / 1; display: flex; flex-direction: column; justify-content: center; gap: 0.6rem; padding: 1.2rem 1.4rem; border-radius: 16px;
-    backface-visibility: hidden; transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1); box-shadow: 0 10px 28px rgb(60 40 10 / 0.08); }
+  .cc-flip { display: grid; width: 100%; isolation: isolate; min-height: 13rem; padding: 0; border: 0; background: none; cursor: pointer; perspective: 1200px; text-align: left; font: inherit; color: inherit; }
+  .cc-face { grid-area: 1 / 1; display: flex; flex-direction: column; justify-content: center; gap: 0.8rem; padding: 1.5rem 1.6rem; border-radius: 18px;
+    backface-visibility: hidden; transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1); box-shadow: 0 16px 34px rgb(60 40 10 / 0.12); }
   .cc-front { background: linear-gradient(135deg, #fffaf0, #f7ead2); border: 1px solid #ead7b3; }
   .cc-back { background: linear-gradient(135deg, #2a1f4d, #1d1636); color: #f3eefc; transform: rotateY(180deg); }
   .cc-flip[aria-pressed='true'] .cc-front { transform: rotateY(-180deg); }
   .cc-flip[aria-pressed='true'] .cc-back { transform: rotateY(0); }
-  .cc-q { font-family: var(--font-serif); font-size: clamp(1.1rem, 2.2vw, 1.35rem); line-height: 1.4; color: #2b2140; }
-  .cc-hint { font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; color: #a8701f; }
-  .cc-a { font-family: var(--font-serif); font-size: 1rem; line-height: 1.6; }
-  .cc-more { display: inline-block; margin-top: 0.6rem; font-size: 0.9rem; font-weight: 600; color: var(--accent); text-decoration: none; }
+  .cc-q { font-family: var(--font-serif); font-size: clamp(1.2rem, 2vw, 1.55rem); line-height: 1.4; color: #2b2140; }
+  .cc-hint { font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; color: #a8701f; }
+  .cc-a { font-family: var(--font-serif); font-size: 1.02rem; line-height: 1.65; }
+  .cc-more { display: inline-block; margin-top: 1.8rem; font-size: 0.9rem; font-weight: 600; color: var(--accent); text-decoration: none; }
   .cc-more:hover { text-decoration: underline; }
+  .cc-next { display: none; align-self: flex-start; margin-top: 0.4rem; font: inherit; font-weight: 600; font-size: 0.9rem; color: #a8701f; background: none; border: 0; padding: 0; cursor: pointer; }
+  .cc.js .cc-next { display: inline; }
   /* without JavaScript: no flipping, the answer simply shows under the question */
   .cc:not(.js) .cc-back { transform: none; }
   .cc:not(.js) .cc-flip { gap: 0.6rem; }
   .cc:not(.js) .cc-face { grid-area: auto; }
-  @media (prefers-reduced-motion: reduce) { .cc-face { transition: none; } }
-  @media (max-width: 700px) { .cc { grid-template-columns: 1fr; gap: 1rem; } }
+  @media (prefers-reduced-motion: reduce) { .cc-face, .k { transition: none; } .k:hover { transform: none; } }
+  @media (max-width: 1100px) { .k-intro { grid-column: span 6; } .k-deck { grid-column: span 6; } .k-mood { grid-column: span 12; grid-row: auto; } .k-mood .cc-moods { grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); } .k-shelf, .k-share { grid-column: span 12; } }
+  @media (max-width: 700px) { .k-intro, .k-deck { grid-column: span 12; grid-row: auto; } .k-deck { padding-bottom: 2.2rem; } }
 </style>
