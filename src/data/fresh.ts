@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Biology done, Anatomy next', hi: 'पेड़ पर ताज़ा: जीव विज्ञान पूरा, अब शरीर-रचना',
     lines: [
+      { en: 'Why a swallowed peanut goes to the right lung: the airways and lungs', hi: 'निगली मूँगफली दाएँ फेफड़े में क्यों जाती है: श्वास नलियाँ और फेफड़े', to: '/library/map/anatomy/ams-03-06-respiratory-anatomy-the-airways-and-lungs/' },
+      { en: "Phineas Gage, Parkinson's and why the left brain moves the right hand", hi: 'फ़िनियस गेज, पार्किंसन और बायाँ मस्तिष्क दायाँ हाथ क्यों चलाता है', to: '/library/map/anatomy/ams-03-05-neuroanatomy-the-map-of-the-nervous-system/' },
       { en: 'Why appendicitis pain starts at the navel: mapping the body', hi: 'अपेंडिसाइटिस का दर्द नाभि से क्यों शुरू होता है: शरीर का नक्शा', to: '/library/map/anatomy/ams-03-03-gross-and-regional-anatomy-mapping-the-body/' },
       { en: "Sushruta, Vesalius and Kolkata's first dissection in 1836: anatomy at the bedside", hi: 'सुश्रुत, वेसेलियस और 1836 में कोलकाता का पहला विच्छेदन: बिस्तर के पास शरीर-रचना', to: '/library/map/anatomy/ams-03-02-clinical-and-applied-anatomy-anatomy-at-the/' },
       { en: 'Why chicken legs are dark and breasts pale: how muscle works', hi: 'चिकन की टाँग गहरी और सीना हल्का क्यों: पेशी कैसे काम करती है', to: '/library/map/anatomy/ams-02-04-muscle-tissue-how-the-body-moves/' },
-      { en: "86 billion neurons, a squid's giant axon and Loewi's dream: nervous tissue", hi: '8,600 करोड़ न्यूरॉन, स्क्विड का विशाल एक्सॉन और लोवी का सपना: तंत्रिका ऊतक', to: '/library/map/anatomy/ams-02-05-nervous-tissue-cells-that-carry-messages/' },
-      { en: 'Why haematoxylin turns nuclei blue: how tissue slides are made and read', hi: 'हेमाटॉक्सिलिन केंद्रक को नीला क्यों करता है: ऊतक की स्लाइड कैसे बनती और पढ़ी जाती है', to: '/library/map/anatomy/ams-02-03-histological-staining-and-microscopy-seeing-the/' },
     ],
   },
   {
