@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Maths done, Biology next', hi: 'पेड़ पर ताज़ा: गणित पूरा, अब जीवविज्ञान',
     lines: [
+      { en: 'Elephants carry about 20 copies of a cancer-guarding gene: the cell cycle explained', hi: 'हाथियों में कैंसर से बचाने वाले जीन की लगभग 20 प्रतियाँ: कोशिका चक्र की कहानी', to: '/library/map/biology/bio-03-02-the-cell-cycle-and-its-checkpoints-how-a-cell/' },
+      { en: 'Why every egg and sperm is unique: mitosis, meiosis and cytokinesis', hi: 'हर अंडाणु और शुक्राणु अनोखा क्यों: समसूत्री, अर्धसूत्री विभाजन और कोशिका-द्रव्य विभाजन', to: '/library/map/biology/bio-03-03-cell-division-mitosis-meiosis-and-cytokinesis/' },
       { en: 'Bacteria that blink: building genetic clocks from a computer model', hi: 'टिमटिमाते जीवाणु: कंप्यूटर मॉडल से बनी आनुवंशिक घड़ियाँ', to: '/library/map/biology/bio-02-05-systems-biology-modelling-life-as-a-network-of/' },
       { en: 'Mapping every cell in the body: the rise of single-cell omics', hi: 'शरीर की हर कोशिका का नक्शा: एकल-कोशिका ओमिक्स का उदय', to: '/library/map/biology/bio-02-04-omics-data-analysis-reading-all-the-molecules-at/' },
       { en: 'Whales are cousins of hippos: what DNA family trees reveal', hi: 'व्हेल दरियाई घोड़े की रिश्तेदार हैं: DNA के वंश-वृक्ष क्या बताते हैं', to: '/library/map/biology/bio-02-03-molecular-phylogenetics-reading-family-trees-in/' },
-      { en: 'From a 5,400-letter virus to the complete human genome in 2022', hi: '5,400 अक्षरों वाले वायरस से 2022 के पूरे मानव जीनोम तक', to: '/library/map/biology/bio-02-02-genome-assembly-and-annotation-putting-the-book/' },
-      { en: 'About 10 crore Indians have diabetes: the chemistry of metabolism', hi: 'लगभग 10 करोड़ भारतीयों को मधुमेह: चयापचय का रसायन', to: '/library/map/biology/bio-01-04-metabolism-the-chemical-map-of-life/' },
     ],
   },
   {
