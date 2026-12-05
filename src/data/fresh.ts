@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Chemistry done, Maths growing', hi: 'पेड़ पर ताज़ा: रसायन पूरा, गणित बढ़ रहा',
     lines: [
+      { en: 'Why a counter busy 90% of the time makes a huge line: queueing theory', hi: '90% व्यस्त काउंटर पर लंबी कतार क्यों: कतार सिद्धांत', to: '/library/map/mathematics/fms-07-04-queueing-theory-the-mathematics-of-waiting/' },
+      { en: 'A game of solitaire that became the Monte Carlo method', hi: 'ताश का एक खेल जो मोंटे कार्लो विधि बन गया', to: '/library/map/mathematics/fms-07-05-simulation-and-stochastic-systems-computing-with/' },
       { en: 'One shallow setting that sank U-boats: how operations research began', hi: 'एक छोटा बदलाव जिसने पनडुब्बियाँ डुबोईं: ऑपरेशंस रिसर्च की शुरुआत', to: '/library/map/mathematics/fms-07-02-integer-and-combinatorial-optimisation/' },
       { en: 'Cheapest diet, best plan: the simplex method and shadow prices', hi: 'सबसे सस्ता भोजन, सबसे अच्छी योजना: सिंप्लेक्स विधि और छाया मूल्य', to: '/library/map/mathematics/fms-07-03-linear-and-nonlinear-programming-finding-the/' },
       { en: 'Some infinities are bigger than others: Cantor and Hilbert\'s hotel', hi: 'कुछ अनंत दूसरों से बड़े होते हैं: कैंटर और हिल्बर्ट का होटल', to: '/library/map/mathematics/fms-06-04-set-theory-collections-infinity-and-the/' },
-      { en: 'How a proof can be a computer program: type theory explained', hi: 'कोई प्रमाण कंप्यूटर प्रोग्राम कैसे हो सकता है: टाइप सिद्धांत', to: '/library/map/mathematics/fms-06-05-type-theory-where-proofs-and-programs-meet/' },
-      { en: 'What can a computer never do? Turing answered at 24, in 1936', hi: 'कंप्यूटर कभी क्या नहीं कर सकता? ट्यूरिंग ने 1936 में, 24 की उम्र में, बताया', to: '/library/map/mathematics/fms-06-01-computability-and-recursion-theory-what-can-a/' },
     ],
   },
   {
