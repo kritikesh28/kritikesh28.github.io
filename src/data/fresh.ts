@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Anatomy done, Health next', hi: 'पेड़ पर ताज़ा: शरीर-रचना पूरी, अब स्वास्थ्य और चिकित्सा',
     lines: [
+      { en: 'Stockholm gymnastics to ACL rehab: how physiotherapy heals through movement', hi: 'स्टॉकहोम जिम्नास्टिक से घुटने के लिगामेंट तक: फ़िज़ियोथेरेपी गति से कैसे ठीक करती है', to: '/library/map/health/hsm-01-03-physiotherapy-healing-through-movement/' },
+      { en: "Broca's patient \"Tan\", stuttering and safe swallowing: speech therapy", hi: 'ब्रोका का मरीज़ "टैन", हकलाना और सुरक्षित निगलना: स्पीच थेरेपी', to: '/library/map/health/hsm-01-04-speech-and-language-therapy-helping-people-talk/' },
       { en: 'Hair cells, audiograms and cochlear implants: how hearing is tested and restored', hi: 'हेयर सेल, ऑडियोग्राम और कॉक्लियर इम्प्लांट: सुनने की जाँच और इलाज', to: '/library/map/health/hsm-01-01-audiology-how-we-hear-and-how-hearing-is-tested/' },
       { en: 'Buttons, ramps and grab bars: how occupational therapy gives back everyday life', hi: 'बटन, रैंप और ग्रैब बार: ऑक्यूपेशनल थेरेपी रोज़मर्रा की ज़िंदगी कैसे लौटाती है', to: '/library/map/health/hsm-01-02-occupational-therapy-helping-people-do-the/' },
       { en: 'Sickle cells, prions and a folding funnel: how proteins find their shape', hi: 'सिकल कोशिकाएँ, प्रायन और वलन कीप: प्रोटीन अपना आकार कैसे पाते हैं', to: '/library/map/anatomy/ams-05-04-protein-structure-and-folding-from-a-string-to-a/' },
-      { en: 'Photo 51, Dorothy Hodgkin and Ramachandran: reading atoms from X-ray spots', hi: 'फ़ोटो 51, डोरोथी हॉजकिन और रामचंद्रन: एक्स-रे धब्बों से परमाणु पढ़ना', to: '/library/map/anatomy/ams-05-05-x-ray-crystallography-reading-atoms-from-spots/' },
-      { en: "A bat's wing and a whale's flipper: one body plan, many designs", hi: 'चमगादड़ का पंख और व्हेल का फ़्लिपर: एक शरीर-योजना, अनेक रूप', to: '/library/map/anatomy/ams-01-01-comparative-organ-systems-one-body-plan-many/' },
     ],
   },
   {
