@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Chemistry done, Maths growing', hi: 'पेड़ पर ताज़ा: रसायन पूरा, गणित बढ़ रहा',
     lines: [
+      { en: 'A positive test, but only a 9% chance of disease? Bayes explains', hi: 'टेस्ट पॉज़िटिव, फिर भी बीमारी की संभावना केवल 9%? बेज़ समझाते हैं', to: '/library/map/mathematics/fms-08-01-bayesian-statistics-updating-beliefs-with/' },
+      { en: 'Ice cream and drownings: how statistics tells cause from coincidence', hi: 'आइसक्रीम और डूबना: सांख्यिकी कारण और संयोग में फ़र्क़ कैसे करती है', to: '/library/map/mathematics/fms-08-02-causal-inference-telling-cause-from-coincidence/' },
       { en: 'Why a counter busy 90% of the time makes a huge line: queueing theory', hi: '90% व्यस्त काउंटर पर लंबी कतार क्यों: कतार सिद्धांत', to: '/library/map/mathematics/fms-07-04-queueing-theory-the-mathematics-of-waiting/' },
       { en: 'A game of solitaire that became the Monte Carlo method', hi: 'ताश का एक खेल जो मोंटे कार्लो विधि बन गया', to: '/library/map/mathematics/fms-07-05-simulation-and-stochastic-systems-computing-with/' },
       { en: 'One shallow setting that sank U-boats: how operations research began', hi: 'एक छोटा बदलाव जिसने पनडुब्बियाँ डुबोईं: ऑपरेशंस रिसर्च की शुरुआत', to: '/library/map/mathematics/fms-07-02-integer-and-combinatorial-optimisation/' },
-      { en: 'Cheapest diet, best plan: the simplex method and shadow prices', hi: 'सबसे सस्ता भोजन, सबसे अच्छी योजना: सिंप्लेक्स विधि और छाया मूल्य', to: '/library/map/mathematics/fms-07-03-linear-and-nonlinear-programming-finding-the/' },
-      { en: 'Some infinities are bigger than others: Cantor and Hilbert\'s hotel', hi: 'कुछ अनंत दूसरों से बड़े होते हैं: कैंटर और हिल्बर्ट का होटल', to: '/library/map/mathematics/fms-06-04-set-theory-collections-infinity-and-the/' },
     ],
   },
   {
