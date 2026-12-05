@@ -6,6 +6,8 @@
 export type Update = { d: string; en: string; hi: string; to: string };
 
 export const UPDATES: Update[] = [
+  { d: '2026-12-05', en: 'Every course as a flip flashcard: 17 courses in one sideways row', hi: 'हर कोर्स एक पलटने वाला फ़्लैशकार्ड: एक कतार में 17 कोर्स', to: '/#read' },
+  { d: '2026-12-05', en: 'The Library tree is now a living banyan in a forest, sparrows and all', hi: 'लाइब्रेरी का पेड़ अब जंगल में एक जीता-जागता बरगद, गौरैयों के साथ', to: '/#explore' },
   { d: '2026-12-05', en: 'Chemistry course begins: analytical chemistry and the chemistry of life', hi: 'रसायन का कोर्स शुरू: विश्लेषणात्मक रसायन और जीवन का रसायन', to: '/library/map/chemistry/' },
   { d: '2026-12-05', en: 'Physics, the full story: all 50 topics, 150 pages', hi: 'भौतिकी की पूरी कहानी: सभी 50 टॉपिक, 150 पन्ने', to: '/library/map/physics/' },
   { d: '2026-12-05', en: 'Astronomy and the cosmos: 30 full stories, in English and Hindi', hi: 'खगोल और ब्रह्मांड: 30 पूरी कहानियाँ, अंग्रेज़ी और हिंदी में', to: '/library/map/' },

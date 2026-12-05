@@ -28,6 +28,16 @@ const L = (p: string) => localizePath(p, lang);
 const posts = (await getPosts(lang)).slice(0, 3);
 const projects = (await getProjects(lang)).slice(0, 3);
 const subjects = subjectsIn(lang);
+const SHELF_TEXT_HI = 'बिल्कुल शुरुआत से, छोटे-छोटे पन्नों में';
+const CARDS = [
+  ...getCourses(lang),
+  { href: '/library/movies/', k: lang === 'hi' ? 'पूरी कहानियाँ · सिनेमा' : 'Full stories · Cinema', title: lang === 'hi' ? 'भारतीय सिनेमा की पूरी कहानी' : 'Indian cinema, the full story',
+    text: lang === 'hi' ? 'मूक फ़िल्मों से आज तक, बारह अध्यायों में, सवाल-जवाब के रूप में।' : 'From the silent films to today, in twelve chapters told as questions and answers.', count: lang === 'hi' ? '12 अध्याय' : '12 chapters' },
+  ...SHELVES.filter((sh) => sh.slug !== 'the-universe').map((sh) => ({
+    href: sh.url, k: lang === 'hi' ? 'अलमारी कोर्स' : 'Shelf course', title: shelfTitle(sh, lang),
+    text: lang === 'hi' ? SHELF_TEXT_HI : sh.question, count: lang === 'hi' ? `${sh.pages} छोटे पन्ने` : `${sh.pages} short pages`,
+  })),
+];
 const FOREST = '<svg viewBox="0 0 1440 400" preserveAspectRatio="none"><path class="f1" d="M-20 400 L-20 250 L-20 250 L-4 172 L12 250 Q17 189 40 189 Q63 189 69 247.06082830887306 L69 250.52550852249922 L78 169 L88 250.52550852249922 Q91 199 106 199 Q120 199 124 249.71871333735987 L124 252.37719372544927 L140 167 L157 252.37719372544927 L157 246.7442735218519 L170 160 L183 246.7442735218519 L183 245.31872437411045 L196 204 L208 245.31872437411045 Q214 199 238 199 Q262 199 268 241.97902436938688 L268 238.74942286787868 L281 184 L293 238.74942286787868 Q300 176 325 176 Q350 176 356 233.0072993310696 Q364 191 395 191 Q426 191 433 230 Q440 162 468 162 Q496 162 504 230 Q510 184 538 184 Q565 184 572 230 Q579 178 610 178 Q641 178 648 231.0509672737227 L648 232.11899436951333 L659 152 L670 232.11899436951333 L670 231.09076236112261 L684 156 L697 231.09076236112261 Q703 180 725 180 Q748 180 754 233.18459232715054 Q760 184 781 184 Q803 184 809 236.52590370715228 L809 230.88080327475518 L824 142 L838 230.88080327475518 Q843 179 860 179 Q878 179 882 231.99900803931587 Q889 173 913 173 Q938 173 944 237.78392768977827 Q952 179 985 179 Q1018 179 1026 234.57004122653444 L1026 234.07962200946247 L1039 146 L1053 234.07962200946247 Q1060 164 1090 164 Q1121 164 1128 230 Q1134 178 1159 178 Q1183 178 1189 232.88604094199835 L1189 231.99912909825616 L1205 163 L1221 231.99912909825616 Q1227 183 1251 183 Q1274 183 1280 230 Q1287 174 1313 174 Q1340 174 1346 230 L1346 230 L1357 181 L1368 230 Q1375 168 1405 168 Q1435 168 1442 231.0135304493413 L1442 234.81077889606956 L1458 161 L1474 234.81077889606956 L1460 400 Z"/><path class="f2" d="M-20 400 L-20 290 Q-10 261 28 261 Q66 261 75 290 Q83 239 117 239 Q150 239 158 285.01846394190704 Q166 239 196 239 Q227 239 234 282.71610143297676 Q241 231 266 231 Q292 231 298 278.61669587603444 Q306 245 335 245 Q364 245 371 284.55453063143136 L371 281.7734195312233 L380 219 L389 281.7734195312233 Q398 238 435 238 Q472 238 481 279.5950010654674 L481 280.32112539778535 L490 224 L500 280.32112539778535 Q509 230 549 230 Q588 230 597 275.96149411362296 Q606 224 641 224 Q675 224 684 272.1436160755007 Q693 240 727 240 Q762 240 770 277.0227398742714 Q775 235 796 235 Q816 235 821 282.7944587511369 Q829 244 857 244 Q886 244 893 285.37626952998636 Q902 253 937 253 Q973 253 982 290.4742543951212 Q988 252 1016 252 Q1043 252 1049 295.06846541809625 Q1056 266 1084 266 Q1112 266 1119 300 Q1124 245 1144 245 Q1165 245 1170 297.8960069252268 Q1176 241 1200 241 Q1223 241 1229 295.1136570800246 Q1236 252 1265 252 Q1293 252 1300 297.5881267564359 L1300 298.6434632979697 L1311 233 L1322 298.6434632979697 Q1326 250 1345 250 Q1363 250 1368 300 Q1373 252 1394 252 Q1415 252 1421 300 Q1426 261 1449 261 Q1472 261 1478 294.7051067567839 L1460 400 Z"/><path class="f3" d="M-20 400 L-20 330 Q-13 299 16 299 Q44 299 51 330 Q61 267 100 267 Q139 267 149 300 Q154 258 176 258 Q198 258 204 294.7863463108778 Q211 252 239 252 Q267 252 274 291.89859448281385 Q286 262 332 262 Q377 262 389 291.5417565730832 Q395 261 421 261 Q447 261 454 293.21057425961317 Q463 263 499 263 Q536 263 545 297.6271179453327 Q551 265 574 265 Q598 265 604 299.6840556497678 Q611 279 642 279 Q672 279 679 300 Q688 266 723 266 Q759 266 768 300 Q778 262 820 262 Q862 262 873 300 Q884 270 929 270 Q973 270 985 298.7395608480089 Q996 278 1043 278 Q1090 278 1102 300 Q1109 256 1137 256 Q1165 256 1171 295.631626322408 Q1181 269 1221 269 Q1261 269 1271 294.86556872193717 Q1279 268 1312 268 Q1344 268 1352 294.9524845278859 Q1362 258 1400 258 Q1439 258 1448 295.9733738167502 Q1461 261 1509 261 Q1557 261 1569 298.1571594563698 L1460 400 Z"/></svg>';
 const T = pick({
   en: {
@@ -53,6 +63,7 @@ const T = pick({
     liveEyebrow: 'Live project', liveTitle: 'Where New York takes a taxi, hour by hour',
     pfEyebrow: 'Portfolio', pfTitle: 'Things I build, study and make', pfAll: 'All work →', pfSoon: 'coming soon',
     rdEyebrow: 'Read deeper', rdTitle: 'Newly added courses, and long reads', rdText: 'When two minutes is not enough: whole courses you can read start to finish, newest first, and longer essays, each sitting on its own branch of the tree.',
+    fcHint: 'Scroll sideways for every course', fcN: 'courses', fcFlip: 'Flip', fcPrev: 'Previous courses', fcNext: 'More courses',
     rdCourseK: 'Short course · Astronomy', rdCourse: 'The Universe: from the first second to you', rdCourseX: 'Twelve short steps, from the Big Bang to the atoms in your body.', rdCourseGo: 'Start the course →',
   },
   hi: {
@@ -78,6 +89,7 @@ const T = pick({
     liveEyebrow: 'लाइव प्रोजेक्ट', liveTitle: 'न्यूयॉर्क में लोग टैक्सी कहाँ से लेते हैं, घंटे-दर-घंटे',
     pfEyebrow: 'मेरा काम', pfTitle: 'जो बनाया, पढ़ा और रचा', pfAll: 'सारा काम →', pfSoon: 'जल्द',
     rdEyebrow: 'गहराई से पढ़िए', rdTitle: 'नए जुड़े कोर्स, और लंबे लेख', rdText: 'जब दो मिनट काफ़ी न हों: शुरू से अंत तक पढ़े जा सकने वाले पूरे कोर्स, सबसे नया पहले, और लंबे लेख, हर एक पेड़ की अपनी शाखा पर।',
+    fcHint: 'सारे कोर्स देखने के लिए बगल में स्क्रॉल कीजिए', fcN: 'कोर्स', fcFlip: 'पलटिए', fcPrev: 'पिछले कोर्स', fcNext: 'और कोर्स',
     rdCourseK: 'छोटा कोर्स · खगोल विज्ञान', rdCourse: 'ब्रह्मांड: पहले पल से आप तक', rdCourseX: 'बिग बैंग से आपके शरीर के परमाणुओं तक, बारह छोटे कदम।', rdCourseGo: 'कोर्स शुरू करें →',
   },
 }, lang);
@@ -228,18 +240,33 @@ const T = pick({
       <p class="eyebrow">{T.rdEyebrow}</p>
       <h2>{T.rdTitle}</h2>
       <p class="muted narrow">{T.rdText}</p>
-      <div class="deep">
-        {getCourses(lang).map((c) => (
-          <a class="course" href={L(c.href)}>
-            <span class="small k">{c.k}</span>
-            <strong>{c.title}</strong>
-            <span class="small">{c.text}</span>
-            {c.count && <span class="small n">{c.count}</span>}
-            <span class="go">{T.rdCourseGo}</span>
-          </a>
-        ))}
-        {posts.map((post) => <PostCard post={post} />)}
+      {/* every course as a flip flashcard in a sideways scroller (Kritikesh, 5 Dec 2026): the tree courses first (newest
+          first, src/data/courses.ts), then Indian cinema's full stories and the encyclopedic shelves */}
+      <div class="fc" data-fc>
+        <div class="fc-bar">
+          <p class="fc-hint" aria-hidden="true"><span class="mouse"><span class="wheel"></span></span>{T.fcHint}</p>
+          <span class="fc-count">{CARDS.length} {T.fcN}</span>
+          <span class="fc-arrows"><button type="button" data-fc-prev aria-label={T.fcPrev}>←</button><button type="button" data-fc-next aria-label={T.fcNext}>→</button></span>
+        </div>
+        <ul class="fc-row" data-fc-row tabindex="0" aria-label={T.rdTitle}>
+          {CARDS.map((c, i) => (
+            <li class:list={['fc-card', `t${i % 4}`]} data-fc-card>
+              <div class="fc-face fc-front">
+                <span class="k">{c.k}</span>
+                <a class="fc-title" href={L(c.href)}>{c.title}</a>
+                {c.count && <span class="n">{c.count}</span>}
+                <button type="button" class="fc-flip" data-fc-flip>{T.fcFlip} ↻</button>
+              </div>
+              <div class="fc-face fc-back">
+                <p>{c.text}</p>
+                <a class="go" href={L(c.href)}>{T.rdCourseGo}</a>
+                <button type="button" class="fc-flip" data-fc-flip>↺</button>
+              </div>
+            </li>
+          ))}
+        </ul>
       </div>
+      <div class="deep">{posts.map((post) => <PostCard post={post} />)}</div>
     </div>
   </section>
 
@@ -249,6 +276,29 @@ const T = pick({
 
 <script>
   import { onPage } from '../../scripts/page';
+  // course flashcards: the arrows move one card; Flip turns a card over (hover does it too on a mouse)
+  onPage((signal) => {
+    const root = document.querySelector<HTMLElement>('[data-fc]');
+    if (!root) return;
+    const row = root.querySelector<HTMLElement>('[data-fc-row]')!;
+    const prev = root.querySelector<HTMLButtonElement>('[data-fc-prev]')!;
+    const next = root.querySelector<HTMLButtonElement>('[data-fc-next]')!;
+    const step = () => (row.querySelector<HTMLElement>('[data-fc-card]')?.offsetWidth ?? 300) + 18;
+    const mark = () => { prev.disabled = row.scrollLeft < 4; next.disabled = row.scrollLeft + row.clientWidth >= row.scrollWidth - 4; };
+    prev.addEventListener('click', () => row.scrollBy({ left: -step(), behavior: 'smooth' }), { signal });
+    next.addEventListener('click', () => row.scrollBy({ left: step(), behavior: 'smooth' }), { signal });
+    row.addEventListener('scroll', mark, { passive: true, signal });
+    // a mouse wheel over the cards moves them sideways, until the first or last card, then the page scrolls on
+    row.addEventListener('wheel', (e) => {
+      if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+      const end = row.scrollLeft + row.clientWidth >= row.scrollWidth - 2, start = row.scrollLeft <= 2;
+      if ((e.deltaY > 0 && end) || (e.deltaY < 0 && start)) return;
+      row.scrollLeft += e.deltaY; e.preventDefault();
+    }, { passive: false, signal });
+    root.querySelectorAll<HTMLButtonElement>('[data-fc-flip]').forEach((b) => b.addEventListener('click', () => b.closest('[data-fc-card]')?.classList.toggle('flipped'), { signal }));
+    mark();
+  });
+
   // the "About me" timeline scroller: fades the edge that has more to read, and the arrows step one entry up or down
   onPage((signal) => {
     const root = document.querySelector<HTMLElement>('[data-tl]');
@@ -398,13 +448,47 @@ const T = pick({
   .subj a span { width: 1.4em; text-align: center; }
 
   .grid3 { display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
-  .deep { display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); margin-top: 1rem; }
-  .course { display: flex; flex-direction: column; gap: 0.4rem; padding: 1.3rem; border-radius: 20px; text-decoration: none; color: #f6e7c8; background: radial-gradient(120% 120% at 100% 0%, #3a2c6b, #1d1636 60%, #15112b); transition: transform 0.25s; }
-  .course:hover { color: #f6e7c8; transform: translateY(-3px); }
-  .course strong { font-family: var(--font-serif); font-size: 1.3rem; color: #fff3dc; line-height: 1.25; }
-  .course .n { color: #d9c7f2; }
-  .course .k { letter-spacing: 0.12em; text-transform: uppercase; color: #e8c584; }
-  .course .go { margin-top: auto; padding-top: 0.6rem; font-weight: 600; color: #f2d7a6; }
+  .deep { display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); margin-top: 1.6rem; }
+
+  /* course flashcards: a sideways scroller, four cards in view; each card flips (hover, or the Flip button) */
+  .fc { margin-top: 1.2rem; }
+  .fc-bar { display: flex; align-items: center; gap: 1rem; margin-bottom: 0.8rem; }
+  .fc-hint { display: flex; align-items: center; gap: 0.5rem; margin: 0; font-size: 0.76rem; letter-spacing: 0.14em; text-transform: uppercase; color: #b07e55; }
+  :global(html[lang='hi']) .fc-hint { letter-spacing: 0.02em; font-size: 0.85rem; }
+  .fc-hint .mouse { position: relative; width: 22px; height: 15px; border: 1.5px solid currentColor; border-radius: 8px; }
+  .fc-hint .wheel { position: absolute; top: 50%; left: 4px; width: 4px; height: 2px; margin-top: -1px; border-radius: 2px; background: currentColor; animation: fc-roll 1.6s ease-in-out infinite; }
+  @keyframes fc-roll { 0% { opacity: 0; transform: translateX(-2px); } 40% { opacity: 1; } 100% { opacity: 0; transform: translateX(9px); } }
+  .fc-count { font-size: 0.85rem; color: var(--ink-soft); }
+  .fc-arrows { margin-left: auto; display: flex; gap: 0.4rem; }
+  .fc-arrows button { width: 36px; height: 36px; border-radius: 50%; border: 1px solid color-mix(in srgb, var(--gold) 55%, var(--line)); background: var(--surface); color: var(--ink); cursor: pointer; transition: background 0.2s, transform 0.2s; }
+  .fc-arrows button:hover { background: color-mix(in srgb, var(--gold) 25%, var(--surface)); transform: scale(1.08); }
+  .fc-arrows button:disabled { opacity: 0.3; cursor: default; transform: none; }
+  .fc-row { list-style: none; margin: 0; padding: 0.4rem 0.2rem 1rem; display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 3 * 18px) / 4); gap: 18px;
+    overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; overscroll-behavior-x: contain; outline: none; }
+  .fc-row:focus-visible { box-shadow: 0 0 0 2px var(--gold); border-radius: 12px; }
+  .fc-card { position: relative; display: grid; min-height: 15rem; perspective: 1200px; scroll-snap-align: start; }
+  .fc-face { grid-area: 1 / 1; display: flex; flex-direction: column; gap: 0.5rem; padding: 1.3rem; border-radius: 20px; backface-visibility: hidden;
+    transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1); box-shadow: 0 18px 40px -26px rgb(29 22 54 / 0.5); }
+  .fc-front { color: #f6e7c8; background: radial-gradient(120% 120% at 100% 0%, #3a2c6b, #1d1636 60%, #15112b); }
+  .t1 .fc-front { background: radial-gradient(120% 120% at 100% 0%, #2f5a48, #17302a 60%, #10241f); }
+  .t2 .fc-front { background: radial-gradient(120% 120% at 100% 0%, #6b3a2c, #36201a 60%, #241411); }
+  .t3 .fc-front { background: radial-gradient(120% 120% at 100% 0%, #2c4a6b, #172a3d 60%, #101c2b); }
+  .fc-back { background: linear-gradient(135deg, #fffaf0, #f7ead2); border: 1px solid #ead7b3; color: #2b2140; transform: rotateY(180deg); }
+  .fc-card.flipped .fc-front { transform: rotateY(-180deg); }
+  .fc-card.flipped .fc-back { transform: rotateY(0); }
+  @media (hover: hover) { .fc-card:hover .fc-front { transform: rotateY(-180deg); } .fc-card:hover .fc-back { transform: rotateY(0); } }
+  .fc-front .k { font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase; color: #e8c584; }
+  .fc-title { font: 600 1.35rem/1.25 var(--font-serif); color: #fff3dc; text-decoration: none; }
+  .fc-front .n { font-size: 0.85rem; color: #d9c7f2; }
+  .fc-flip { margin-top: auto; align-self: flex-start; font: inherit; font-size: 0.82rem; font-weight: 600; color: inherit; opacity: 0.8; background: none; border: 0; padding: 0; cursor: pointer; }
+  .fc-back p { margin: 0; font-family: var(--font-serif); font-size: 1.02rem; line-height: 1.6; }
+  .fc-back .go { margin-top: auto; font-weight: 700; color: #8a5a2b; text-decoration: none; }
+  .fc-back .go:hover { text-decoration: underline; }
+  .fc-back .fc-flip { position: absolute; right: 1rem; bottom: 1rem; color: #8a5a2b; margin: 0; }
+  :global(html:not(.js)) .fc-back { transform: none; position: relative; }
+  @media (max-width: 1100px) { .fc-row { grid-auto-columns: calc((100% - 18px) / 2); } }
+  @media (max-width: 560px) { .fc-row { grid-auto-columns: 82%; } }
+  @media (prefers-reduced-motion: reduce) { .fc-face { transition: none; } .fc-hint .wheel { animation: none; } }
 
   @media (max-width: 1080px) { .me { grid-template-columns: 180px minmax(0, 1fr); } .me-photo { width: 180px; height: 180px; } .tl { grid-column: 1 / -1; max-width: 34rem; } }
   @media (max-width: 860px) {
