@@ -10,13 +10,23 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Physics done, Chemistry growing', hi: 'पेड़ पर ताज़ा: भौतिकी पूरी, रसायन बढ़ रहा',
+    en: 'Fresh on the tree: Chemistry done, Maths next', hi: 'पेड़ पर ताज़ा: रसायन पूरा, अब गणित',
+    lines: [
+      { en: 'Chemistry, the full story: all 39 topics, 117 pages, now open', hi: 'रसायन की पूरी कहानी: सभी 39 टॉपिक, 117 पन्ने, अब खुले', to: '/library/map/chemistry/' },
+      { en: "Marie Curie's notebooks are still radioactive: the story of isotopes", hi: 'मैरी क्यूरी की नोटबुक आज भी रेडियोधर्मी हैं: समस्थानिकों की कहानी', to: '/library/map/chemistry/che-09-01-isotopes-and-radioactivity-when-atoms-change/' },
+      { en: 'Fission worked out on a walk in the snow: Lise Meitner and the split atom', hi: 'बर्फ़ में टहलते हुए सुलझा विखंडन: लीज़ माइटनर और टूटा परमाणु', to: '/library/map/chemistry/che-09-02-nuclear-reactions-and-radiochemistry-splitting/' },
+      { en: 'Only 9% of plastic waste gets recycled: can chemistry fix it?', hi: 'केवल 9% प्लास्टिक कचरा रीसायकल होता है: क्या रसायन इसे सुधार सकता है?', to: '/library/map/chemistry/che-08-03-polymer-synthesis-linking-small-molecules-into/' },
+      { en: 'Physics, the full story: all 50 topics, 150 pages, now open', hi: 'भौतिकी की पूरी कहानी: सभी 50 टॉपिक, 150 पन्ने, अब खुले', to: '/library/map/physics/' },
+    ],
+  },
+  {
+    en: 'Chemistry, from atoms to plastics', hi: 'रसायन, परमाणुओं से प्लास्टिक तक',
     lines: [
       { en: 'Bags, buckets and bulletproof vests: how polymer chains decide', hi: 'थैली, बाल्टी और बुलेटप्रूफ़ जैकेट: बहुलक शृंखलाएँ कैसे तय करती हैं', to: '/library/map/chemistry/che-08-02-polymer-structure-and-properties-why-plastics/' },
-      { en: 'Only 9% of plastic waste gets recycled: can chemistry fix it?', hi: 'केवल 9% प्लास्टिक कचरा रीसायकल होता है: क्या रसायन इसे सुधार सकता है?', to: '/library/map/chemistry/che-08-03-polymer-synthesis-linking-small-molecules-into/' },
+      { en: "How a German lab dye ended India's indigo farms, and Champaran", hi: 'कैसे एक जर्मन प्रयोगशाला के रंग ने भारत की नील खेती ख़त्म की, और चंपारण', to: '/library/map/chemistry/che-06-01-aromaticity-and-aromatic-compounds-the-puzzle-of/' },
       { en: 'Why food cooks slowly in Leh, and how a pressure cooker wins', hi: 'लेह में खाना देर से क्यों पकता है, और प्रेशर कुकर कैसे जीतता है', to: '/library/map/chemistry/che-07-07-thermodynamics-and-chemical-equilibrium-which/' },
       { en: 'How alum clears muddy water: the chemistry of surfaces', hi: 'फिटकरी मटमैला पानी कैसे साफ़ करती है: सतहों का रसायन', to: '/library/map/chemistry/che-07-06-surface-chemistry-where-substances-meet/' },
-      { en: 'Physics, the full story: all 50 topics, 150 pages, now open', hi: 'भौतिकी की पूरी कहानी: सभी 50 टॉपिक, 150 पन्ने, अब खुले', to: '/library/map/physics/' },
+      { en: 'From a frog\'s twitching leg to your phone battery: electrochemistry', hi: 'मेंढक की फड़कती टाँग से आपके फ़ोन की बैटरी तक: विद्युत-रसायन', to: '/library/map/chemistry/che-07-02-electrochemistry-where-chemistry-meets/' },
     ],
   },
   {
@@ -57,16 +67,6 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
       { en: 'How is chikankari, the shadow-work of Lucknow, made?', hi: 'लखनऊ की चिकनकारी कैसे बनती है?', to: ['embroidery', 2] },
       { en: 'Why was the sewing machine called a freedom machine?', hi: 'सिलाई मशीन को आज़ादी की मशीन क्यों कहा गया?', to: ['sewing', 3] },
       { en: 'Why does every phulkari tell a family story?', hi: 'हर फुलकारी एक परिवार की कहानी क्यों कहती है?', to: ['embroidery', 3] },
-    ],
-  },
-  {
-    en: 'How things work', hi: 'चीज़ें कैसे काम करती हैं',
-    lines: [
-      { en: 'Why did the wheel take so long to invent?', hi: 'पहिए का आविष्कार इतनी देर से क्यों हुआ?', to: ['technology', 1] },
-      { en: 'How does a fridge make cold out of electricity?', hi: 'फ्रिज बिजली से ठंडक कैसे बनाता है?', to: ['technology', 4] },
-      { en: 'How does the internet reach the phone in your hand?', hi: 'इंटरनेट आपके हाथ के फ़ोन तक कैसे पहुँचता है?', to: ['technology', 5] },
-      { en: 'Is space really empty? Not quite', hi: 'क्या अंतरिक्ष सच में ख़ाली है? पूरी तरह नहीं', to: '/library/the-universe/is-space-really-empty/' },
-      { en: 'Where did the atoms in your body come from?', hi: 'आपके शरीर के परमाणु कहाँ से आए?', to: '/library/the-universe/where-did-your-atoms-come-from/' },
     ],
   },
 ];
