@@ -73,7 +73,7 @@ In **1975** **Mary-Claire King** and **Allan Wilson** noted that human and chimp
 
 **Did you know?** In fruit flies, switching on a single master gene called **eyeless** in the wrong place can grow extra eyes on legs or wings.
 
-**Sources:** [Gene regulatory network (Wikipedia)](https://en.wikipedia.org/wiki/Gene_regulatory_network) · [Eric H. Davidson (Wikipedia)](https://en.wikipedia.org/wiki/Eric_H._Davidson) · [Network motif (Wikipedia)](https://en.wikipedia.org/wiki/Network_motif) · [Mary-Claire King (Wikipedia)](https://en.wikipedia.org/wiki/Mary-Claire_King) · [Eyeless (Wikipedia)](https://en.wikipedia.org/wiki/Eyeless)
+**Sources:** [Gene regulatory network (Wikipedia)](https://en.wikipedia.org/wiki/Gene_regulatory_network) · [Eric H. Davidson (Wikipedia)](https://en.wikipedia.org/wiki/Eric_H._Davidson) · [Network motif (Wikipedia)](https://en.wikipedia.org/wiki/Network_motif) · [Mary-Claire King (Wikipedia)](https://en.wikipedia.org/wiki/Mary-Claire_King) · [PAX6 (Wikipedia)](https://en.wikipedia.org/wiki/PAX6)
 
 **Next:** Regulation works on a genome with its own layout. How is the genome organised, from genes and repeats to chromosomes folded in three dimensions?
 
