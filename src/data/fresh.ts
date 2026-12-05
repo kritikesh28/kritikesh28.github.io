@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Maths done, Biology next', hi: 'पेड़ पर ताज़ा: गणित पूरा, अब जीवविज्ञान',
     lines: [
+      { en: 'Why Lonar lake turned pink in 2020: the microbes that run the planet', hi: '2020 में लोनार झील गुलाबी क्यों हुई: धरती चलाने वाले सूक्ष्मजीव', to: '/library/map/biology/bio-09-02-environmental-microbiology-the-microbes-that-run/' },
+      { en: 'Black fungus, termite mushrooms and penicillin: the hidden kingdom of fungi', hi: 'ब्लैक फ़ंगस, दीमक-मशरूम और पेनिसिलिन: कवकों का छिपा जगत', to: '/library/map/biology/bio-09-03-mycology-the-hidden-kingdom-of-fungi/' },
       { en: "From Jenner's cowpox to India's last polio case in 2011: vaccines", hi: 'जेनर के काउपॉक्स से 2011 में भारत के आख़िरी पोलियो मामले तक: टीके', to: '/library/map/biology/bio-08-08-vaccinology-training-the-immune-system-before/' },
       { en: 'Why the BCG shot may protect babies from more than TB: innate immunity', hi: 'BCG टीका शायद टीबी से ज़्यादा क्यों बचाता है: जन्मजात प्रतिरक्षा', to: '/library/map/biology/bio-08-07-innate-immunity-the-body-s-first-fast-line-of/' },
       { en: "India's own CAR-T cancer therapy, made at IIT Bombay: the cells of immunity", hi: 'IIT बॉम्बे में बनी भारत की अपनी CAR-T कैंसर चिकित्सा: प्रतिरक्षा की कोशिकाएँ', to: '/library/map/biology/bio-08-04-cellular-immunology-the-many-cells-of-the-immune/' },
-      { en: 'How aspirin calms pain and swelling: inside inflammation', hi: 'एस्पिरिन दर्द और सूजन को कैसे शांत करती है: सूजन के भीतर', to: '/library/map/biology/bio-08-06-inflammation-the-body-s-alarm-and-repair/' },
-      { en: "Antivenom for India's big four snakes: how antibodies disarm enemies", hi: 'भारत के चार बड़े साँपों का प्रतिविष: एंटीबॉडी दुश्मनों को कैसे निहत्था करती हैं', to: '/library/map/biology/bio-08-02-antibody-structure-and-function-the-y-shaped/' },
     ],
   },
   {
