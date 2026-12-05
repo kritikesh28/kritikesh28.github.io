@@ -12,10 +12,10 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Physics done, Chemistry growing', hi: 'पेड़ पर ताज़ा: भौतिकी पूरी, रसायन बढ़ रहा',
     lines: [
+      { en: 'Why food cooks slowly in Leh, and how a pressure cooker wins', hi: 'लेह में खाना देर से क्यों पकता है, और प्रेशर कुकर कैसे जीतता है', to: '/library/map/chemistry/che-07-07-thermodynamics-and-chemical-equilibrium-which/' },
+      { en: 'How alum clears muddy water: the chemistry of surfaces', hi: 'फिटकरी मटमैला पानी कैसे साफ़ करती है: सतहों का रसायन', to: '/library/map/chemistry/che-07-06-surface-chemistry-where-substances-meet/' },
       { en: 'From a frog\'s twitching leg to your phone battery: electrochemistry', hi: 'मेंढक की फड़कती टाँग से आपके फ़ोन की बैटरी तक: विद्युत-रसायन', to: '/library/map/chemistry/che-07-02-electrochemistry-where-chemistry-meets/' },
       { en: 'Mirror-image molecules: why one form of a drug heals and its twin harms', hi: 'दर्पण-प्रतिबिंब अणु: किसी दवा का एक रूप ठीक क्यों करता है और उसका जुड़वाँ नुक़सान', to: '/library/map/chemistry/che-06-05-stereochemistry-the-left-and-right-hands-of/' },
-      { en: "How a German lab dye ended India's indigo farms, and Champaran", hi: 'कैसे एक जर्मन प्रयोगशाला के रंग ने भारत की नील खेती ख़त्म की, और चंपारण', to: '/library/map/chemistry/che-06-01-aromaticity-and-aromatic-compounds-the-puzzle-of/' },
-      { en: "Sarpagandha to reserpine: India's plants in the medicine chest", hi: 'सर्पगंधा से रिसर्पीन तक: दवाओं के ख़ज़ाने में भारत के पौधे', to: '/library/map/chemistry/che-06-03-natural-products-chemistry-medicines-from-plants/' },
       { en: 'Physics, the full story: all 50 topics, 150 pages, now open', hi: 'भौतिकी की पूरी कहानी: सभी 50 टॉपिक, 150 पन्ने, अब खुले', to: '/library/map/physics/' },
     ],
   },
