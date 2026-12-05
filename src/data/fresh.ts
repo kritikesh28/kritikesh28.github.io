@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Maths done, Biology next', hi: 'पेड़ पर ताज़ा: गणित पूरा, अब जीवविज्ञान',
     lines: [
+      { en: 'Tobacco sap, Nipah and HIV: how viruses take over our cells', hi: 'तंबाकू का रस, निपाह और एचआईवी: वायरस हमारी कोशिकाओं पर कैसे कब्ज़ा करते हैं', to: '/library/map/biology/bio-09-05-virology-the-smallest-invaders/' },
+      { en: "Ross in Secunderabad to kala-azar's retreat: India and its parasites", hi: 'सिकंदराबाद में रॉस से कालाज़ार की वापसी तक: भारत और परजीवी', to: '/library/map/biology/bio-09-04-parasitology-life-at-someone-else-s-expense/' },
       { en: 'Why Lonar lake turned pink in 2020: the microbes that run the planet', hi: '2020 में लोनार झील गुलाबी क्यों हुई: धरती चलाने वाले सूक्ष्मजीव', to: '/library/map/biology/bio-09-02-environmental-microbiology-the-microbes-that-run/' },
       { en: 'Black fungus, termite mushrooms and penicillin: the hidden kingdom of fungi', hi: 'ब्लैक फ़ंगस, दीमक-मशरूम और पेनिसिलिन: कवकों का छिपा जगत', to: '/library/map/biology/bio-09-03-mycology-the-hidden-kingdom-of-fungi/' },
       { en: "From Jenner's cowpox to India's last polio case in 2011: vaccines", hi: 'जेनर के काउपॉक्स से 2011 में भारत के आख़िरी पोलियो मामले तक: टीके', to: '/library/map/biology/bio-08-08-vaccinology-training-the-immune-system-before/' },
-      { en: 'Why the BCG shot may protect babies from more than TB: innate immunity', hi: 'BCG टीका शायद टीबी से ज़्यादा क्यों बचाता है: जन्मजात प्रतिरक्षा', to: '/library/map/biology/bio-08-07-innate-immunity-the-body-s-first-fast-line-of/' },
-      { en: "India's own CAR-T cancer therapy, made at IIT Bombay: the cells of immunity", hi: 'IIT बॉम्बे में बनी भारत की अपनी CAR-T कैंसर चिकित्सा: प्रतिरक्षा की कोशिकाएँ', to: '/library/map/biology/bio-08-04-cellular-immunology-the-many-cells-of-the-immune/' },
     ],
   },
   {
