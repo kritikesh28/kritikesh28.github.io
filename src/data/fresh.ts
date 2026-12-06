@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Anatomy done, Health next', hi: 'पेड़ पर ताज़ा: शरीर-रचना पूरी, अब स्वास्थ्य और चिकित्सा',
     lines: [
+      { en: "Neurology and oncology: strokes, epilepsy, Parkinson's and cancer care", hi: 'तंत्रिका और कैंसर चिकित्सा: स्ट्रोक, मिर्गी, पार्किंसन और कैंसर देखभाल', to: '/library/map/health/hsm-02-07-neurology-the-brain-spinal-cord-and-nerves/' },
+      { en: 'Ophthalmology: cataract, Aravind and eye donation', hi: 'नेत्र चिकित्सा: मोतियाबिंद, अरविंद और नेत्रदान', to: '/library/map/health/hsm-02-09-ophthalmology-caring-for-the-eyes-and-sight/' },
       { en: 'Gastroenterology: endoscopes, ulcers, the liver and ORS', hi: 'पाचन-तंत्र चिकित्सा: एंडोस्कोप, अल्सर, यकृत और ओआरएस', to: '/library/map/health/hsm-02-04-gastroenterology-the-gut-the-liver-and-digestion/' },
       { en: 'Family medicine and infections: GPs, ASHAs, TB and antibiotics', hi: 'पारिवारिक चिकित्सा और संक्रमण: जीपी, आशा, टीबी और एंटीबायोटिक', to: '/library/map/health/hsm-02-06-infectious-diseases-germs-epidemics-and-cures/' },
       { en: "Einthoven's ECG to Gr\u00fcntzig's balloon: how cardiology cares for the heart", hi: 'आइंटहोवन के ईसीजी से ग्रुएंट्ज़िग के बैलून तक: हृदय रोग विज्ञान दिल की देखभाल कैसे करता है', to: '/library/map/health/hsm-02-01-cardiology-caring-for-the-heart/' },
-      { en: 'Stubborn ringworm, leprosy and vitiligo: what dermatology knows about skin', hi: 'ज़िद्दी दाद, कुष्ठ और सफ़ेद दाग़: त्वचा के बारे में त्वचा विज्ञान क्या जानता है', to: '/library/map/health/hsm-02-02-dermatology-the-science-of-skin-hair-and-nails/' },
-      { en: 'Stockholm gymnastics to ACL rehab: how physiotherapy heals through movement', hi: 'स्टॉकहोम जिम्नास्टिक से घुटने के लिगामेंट तक: फ़िज़ियोथेरेपी गति से कैसे ठीक करती है', to: '/library/map/health/hsm-01-03-physiotherapy-healing-through-movement/' },
     ],
   },
   {
