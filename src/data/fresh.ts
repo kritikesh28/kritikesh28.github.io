@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Anatomy done, Health next', hi: 'पेड़ पर ताज़ा: शरीर-रचना पूरी, अब स्वास्थ्य और चिकित्सा',
     lines: [
+      { en: 'Public health: disease surveillance, Bhopal and silicosis', hi: 'जन स्वास्थ्य: रोग निगरानी, भोपाल और सिलिकोसिस', to: '/library/map/health/hsm-05-01-disease-surveillance-public-health-s-early/' },
+      { en: 'Global health: WHO, Gavi, Vaccine Maitri and the Pandemic Agreement', hi: 'वैश्विक स्वास्थ्य: WHO, गावी, वैक्सीन मैत्री और महामारी समझौता', to: '/library/map/health/hsm-05-03-global-health-working-together-across-borders/' },
       { en: 'Pathology: biopsies, frozen sections and FNAC', hi: 'विकृति विज्ञान: बायोप्सी, फ़्रोज़न सेक्शन और एफ़एनएसी', to: '/library/map/health/hsm-04-04-histopathology-and-cytopathology-diagnosis-under/' },
       { en: 'Radiology: X-rays, CT, ultrasound, MRI and PET', hi: 'रेडियोलॉजी: एक्स-रे, सीटी, अल्ट्रासाउंड, एमआरआई और पीईटी', to: '/library/map/health/hsm-04-05-medical-imaging-and-radiology-seeing-inside-the/' },
       { en: 'Lab medicine: blood tests, Gram stains and PCR', hi: 'प्रयोगशाला चिकित्सा: रक्त जाँच, ग्राम स्टेन और पीसीआर', to: '/library/map/health/hsm-04-01-clinical-biochemistry-what-a-blood-test-tells/' },
-      { en: 'Haematology: blood counts, anaemia and the Bombay blood group', hi: 'रक्त विज्ञान: ब्लड काउंट, एनीमिया और बॉम्बे ब्लड ग्रुप', to: '/library/map/health/hsm-04-03-haematology-blood-cells-anaemia-and-blood/' },
-      { en: 'Orthodontics and gum care: braces, aligners and periodontitis', hi: 'ऑर्थोडॉन्टिक्स और मसूड़ों की देखभाल: ब्रेसेस, एलाइनर और पेरियोडोंटाइटिस', to: '/library/map/health/hsm-03-04-orthodontics-moving-teeth-and-guiding-jaws/' },
     ],
   },
   {
