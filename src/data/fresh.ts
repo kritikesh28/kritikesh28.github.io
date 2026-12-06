@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Anatomy done, Health next', hi: 'पेड़ पर ताज़ा: शरीर-रचना पूरी, अब स्वास्थ्य और चिकित्सा',
     lines: [
+      { en: 'Lab medicine: blood tests, Gram stains and PCR', hi: 'प्रयोगशाला चिकित्सा: रक्त जाँच, ग्राम स्टेन और पीसीआर', to: '/library/map/health/hsm-04-01-clinical-biochemistry-what-a-blood-test-tells/' },
+      { en: 'Haematology: blood counts, anaemia and the Bombay blood group', hi: 'रक्त विज्ञान: ब्लड काउंट, एनीमिया और बॉम्बे ब्लड ग्रुप', to: '/library/map/health/hsm-04-03-haematology-blood-cells-anaemia-and-blood/' },
       { en: 'Orthodontics and gum care: braces, aligners and periodontitis', hi: 'ऑर्थोडॉन्टिक्स और मसूड़ों की देखभाल: ब्रेसेस, एलाइनर और पेरियोडोंटाइटिस', to: '/library/map/health/hsm-03-04-orthodontics-moving-teeth-and-guiding-jaws/' },
       { en: 'Prosthodontics: crowns, dentures and Waterloo teeth', hi: 'प्रोस्थोडॉन्टिक्स: क्राउन, डेंचर और वॉटरलू के दाँत', to: '/library/map/health/hsm-03-06-prosthodontics-replacing-teeth-and-rebuilding/' },
       { en: 'Dentistry begins: tooth anatomy, the bite and root canals', hi: 'दंत चिकित्सा शुरू: दाँत की रचना, काटने का ढंग और रूट कैनाल', to: '/library/map/health/hsm-03-01-dental-anatomy-and-occlusion-how-teeth-are-built/' },
-      { en: 'Oral surgery: wisdom teeth, cleft repair and implants', hi: 'मुख शल्य चिकित्सा: अक्ल दाढ़, कटे होंठ की मरम्मत और इम्प्लांट', to: '/library/map/health/hsm-03-03-oral-and-maxillofacial-surgery-jaws-face-and/' },
-      { en: "Respiratory medicine: inhalers, India's air and the iron lung", hi: 'श्वसन चिकित्सा: इनहेलर, भारत की हवा और आयरन लंग', to: '/library/map/health/hsm-02-10-respiratory-medicine-lungs-breath-and-the-air-we/' },
     ],
   },
   {
