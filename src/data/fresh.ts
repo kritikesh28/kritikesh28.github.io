@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Anatomy done, Health next', hi: 'पेड़ पर ताज़ा: शरीर-रचना पूरी, अब स्वास्थ्य और चिकित्सा',
     lines: [
+      { en: 'Dentistry begins: tooth anatomy, the bite and root canals', hi: 'दंत चिकित्सा शुरू: दाँत की रचना, काटने का ढंग और रूट कैनाल', to: '/library/map/health/hsm-03-01-dental-anatomy-and-occlusion-how-teeth-are-built/' },
+      { en: 'Oral surgery: wisdom teeth, cleft repair and implants', hi: 'मुख शल्य चिकित्सा: अक्ल दाढ़, कटे होंठ की मरम्मत और इम्प्लांट', to: '/library/map/health/hsm-03-03-oral-and-maxillofacial-surgery-jaws-face-and/' },
       { en: "Respiratory medicine: inhalers, India's air and the iron lung", hi: 'श्वसन चिकित्सा: इनहेलर, भारत की हवा और आयरन लंग', to: '/library/map/health/hsm-02-10-respiratory-medicine-lungs-breath-and-the-air-we/' },
       { en: 'Rheumatology: arthritis, lupus, gout and chikungunya', hi: 'गठिया चिकित्सा: आर्थराइटिस, ल्यूपस, गाउट और चिकनगुनिया', to: '/library/map/health/hsm-02-11-rheumatology-joints-muscles-and-the-immune/' },
       { en: "Neurology and oncology: strokes, epilepsy, Parkinson's and cancer care", hi: 'तंत्रिका और कैंसर चिकित्सा: स्ट्रोक, मिर्गी, पार्किंसन और कैंसर देखभाल', to: '/library/map/health/hsm-02-07-neurology-the-brain-spinal-cord-and-nerves/' },
-      { en: 'Ophthalmology: cataract, Aravind and eye donation', hi: 'नेत्र चिकित्सा: मोतियाबिंद, अरविंद और नेत्रदान', to: '/library/map/health/hsm-02-09-ophthalmology-caring-for-the-eyes-and-sight/' },
-      { en: 'Gastroenterology: endoscopes, ulcers, the liver and ORS', hi: 'पाचन-तंत्र चिकित्सा: एंडोस्कोप, अल्सर, यकृत और ओआरएस', to: '/library/map/health/hsm-02-04-gastroenterology-the-gut-the-liver-and-digestion/' },
     ],
   },
   {
