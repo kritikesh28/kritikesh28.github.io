@@ -10,10 +10,10 @@ type Course = { field?: string; href?: string; growing?: boolean; k: [string, st
 
 export const NEW_COURSES: Course[] = [
   {
-    field: 'HSM', growing: true,
+    field: 'HSM',
     k: ['New course · Health', 'नया कोर्स · स्वास्थ्य'],
     title: ['Health and medicine, the full story', 'स्वास्थ्य और चिकित्सा की पूरी कहानी'],
-    text: ['From hearing tests and therapy to the heart, teeth, the lab, whole populations and the systems that run care: allied health, clinical medicine, dentistry, diagnostics, public health, health systems, medical foundations, nursing, reproductive health, child health, mental health and surgery so far, more branches coming.', 'सुनने की जाँच और थेरेपी से दिल, दाँतों, प्रयोगशाला, पूरी आबादी और देखभाल चलाने वाली प्रणालियों तक: अब तक सहायक स्वास्थ्य, नैदानिक चिकित्सा, दंत चिकित्सा, निदान, जन स्वास्थ्य, स्वास्थ्य प्रणालियाँ, चिकित्सा की नींव, नर्सिंग, प्रजनन स्वास्थ्य, बाल स्वास्थ्य, मानसिक स्वास्थ्य और सर्जरी, और शाखाएँ आ रही हैं।'],
+    text: ['From hearing tests and therapy to the heart, teeth, the lab, whole populations and the systems that run care: allied health, clinical medicine, dentistry, diagnostics, public health, health systems, medical foundations, nursing, reproductive health, child health, mental health, surgery and transplants: all twelve branches.', 'सुनने की जाँच और थेरेपी से दिल, दाँतों, प्रयोगशाला, पूरी आबादी और देखभाल चलाने वाली प्रणालियों तक: सहायक स्वास्थ्य, नैदानिक चिकित्सा, दंत चिकित्सा, निदान, जन स्वास्थ्य, स्वास्थ्य प्रणालियाँ, चिकित्सा की नींव, नर्सिंग, प्रजनन स्वास्थ्य, बाल स्वास्थ्य, मानसिक स्वास्थ्य, सर्जरी और प्रत्यारोपण: सभी बारह शाखाएँ।'],
   },
   {
     field: 'AMS',

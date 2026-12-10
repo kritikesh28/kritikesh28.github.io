@@ -10,7 +10,7 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Anatomy done, Health next', hi: 'पेड़ पर ताज़ा: शरीर-रचना पूरी, अब स्वास्थ्य और चिकित्सा',
+    en: 'Fresh on the tree: Health done, Veterinary next', hi: 'पेड़ पर ताज़ा: स्वास्थ्य पूरा, अब पशु चिकित्सा',
     lines: [
       { en: "Bones and cancer: Watanabe's arthroscope, Halsted 1882 and the sentinel node", hi: 'हड्डियाँ और कैंसर: वतानाबे का आर्थ्रोस्कोप, हैलस्टेड 1882 और सेंटिनल नोड', to: '/library/map/health/hsm-12-04-orthopaedic-surgery-mending-bones-and-joints/' },
       { en: "Transplants: the Herrick twins 1954, ciclosporin and India's organ donation law", hi: 'प्रत्यारोपण: हेरिक जुड़वाँ 1954, साइक्लोस्पोरिन और भारत का अंगदान क़ानून', to: '/library/map/health/hsm-12-06-transplantation-medicine-a-second-chance-with/' },
