@@ -6,6 +6,7 @@
 export type Update = { d: string; en: string; hi: string; to: string };
 
 export const UPDATES: Update[] = [
+  { d: '2026-12-10', en: 'Ask Sparoows now answers with AI, from this site and from the web', hi: 'Ask Sparoows अब AI से जवाब देता है, इस साइट से भी और इंटरनेट से भी', to: '/ask/' },
   { d: '2026-12-05', en: 'Every course as a flip flashcard: 17 courses in one sideways row', hi: 'हर कोर्स एक पलटने वाला फ़्लैशकार्ड: एक कतार में 17 कोर्स', to: '/#read' },
   { d: '2026-12-05', en: 'The Library tree is now a living banyan in a forest, sparrows and all', hi: 'लाइब्रेरी का पेड़ अब जंगल में एक जीता-जागता बरगद, गौरैयों के साथ', to: '/#explore' },
   { d: '2026-12-05', en: 'Chemistry course begins: analytical chemistry and the chemistry of life', hi: 'रसायन का कोर्स शुरू: विश्लेषणात्मक रसायन और जीवन का रसायन', to: '/library/map/chemistry/' },

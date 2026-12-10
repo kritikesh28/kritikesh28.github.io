@@ -31,7 +31,7 @@ export const SITE = {
   bingSiteVerification: '',
   // The AI helper ("Ask Sparoows", /ask/): address of its backend, the Cloudflare Worker in chatbot-worker/ (setup: chatbot-worker/README.md).
   // Leave empty until the Worker is live: the page then answers with site search results only.
-  aiUrl: '',
+  aiUrl: 'https://sparoows-ai.kritikesh2000.workers.dev',
 };
 
 // Menu. `key` is the label's entry in src/i18n/ui.ts, so each language shows its own words.
