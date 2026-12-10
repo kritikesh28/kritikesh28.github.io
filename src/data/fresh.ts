@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Health done, Veterinary next', hi: 'पेड़ पर ताज़ा: स्वास्थ्य पूरा, अब पशु चिकित्सा',
     lines: [
+      { en: "Veterinary microbiology: Pasteur's anthrax sheep, the end of rinderpest and the colistin story", hi: 'पशु सूक्ष्मजीव विज्ञान: पाश्चर की एंथ्रेक्स वाली भेड़ें, रिंडरपेस्ट का अंत और कोलिस्टिन की कहानी', to: '/library/map/veterinary/vah-04-03-veterinary-microbiology-finding-the-germs-behind/' },
+      { en: 'Veterinary parasitology: the eyelid chart for goats, mange mites and the dog tapeworm', hi: 'पशु परजीवी विज्ञान: बकरियों का पलक चार्ट, खुजली के माइट और कुत्ते का फीताकृमि', to: '/library/map/veterinary/vah-04-04-veterinary-parasitology-worms-ticks-and-mites/' },
       { en: 'Veterinary clinical pathology: blood tests, lump cells and tick fever in cattle', hi: 'पशु क्लिनिकल पैथोलॉजी: ख़ून की जाँच, गाँठ की कोशिकाएँ और गायों का टिक बुखार', to: '/library/map/veterinary/vah-04-01-veterinary-clinical-pathology-reading-the-clues/' },
       { en: 'Veterinary imaging: X-rays, MRI for dachshunds and the cow magnet', hi: 'पशु इमेजिंग: एक्स-रे, डैशहंड के लिए MRI और गाय का चुंबक', to: '/library/map/veterinary/vah-04-02-veterinary-imaging-seeing-inside-animals/' },
       { en: 'Veterinary ophthalmology: pinkeye in cattle, moon blindness in horses and cataract surgery for dogs', hi: 'पशु नेत्र चिकित्सा: गायों में पिंकआई, घोड़ों में मून ब्लाइंडनेस और कुत्तों की मोतियाबिंद सर्जरी', to: '/library/map/veterinary/vah-03-04-veterinary-ophthalmology-protecting-animals/' },
-      { en: 'Veterinary surgery: from twisted stomachs in big dogs to street-dog birth control', hi: 'पशु सर्जरी: बड़े कुत्तों के मुड़े पेट से लेकर गली के कुत्तों के जन्म नियंत्रण तक', to: '/library/map/veterinary/vah-03-05-veterinary-surgery-operating-on-many-kinds-of/' },
-      { en: "Animal hearts and skin: Cavaliers' valves, cats' taurine and lumpy skin disease", hi: 'जानवरों के दिल और त्वचा: कैवेलियर के वाल्व, बिल्लियों का टॉरीन और लम्पी स्किन रोग', to: '/library/map/veterinary/vah-03-01-veterinary-cardiology-caring-for-animal-hearts/' },
     ],
   },
   {
