@@ -21,7 +21,7 @@ In the first minutes of baking, gas expands quickly and the loaf rises further, 
 
 **Did you know?** **Sourdough** bread rises without packet yeast: it uses a starter of wild yeasts and lactic acid bacteria, which give it a tangy flavour, and some starters have reportedly been kept alive for many decades.
 
-**Sources:** [Bread (Wikipedia)](https://en.wikipedia.org/wiki/Bread) · [Gluten (Wikipedia)](https://en.wikipedia.org/wiki/Gluten) · [Baker's yeast (Wikipedia)](https://en.wikipedia.org/wiki/Baker%27s_yeast) · [Maillard reaction (Wikipedia)](https://en.wikipedia.org/wiki/Maillard_reaction) · [Sourdough (Wikipedia)](https://en.wikipedia.org/wiki/Sourdough)
+**Sources:** [Bread (Britannica)](https://www.britannica.com/topic/bread) · [Wieser 2007, Chemistry of gluten proteins (Food Microbiology, PubMed)](https://pubmed.ncbi.nlm.nih.gov/17008153/) · [Baker's yeast (Britannica)](https://www.britannica.com/science/bakers-yeast) · [The Maillard reaction (Alimentarium)](https://www.alimentarium.org/en/fact-sheet/maillard-reaction) · [De Vuyst et al. 2016, Yeast diversity of sourdoughs (Food Microbiology, PubMed)](https://pubmed.ncbi.nlm.nih.gov/27470533/)
 
 **Next:** Cakes are lighter and softer than bread, and many rise with no yeast at all. What makes a cake light?
 
@@ -47,7 +47,7 @@ Baking is a matter of balance between flour, liquid, fat, sugar and eggs, and sm
 
 **Did you know?** Eggless cakes, popular in India, often replace eggs with curd, condensed milk or a mix of baking soda and vinegar to provide moisture, structure and lift.
 
-**Sources:** [Cake (Wikipedia)](https://en.wikipedia.org/wiki/Cake) · [Baking powder (Wikipedia)](https://en.wikipedia.org/wiki/Baking_powder) · [Sodium bicarbonate (Wikipedia)](https://en.wikipedia.org/wiki/Sodium_bicarbonate) · [Leavening agent (Wikipedia)](https://en.wikipedia.org/wiki/Leavening_agent) · [Alfred Bird (Wikipedia)](https://en.wikipedia.org/wiki/Alfred_Bird)
+**Sources:** [Leavening agent (Britannica)](https://www.britannica.com/topic/leavening-agent) · [Baking powder (Britannica)](https://www.britannica.com/topic/baking-powder) · [Alfred Bird (Grace's Guide to British Industrial History)](https://www.gracesguide.co.uk/Alfred_Bird_(1811-1878)) · [Sodium bicarbonate (PubChem, US National Library of Medicine)](https://pubchem.ncbi.nlm.nih.gov/compound/Sodium-Bicarbonate) · [Cake (Wikipedia)](https://en.wikipedia.org/wiki/Cake)
 
 **Next:** Pastry uses the same flour and fat in a completely different way. How do bakers make layers that flake and puff?
 
@@ -73,7 +73,7 @@ Bakeries started by Irani and Parsi families, especially in **Mumbai**, Pune and
 
 **Did you know?** Croissants are made by laminating a yeast dough with butter, so they rise both from yeast gas and from steam between the layers.
 
-**Sources:** [Pastry (Wikipedia)](https://en.wikipedia.org/wiki/Pastry) · [Puff pastry (Wikipedia)](https://en.wikipedia.org/wiki/Puff_pastry) · [Choux pastry (Wikipedia)](https://en.wikipedia.org/wiki/Choux_pastry) · [Croissant (Wikipedia)](https://en.wikipedia.org/wiki/Croissant) · [Irani café (Wikipedia)](https://en.wikipedia.org/wiki/Irani_caf%C3%A9)
+**Sources:** [Pastry (Britannica)](https://www.britannica.com/topic/pastry) · [Puff pastry (Britannica)](https://www.britannica.com/topic/puff-pastry) · [Chou paste (Britannica)](https://www.britannica.com/topic/chou-paste) · [Maska bun and migration: Irani cafes of Bombay (Sahapedia)](https://www.sahapedia.org/maska-bun-and-migration-irani-cafes-bombay) · [Croissant (Wikipedia)](https://en.wikipedia.org/wiki/Croissant)
 
 **Next:** Good baking depends on technique and an organised kitchen. How do chefs prepare, cook and run a busy kitchen?
 

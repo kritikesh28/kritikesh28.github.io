@@ -21,7 +21,7 @@ In a sealed **pressure cooker**, steam cannot escape, so pressure rises and wate
 
 **Did you know?** **Tempering**, called tadka, chhaunk or baghaar in Hindi, releases flavour compounds from spices into hot fat, which then carries those flavours through the whole dish.
 
-**Sources:** [Cooking (Wikipedia)](https://en.wikipedia.org/wiki/Cooking) · [Mise en place (Wikipedia)](https://en.wikipedia.org/wiki/Mise_en_place) · [Braising (Wikipedia)](https://en.wikipedia.org/wiki/Braising) · [Pressure cooking (Wikipedia)](https://en.wikipedia.org/wiki/Pressure_cooking) · [Tempering (spices) (Wikipedia)](https://en.wikipedia.org/wiki/Tempering_(spices))
+**Sources:** [Cooking (Britannica)](https://www.britannica.com/topic/cooking) · [Pressure cooker (Britannica)](https://www.britannica.com/technology/pressure-cooker) · [Pressure cooker physics (HyperPhysics, Georgia State University)](https://hyperphysics.gsu.edu/hbase/thermo/precook.html) · [Mise en place (Wikipedia)](https://en.wikipedia.org/wiki/Mise_en_place) · [Tempering (spices) (Wikipedia)](https://en.wikipedia.org/wiki/Tempering_(spices))
 
 **Next:** In a restaurant, technique alone is not enough; dozens of people must work as one. How is a professional kitchen organised?
 
@@ -47,7 +47,7 @@ Large Indian community kitchens show that organisation is not only for restauran
 
 **Did you know?** In many kitchens, cooks answer orders with "Yes, chef!" so that the person calling out orders knows each instruction has been heard during a noisy service.
 
-**Sources:** [Auguste Escoffier (Wikipedia)](https://en.wikipedia.org/wiki/Auguste_Escoffier) · [Brigade de cuisine (Wikipedia)](https://en.wikipedia.org/wiki/Brigade_de_cuisine) · [Chef (Wikipedia)](https://en.wikipedia.org/wiki/Chef) · [Langar (Wikipedia)](https://en.wikipedia.org/wiki/Langar_(Sikhism)) · [Golden Temple (Wikipedia)](https://en.wikipedia.org/wiki/Golden_Temple)
+**Sources:** [Auguste Escoffier (Britannica)](https://www.britannica.com/biography/Auguste-Escoffier) · [Langar (Britannica)](https://www.britannica.com/topic/langar) · [The logistics of one of the largest langars (Scientific American)](https://www.scientificamerican.com/blog/food-matters/the-logistics-of-one-of-the-largest-langars/) · [The kitchen that feeds 100,000 daily (Al Jazeera)](https://www.aljazeera.com/gallery/2013/11/17/in-pictures-kitchen-that-feeds-100000-daily) · [Brigade de cuisine (Wikipedia)](https://en.wikipedia.org/wiki/Brigade_de_cuisine)
 
 **Next:** A busy kitchen full of knives, flames and raw food has risks. How do kitchens stay safe and efficient?
 
@@ -73,7 +73,7 @@ Knives, hot oil, steam and wet floors make kitchens risky places. Cooks keep kni
 
 **Did you know?** Food safety agencies disagree slightly on the danger zone: some use about 4 to 60 °C and others about 8 to 63 °C, but all agree that food should not sit at room temperature for long.
 
-**Sources:** [Danger zone (Wikipedia)](https://en.wikipedia.org/wiki/Danger_zone_(food_safety)) · [Food safety (Wikipedia)](https://en.wikipedia.org/wiki/Food_safety) · [Foodborne illness (Wikipedia)](https://en.wikipedia.org/wiki/Foodborne_illness) · [Hazard analysis and critical control points (Wikipedia)](https://en.wikipedia.org/wiki/Hazard_analysis_and_critical_control_points) · [Kitchen (Wikipedia)](https://en.wikipedia.org/wiki/Kitchen)
+**Sources:** [How temperatures affect food (USDA Food Safety and Inspection Service)](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/how-temperatures-affect-food) · [Five keys to safer food manual (World Health Organization)](https://www.who.int/publications/i/item/9789241594639) · [Food Safety and Standards Authority of India (official site)](https://www.fssai.gov.in/) · [Kitchen grease fire safety tips (Cambridge Fire Department)](https://www.cambridgema.gov/cfd/News/2023/05/cookingfiresafety) · [Danger zone (Wikipedia)](https://en.wikipedia.org/wiki/Danger_zone_(food_safety))
 
 **Next:** Every technique and dish carries a history. How has food culture changed across time and places, from ancient kitchens to today?
 
