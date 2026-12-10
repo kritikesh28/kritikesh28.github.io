@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Anatomy done, Health next', hi: 'पेड़ पर ताज़ा: शरीर-रचना पूरी, अब स्वास्थ्य और चिकित्सा',
     lines: [
+      { en: 'Health promotion: the Ottawa Charter, nudges and Fit India', hi: 'स्वास्थ्य संवर्धन: ओटावा चार्टर, नज, और फ़िट इंडिया', to: '/library/map/health/hsm-05-04-health-promotion-helping-people-choose-healthier/' },
+      { en: 'Germs and outbreaks: R0, herd immunity, Nipah and TB, plus why where you live shapes health', hi: 'कीटाणु और प्रकोप: R0, झुंड प्रतिरक्षा, निपाह और टीबी, और रहने की जगह स्वास्थ्य कैसे गढ़ती है', to: '/library/map/health/hsm-05-05-infectious-disease-epidemiology-how-germs-spread/' },
       { en: 'Public health: disease surveillance, Bhopal and silicosis', hi: 'जन स्वास्थ्य: रोग निगरानी, भोपाल और सिलिकोसिस', to: '/library/map/health/hsm-05-01-disease-surveillance-public-health-s-early/' },
       { en: 'Global health: WHO, Gavi, Vaccine Maitri and the Pandemic Agreement', hi: 'वैश्विक स्वास्थ्य: WHO, गावी, वैक्सीन मैत्री और महामारी समझौता', to: '/library/map/health/hsm-05-03-global-health-working-together-across-borders/' },
       { en: 'Pathology: biopsies, frozen sections and FNAC', hi: 'विकृति विज्ञान: बायोप्सी, फ़्रोज़न सेक्शन और एफ़एनएसी', to: '/library/map/health/hsm-04-04-histopathology-and-cytopathology-diagnosis-under/' },
-      { en: 'Radiology: X-rays, CT, ultrasound, MRI and PET', hi: 'रेडियोलॉजी: एक्स-रे, सीटी, अल्ट्रासाउंड, एमआरआई और पीईटी', to: '/library/map/health/hsm-04-05-medical-imaging-and-radiology-seeing-inside-the/' },
-      { en: 'Lab medicine: blood tests, Gram stains and PCR', hi: 'प्रयोगशाला चिकित्सा: रक्त जाँच, ग्राम स्टेन और पीसीआर', to: '/library/map/health/hsm-04-01-clinical-biochemistry-what-a-blood-test-tells/' },
     ],
   },
   {
