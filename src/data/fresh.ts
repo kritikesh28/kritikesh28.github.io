@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Anatomy done, Health next', hi: 'पेड़ पर ताज़ा: शरीर-रचना पूरी, अब स्वास्थ्य और चिकित्सा',
     lines: [
+      { en: 'Addiction psychiatry: the reward system, naloxone and the SHUT clinic', hi: 'लत मनोचिकित्सा: इनाम प्रणाली, नालोक्सोन और SHUT क्लिनिक', to: '/library/map/health/hsm-11-01-addiction-psychiatry-helping-people-break-free/' },
+      { en: 'Young minds and medicines: ADHD, Taare Zameen Par, lithium and chlorpromazine', hi: 'युवा मन और दवाएँ: ADHD, तारे ज़मीन पर, लिथियम और क्लोरप्रोमाज़ीन', to: '/library/map/health/hsm-11-03-psychopharmacology-medicines-for-the-mind/' },
       { en: "Newborn care: Couney's incubator shows, the Apgar score, sunlight and jaundice", hi: 'नवजात देखभाल: कूनी के इनक्यूबेटर शो, अपगार स्कोर, धूप और पीलिया', to: '/library/map/health/hsm-10-02-neonatology-keeping-newborn-babies-alive/' },
       { en: "Growing up: teen health, first 1,000 days, growth charts and RBSK's 4 Ds", hi: 'बड़े होना: किशोर स्वास्थ्य, पहले 1,000 दिन, ग्रोथ चार्ट और RBSK के 4 D', to: '/library/map/health/hsm-10-03-paediatric-development-how-children-grow-move/' },
       { en: "Fetal medicine and IVF: Liley's 1963 transfusion, Louise Brown and India's Durga", hi: 'भ्रूण चिकित्सा और आईवीएफ़: लिली का 1963 का ख़ून चढ़ाना, लुईस ब्राउन और भारत की दुर्गा', to: '/library/map/health/hsm-09-01-maternal-fetal-medicine-caring-for-two-patients/' },
-      { en: 'Sexual and reproductive health: Cairo 1994, Chhaya pill, HPV vaccine', hi: 'यौन और प्रजनन स्वास्थ्य: काहिरा 1994, छाया गोली, एचपीवी टीका', to: '/library/map/health/hsm-09-03-sexual-and-reproductive-health-choice-safety-and/' },
-      { en: "Nursing education: Nightingale's school, BSc Nursing in India, simulation labs", hi: 'नर्सिंग शिक्षा: नाइटिंगेल का स्कूल, भारत में बीएससी नर्सिंग, सिमुलेशन लैब', to: '/library/map/health/hsm-08-04-nursing-education-how-nurses-learn-their-craft/' },
     ],
   },
   {
