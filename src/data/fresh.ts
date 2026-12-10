@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Veterinary done, Food next', hi: 'पेड़ पर ताज़ा: पशु चिकित्सा पूरी, अब भोजन',
     lines: [
+      { en: 'Food culture: a 14,400-year-old bread, pepper from Muziris, chillies via Goa and the thali', hi: 'खाद्य संस्कृति: 14,400 साल पुरानी रोटी, मुज़िरिस की काली मिर्च, गोवा से आई मिर्च और थाली', to: '/library/map/food-and-cooking/fnc-01-03-food-culture-and-culinary-history-how-humans/' },
+      { en: "Menu design: a Kandinsky salad, sweeter mousse on white plates and India's veg and calorie labels", hi: 'मेन्यू डिज़ाइन: कैंडिंस्की सलाद, सफ़ेद प्लेट पर ज़्यादा मीठा मूस और भारत के वेज व कैलोरी लेबल', to: '/library/map/food-and-cooking/fnc-01-04-sensory-presentation-and-menu-design-how-food/' },
       { en: "Baking and pastry: why bread rises, Alfred Bird's baking powder and the 729 layers of puff pastry", hi: 'बेकिंग और पेस्ट्री: ब्रेड क्यों फूलती है, अल्फ़्रेड बर्ड का बेकिंग पाउडर और पफ़ पेस्ट्री की 729 परतें', to: '/library/map/food-and-cooking/fnc-01-01-baking-and-pastry-the-science-of-flour-heat-and/' },
       { en: "Kitchen skills: tadka, the pressure cooker, Escoffier's brigade and the Golden Temple langar", hi: 'रसोई के हुनर: तड़का, प्रेशर कुकर, एस्कोफ़ियर की ब्रिगेड और स्वर्ण मंदिर का लंगर', to: '/library/map/food-and-cooking/fnc-01-02-culinary-technique-and-kitchen-operations-how/' },
       { en: 'Veterinary epidemiology: R0, case-control studies and the 2022 lumpy skin outbreak in Rajasthan', hi: 'पशु महामारी विज्ञान: R0, केस-कंट्रोल अध्ययन और राजस्थान में 2022 का लम्पी स्किन प्रकोप', to: '/library/map/veterinary/vah-06-03-veterinary-epidemiology-studying-disease-in/' },
-      { en: "Zoonotic surveillance: sentinel pigs, India's bird flu plan and bird flu in US dairy cows", hi: 'ज़ूनोटिक निगरानी: प्रहरी सूअर, भारत की बर्ड फ़्लू योजना और अमेरिकी डेयरी गायों में बर्ड फ़्लू', to: '/library/map/veterinary/vah-06-04-zoonotic-disease-surveillance-catching-animal/' },
-      { en: 'Safe food from animals: meat inspection, pasteurised milk and the 2008 melamine scandal', hi: 'जानवरों से सुरक्षित भोजन: मांस की जाँच, पाश्चराइज़्ड दूध और 2008 का मेलामाइन कांड', to: '/library/map/veterinary/vah-06-01-food-animal-health-safe-food-from-farm-to-plate/' },
     ],
   },
   {
