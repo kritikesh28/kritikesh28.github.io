@@ -47,6 +47,32 @@ export default {
     if (req.method === 'OPTIONS') return new Response(null, { headers: cors });
     const url = new URL(req.url);
     if (req.method === 'GET' && url.pathname === '/health') return json({ ok: true }, 200, cors);
+    // /diag: a one-tap check of the Gemini key and models. Shows only status numbers, Google's own error words and model names, never a key.
+    if (req.method === 'GET' && url.pathname === '/diag') {
+      const ip0 = req.headers.get('CF-Connecting-IP') ?? 'anon';
+      if (env.PER_IP && !(await env.PER_IP.limit({ key: ip0 })).success) return json({ error: 'slow_down' }, 429, cors);
+      const ping = async (model: string) => {
+        try {
+          const r = await fetch(`${env.GEMINI_BASE ?? API}/${model}:generateContent`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
+            body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: 'Say OK' }] }], generationConfig: { maxOutputTokens: 5 } }),
+          });
+          const t = await r.text();
+          let msg = '';
+          try { msg = JSON.parse(t)?.error?.message ?? ''; } catch { /* not JSON */ }
+          return { model, status: r.status, message: msg.slice(0, 400) };
+        } catch (e) {
+          return { model, status: 0, message: String(e).slice(0, 200) };
+        }
+      };
+      let models: string[] = [];
+      try {
+        const r = await fetch(`${env.GEMINI_BASE ?? API}?pageSize=200`, { headers: { 'x-goog-api-key': env.GEMINI_API_KEY } });
+        models = ((await r.json()) as any)?.models?.map((m: any) => String(m.name).replace('models/', '')).filter((n: string) => /flash|lite/.test(n)) ?? [];
+      } catch { /* leave empty */ }
+      return json({ keySet: !!env.GEMINI_API_KEY, groqKeySet: !!env.GROQ_API_KEY, tests: [await ping(env.PLAN_MODEL), await ping(env.ANSWER_MODEL)], availableFlashModels: models }, 200, cors);
+    }
     if (req.method !== 'POST' || url.pathname !== '/chat') return json({ error: 'not_found' }, 404, cors);
     // only the website may use this Worker (stops other sites from spending its limit)
     if (!allowed.includes(origin)) return json({ error: 'forbidden' }, 403, cors);
