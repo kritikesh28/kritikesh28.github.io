@@ -9,6 +9,8 @@
 import { retrieve, type Passage } from './retrieve';
 
 export interface Env {
+  /** Cloudflare's built-in AI (Workers AI): no key needed, free daily allowance */
+  AI?: { run(model: string, input: unknown): Promise<any> };
   GEMINI_API_KEY: string;
   SITE_URL: string;
   ALLOWED_ORIGINS: string;
@@ -106,6 +108,22 @@ export default {
 
     const work = (async () => {
       try {
+        if (env.AI) {
+          // Site-only answers with Cloudflare's own AI: no outside key, no Gemini, no internet search.
+          const lang: 'en' | 'hi' = /[\u0900-\u097F]/.test(text) ? 'hi' : pageLang;
+          if (!text) {
+            await send('meta', { transcript: '', question: '', lang, pages: [] });
+            await send('delta', { text: lang === 'hi' ? 'अभी मैं फ़ोटो या आवाज़ नहीं पढ़ सकता। कृपया अपना सवाल लिखकर पूछिए।' : 'I cannot read photos or voice notes yet. Please type your question.' });
+            await send('done', { web: [] });
+            return;
+          }
+          const lastUser = [...history].reverse().find((t) => t.role === 'user')?.text ?? '';
+          const queries = [text, ...(text.split(/\s+/).length < 4 && lastUser ? [`${lastUser} ${text}`] : [])];
+          const pages = await retrieve(env.SITE_URL, queries, lang);
+          await send('meta', { transcript: '', question: text, lang, pages: pages.map(({ n, t, u, k }) => ({ n, t, u, k })) });
+          await answerCf(env, history, text, lang, pages, send);
+          return;
+        }
         let plan: Plan, backup = false;
         try {
           plan = await makePlan(env, history, text, image, audio, pageLang);
@@ -371,4 +389,44 @@ Right now you cannot search the web. Answer ONLY from the SITE PAGES; if they do
     }
   }
   await send('done', { web: [] });
+}
+
+// Answer with Cloudflare Workers AI (text only), streaming. Tries the big model, then a small one.
+const CF_MODELS = ['@cf/meta/llama-3.3-70b-instruct-fp8-fast', '@cf/meta/llama-3.1-8b-instruct'];
+async function answerCf(env: Env, history: Turn[], text: string, lang: 'en' | 'hi', pages: Passage[], send: (e: string, d: unknown) => Promise<void>) {
+  const system = `${lang === 'hi' ? SYSTEM_HI : SYSTEM_EN}\nYou cannot see photos or hear voice notes here.`;
+  const messages = [
+    { role: 'system', content: system },
+    ...history.map((t) => ({ role: t.role === 'model' ? 'assistant' : 'user', content: t.text })),
+    { role: 'user', content: `SITE PAGES:\n${sitePrompt(pages)}\n\nVISITOR'S QUESTION: ${text}` },
+  ];
+  let last: unknown = new HttpError('busy');
+  for (const model of CF_MODELS) {
+    try {
+      const stream: ReadableStream = await env.AI!.run(model, { messages, stream: true, max_tokens: 1200, temperature: 0.4 });
+      const reader = stream.pipeThrough(new TextDecoderStream()).getReader();
+      let buf = '', started = false;
+      for (;;) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        buf += value;
+        let i: number;
+        while ((i = buf.indexOf('\n')) >= 0) {
+          const line = buf.slice(0, i).trim();
+          buf = buf.slice(i + 1);
+          if (!line.startsWith('data:') || line === 'data: [DONE]') continue;
+          try {
+            const piece = JSON.parse(line.slice(5))?.response;
+            if (piece) { started = true; await send('delta', { text: piece }); }
+          } catch { /* a partial line */ }
+        }
+      }
+      if (started) { await send('done', { web: [] }); return; }
+      last = new HttpError('empty_answer');
+    } catch (e) {
+      console.error('workers-ai', model, String(e).slice(0, 300));
+      last = new HttpError('busy');
+    }
+  }
+  throw last;
 }

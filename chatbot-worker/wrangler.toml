@@ -15,6 +15,10 @@ PLAN_MODEL = "gemini-3.5-flash-lite"
 # backup when Gemini's free limit is used up (only if the GROQ_API_KEY secret is added)
 BACKUP_MODEL = "openai/gpt-oss-120b"
 
+# Cloudflare's own AI (no key needed). When this is present the Worker answers with it, from the site pages only.
+[ai]
+binding = "AI"
+
 # Abuse protection: each visitor (by IP) may ask this many questions per minute.
 [[ratelimits]]
 name = "PER_IP"
