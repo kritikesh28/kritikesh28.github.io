@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Health done, Veterinary next', hi: 'पेड़ पर ताज़ा: स्वास्थ्य पूरा, अब पशु चिकित्सा',
     lines: [
+      { en: "Animal minds: pacing tigers, pessimistic rats and Temple Grandin's curved races", hi: 'जानवरों का मन: टहलते बाघ, निराशावादी चूहे और टेम्पल ग्रैंडिन के घुमावदार रास्ते', to: '/library/map/veterinary/vah-02-01-behaviour-assessment-reading-what-animals-cannot/' },
+      { en: 'Animal welfare: the Five Freedoms, battery cages and the jallikattu verdicts', hi: 'पशु कल्याण: पाँच स्वतंत्रताएँ, बैटरी पिंजरे और जल्लीकट्टू के फ़ैसले', to: '/library/map/veterinary/vah-02-03-welfare-science-and-ethics-what-we-owe-the/' },
       { en: "Animal bodies: Krogh's principle, the camel's hump and India's vanished vultures", hi: 'जानवरों के शरीर: क्रोघ का सिद्धांत, ऊँट का कूबड़ और भारत के खोए गिद्ध', to: '/library/map/veterinary/vah-01-01-comparative-physiology-how-different-animal/' },
       { en: "Vets' maps: a cow that swallowed a nail, 52 kg of plastic and rabies in India", hi: 'पशु चिकित्सक का नक़्शा: कील निगलने वाली गाय, 52 किलो प्लास्टिक और भारत में रेबीज़', to: '/library/map/veterinary/vah-01-02-veterinary-clinical-anatomy-knowing-where/' },
       { en: "Bones and cancer: Watanabe's arthroscope, Halsted 1882 and the sentinel node", hi: 'हड्डियाँ और कैंसर: वतानाबे का आर्थ्रोस्कोप, हैलस्टेड 1882 और सेंटिनल नोड', to: '/library/map/health/hsm-12-04-orthopaedic-surgery-mending-bones-and-joints/' },
-      { en: "Transplants: the Herrick twins 1954, ciclosporin and India's organ donation law", hi: 'प्रत्यारोपण: हेरिक जुड़वाँ 1954, साइक्लोस्पोरिन और भारत का अंगदान क़ानून', to: '/library/map/health/hsm-12-06-transplantation-medicine-a-second-chance-with/' },
-      { en: 'Anaesthesia: Ether Day 1846, the safety checklist and the pulse oximeter', hi: 'एनेस्थीसिया: ईथर डे 1846, सुरक्षा चेकलिस्ट और पल्स ऑक्सीमीटर', to: '/library/map/health/hsm-12-01-anaesthesia-and-perioperative-medicine-safe/' },
     ],
   },
   {
