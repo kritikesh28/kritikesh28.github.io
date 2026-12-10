@@ -10,6 +10,12 @@ type Course = { field?: string; href?: string; growing?: boolean; k: [string, st
 
 export const NEW_COURSES: Course[] = [
   {
+    field: 'FNC', growing: true,
+    k: ['New course · Food', 'नया कोर्स · भोजन'],
+    title: ['Food, nutrition and cooking, the full story', 'भोजन, पोषण और रसोई की पूरी कहानी'],
+    text: ['From a loaf rising under a cloth to a pressure cooker whistle and a langar that feeds a hundred thousand people a day: baking and kitchen skills so far, more branches coming.', 'कपड़े के नीचे फूलती ब्रेड से प्रेशर कुकर की सीटी और रोज़ लाखों लोगों को खिलाने वाले लंगर तक: अब तक बेकिंग और रसोई के हुनर, और शाखाएँ आ रही हैं।'],
+  },
+  {
     field: 'VAH',
     k: ['New course · Veterinary', 'नया कोर्स · पशु चिकित्सा'],
     title: ['Veterinary and animal health, the full story', 'पशु चिकित्सा और पशु स्वास्थ्य की पूरी कहानी'],
