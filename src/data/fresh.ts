@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Health done, Veterinary next', hi: 'पेड़ पर ताज़ा: स्वास्थ्य पूरा, अब पशु चिकित्सा',
     lines: [
+      { en: 'Safe food from animals: meat inspection, pasteurised milk and the 2008 melamine scandal', hi: 'जानवरों से सुरक्षित भोजन: मांस की जाँच, पाश्चराइज़्ड दूध और 2008 का मेलामाइन कांड', to: '/library/map/veterinary/vah-06-01-food-animal-health-safe-food-from-farm-to-plate/' },
+      { en: "One Health: Nipah bats, Karnataka's monkey fever and the plan to end rabies deaths by 2030", hi: 'वन हेल्थ: निपाह के चमगादड़, कर्नाटक का मंकी फ़ीवर और 2030 तक रेबीज़ मौतें ख़त्म करने की योजना', to: '/library/map/veterinary/vah-06-02-one-health-and-zoonoses-people-animals-and-the/' },
       { en: "Herd health and livestock breeding: body condition scores, buffalo silent heat and India's first cloned buffalo", hi: 'झुंड स्वास्थ्य और पशु प्रजनन: बॉडी कंडीशन स्कोर, भैंस की मूक गर्मी और भारत की पहली क्लोन भैंस', to: '/library/map/veterinary/vah-05-02-livestock-reproduction-helping-herds-breed/' },
       { en: "Preventive veterinary medicine: monsoon vaccines, all-in all-out sheds and a calf's first milk", hi: 'निवारक पशु चिकित्सा: मानसून से पहले के टीके, ऑल-इन ऑल-आउट शेड और बछड़े का पहला दूध', to: '/library/map/veterinary/vah-05-03-preventive-veterinary-medicine-stopping-disease/' },
       { en: "Veterinary microbiology: Pasteur's anthrax sheep, the end of rinderpest and the colistin story", hi: 'पशु सूक्ष्मजीव विज्ञान: पाश्चर की एंथ्रेक्स वाली भेड़ें, रिंडरपेस्ट का अंत और कोलिस्टिन की कहानी', to: '/library/map/veterinary/vah-04-03-veterinary-microbiology-finding-the-germs-behind/' },
-      { en: 'Veterinary parasitology: the eyelid chart for goats, mange mites and the dog tapeworm', hi: 'पशु परजीवी विज्ञान: बकरियों का पलक चार्ट, खुजली के माइट और कुत्ते का फीताकृमि', to: '/library/map/veterinary/vah-04-04-veterinary-parasitology-worms-ticks-and-mites/' },
-      { en: 'Veterinary clinical pathology: blood tests, lump cells and tick fever in cattle', hi: 'पशु क्लिनिकल पैथोलॉजी: ख़ून की जाँच, गाँठ की कोशिकाएँ और गायों का टिक बुखार', to: '/library/map/veterinary/vah-04-01-veterinary-clinical-pathology-reading-the-clues/' },
     ],
   },
   {
