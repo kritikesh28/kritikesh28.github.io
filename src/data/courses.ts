@@ -10,10 +10,10 @@ type Course = { field?: string; href?: string; growing?: boolean; k: [string, st
 
 export const NEW_COURSES: Course[] = [
   {
-    field: 'VAH', growing: true,
+    field: 'VAH',
     k: ['New course · Veterinary', 'नया कोर्स · पशु चिकित्सा'],
     title: ['Veterinary and animal health, the full story', 'पशु चिकित्सा और पशु स्वास्थ्य की पूरी कहानी'],
-    text: ['From a camel that walks for days without water to a cow that swallowed a nail and a dog that smells a hidden packet: animal anatomy and physiology, behaviour and welfare, clinical care, diagnostics, herd health, and public health so far, more branches coming.', 'दिनों तक बिना पानी चलने वाले ऊँट से कील निगलने वाली गाय और छिपा पैकेट सूँघने वाले कुत्ते तक: अब तक पशु शरीर-रचना और शरीर-क्रिया, व्यवहार व कल्याण, क्लिनिकल देखभाल, और जाँच व निदान, झुंड स्वास्थ्य, और जन स्वास्थ्य, और शाखाएँ आ रही हैं।'],
+    text: ['From a camel that walks for days without water to a cow that swallowed a nail and a dog that smells a hidden packet: animal anatomy and physiology, behaviour and welfare, clinical care, diagnostics, herd health and public health: all six branches.', 'दिनों तक बिना पानी चलने वाले ऊँट से कील निगलने वाली गाय और छिपा पैकेट सूँघने वाले कुत्ते तक: पशु शरीर-रचना और शरीर-क्रिया, व्यवहार व कल्याण, क्लिनिकल देखभाल, जाँच व निदान, झुंड स्वास्थ्य और जन स्वास्थ्य: सभी छह शाखाएँ।'],
   },
   {
     field: 'HSM',

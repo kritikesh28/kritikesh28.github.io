@@ -10,7 +10,7 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Health done, Veterinary next', hi: 'पेड़ पर ताज़ा: स्वास्थ्य पूरा, अब पशु चिकित्सा',
+    en: 'Fresh on the tree: Veterinary done, Food next', hi: 'पेड़ पर ताज़ा: पशु चिकित्सा पूरी, अब भोजन',
     lines: [
       { en: 'Veterinary epidemiology: R0, case-control studies and the 2022 lumpy skin outbreak in Rajasthan', hi: 'पशु महामारी विज्ञान: R0, केस-कंट्रोल अध्ययन और राजस्थान में 2022 का लम्पी स्किन प्रकोप', to: '/library/map/veterinary/vah-06-03-veterinary-epidemiology-studying-disease-in/' },
       { en: "Zoonotic surveillance: sentinel pigs, India's bird flu plan and bird flu in US dairy cows", hi: 'ज़ूनोटिक निगरानी: प्रहरी सूअर, भारत की बर्ड फ़्लू योजना और अमेरिकी डेयरी गायों में बर्ड फ़्लू', to: '/library/map/veterinary/vah-06-04-zoonotic-disease-surveillance-catching-animal/' },
