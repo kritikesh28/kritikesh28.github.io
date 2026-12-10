@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Health done, Veterinary next', hi: 'पेड़ पर ताज़ा: स्वास्थ्य पूरा, अब पशु चिकित्सा',
     lines: [
+      { en: "Animal bodies: Krogh's principle, the camel's hump and India's vanished vultures", hi: 'जानवरों के शरीर: क्रोघ का सिद्धांत, ऊँट का कूबड़ और भारत के खोए गिद्ध', to: '/library/map/veterinary/vah-01-01-comparative-physiology-how-different-animal/' },
+      { en: "Vets' maps: a cow that swallowed a nail, 52 kg of plastic and rabies in India", hi: 'पशु चिकित्सक का नक़्शा: कील निगलने वाली गाय, 52 किलो प्लास्टिक और भारत में रेबीज़', to: '/library/map/veterinary/vah-01-02-veterinary-clinical-anatomy-knowing-where/' },
       { en: "Bones and cancer: Watanabe's arthroscope, Halsted 1882 and the sentinel node", hi: 'हड्डियाँ और कैंसर: वतानाबे का आर्थ्रोस्कोप, हैलस्टेड 1882 और सेंटिनल नोड', to: '/library/map/health/hsm-12-04-orthopaedic-surgery-mending-bones-and-joints/' },
       { en: "Transplants: the Herrick twins 1954, ciclosporin and India's organ donation law", hi: 'प्रत्यारोपण: हेरिक जुड़वाँ 1954, साइक्लोस्पोरिन और भारत का अंगदान क़ानून', to: '/library/map/health/hsm-12-06-transplantation-medicine-a-second-chance-with/' },
       { en: 'Anaesthesia: Ether Day 1846, the safety checklist and the pulse oximeter', hi: 'एनेस्थीसिया: ईथर डे 1846, सुरक्षा चेकलिस्ट और पल्स ऑक्सीमीटर', to: '/library/map/health/hsm-12-01-anaesthesia-and-perioperative-medicine-safe/' },
-      { en: "Heart and brain surgery: Gibbon's heart-lung machine, Vellore 1962, the Gamma Knife", hi: 'दिल और दिमाग़ की सर्जरी: गिबन की हार्ट-लंग मशीन, वेल्लोर 1962, गामा नाइफ़', to: '/library/map/health/hsm-12-03-neurosurgery-operating-on-the-brain-and-spine/' },
-      { en: "Talking therapies: Anna O.'s talking cure, Beck's CBT, ACT and lay counsellors in Goa", hi: 'बातचीत वाली थेरेपी: एना ओ. का टॉकिंग क्योर, बेक की CBT, ACT और गोवा के आम परामर्शदाता', to: '/library/map/health/hsm-11-04-psychotherapy-approaches-how-talking-therapies/' },
     ],
   },
   {
