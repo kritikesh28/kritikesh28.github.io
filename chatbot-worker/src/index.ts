@@ -155,13 +155,31 @@ function okMedia(m: Media | undefined, types: string[]): Media | undefined {
 const json = (data: unknown, status: number, headers: Record<string, string>) =>
   new Response(JSON.stringify(data), { status, headers: { ...headers, 'Content-Type': 'application/json' } });
 
+// models to fall back on, in order (names from the key's own model list, see /diag)
+const SPARE_SMALL = ['gemini-3.1-flash-lite', 'gemini-2.5-flash-lite', 'gemini-2.5-flash'];
+const SPARE_BIG = 'gemini-3.7-flash';
+
+/** try the models one after the other until one answers */
+async function geminiAny(env: Env, models: string[], body: unknown, stream = false) {
+  let last: unknown;
+  for (const m of models) {
+    try {
+      return await gemini(env, m, body, stream);
+    } catch (e) {
+      if (!(e instanceof HttpError)) throw e;
+      last = e;
+    }
+  }
+  throw last;
+}
+
 async function gemini(env: Env, model: string, body: unknown, stream = false) {
   const res = await fetch(`${env.GEMINI_BASE ?? API}/${model}:${stream ? 'streamGenerateContent?alt=sse' : 'generateContent'}`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
     body: JSON.stringify(body),
   });
-  if (res.status === 429) throw new HttpError('busy');
+  if (res.status === 429 || res.status === 503) throw new HttpError('busy');
   if (!res.ok) {
     console.error('gemini', model, res.status, (await res.text()).slice(0, 500));
     throw new HttpError('model_error');
@@ -186,7 +204,7 @@ Return JSON:
 - queries: 3 to 6 short keyword phrases to search the website, mixing English and Hindi (Devanagari) forms and synonyms, from specific to broad (e.g. "aravalli range", "अरावली पर्वतमाला", "rajasthan mountains").
 - needsWeb: true if a good answer needs fresh or outside facts (news, dates, notifications, things a learning website would not hold).
 - imageNote: one line on what the photo shows, or "".`;
-  const res = await gemini(env, env.PLAN_MODEL, {
+  const res = await geminiAny(env, [env.PLAN_MODEL, ...SPARE_SMALL], {
     systemInstruction: { parts: [{ text: system }] },
     contents: [...historyContents(history.slice(-6)), { role: 'user', parts }],
     generationConfig: {
@@ -263,15 +281,21 @@ async function answer(env: Env, history: Turn[], plan: Plan, text: string, image
     },
     true,
   );
-  // The big model with Google Search first. If it is busy or its free quota is zero (web search often has its own,
-  // smaller limit), the small model answers from the site pages alone, so the visitor still gets an AI answer.
-  let res: Response;
-  try {
-    res = await askModel(env.ANSWER_MODEL, true);
-  } catch (e) {
-    if (!(e instanceof HttpError)) throw e;
-    res = await askModel(env.PLAN_MODEL, false);
+  // Gemini's free tier is often "high demand" (503) or at its limit (429) for one model while another is fine, so go down a
+  // list: the big model with Google Search, a second big model, then the small ones answering from the site pages alone.
+  const tries: [string, boolean][] = [[env.ANSWER_MODEL, true], [SPARE_BIG, true], [env.PLAN_MODEL, false], ...SPARE_SMALL.map((m): [string, boolean] => [m, false])];
+  let res: Response | undefined;
+  let last: unknown;
+  for (const [m, search] of tries) {
+    try {
+      res = await askModel(m, search);
+      break;
+    } catch (e) {
+      if (!(e instanceof HttpError)) throw e;
+      last = e;
+    }
   }
+  if (!res) throw last;
   const web = new Map<string, string>();
   let started = false;
   const reader = res.body!.pipeThrough(new TextDecoderStream()).getReader();
