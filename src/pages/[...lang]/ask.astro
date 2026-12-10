@@ -1,6 +1,6 @@
 ---
 // "Ask Sparoows": the AI helper's own page. The round sparrow seal at the bottom right of every page opens it.
-// Visitors type, speak (voice note) or add a photo. Answers come from the site's pages first (with links), and from the web.
+// Visitors type, speak (voice note) or add a photo. Answers come only from the site's own pages (with links).
 // The page: here. Its logic: src/scripts/ask.ts. The backend that holds the AI key: chatbot-worker/ (setup in its README).
 import Base from '../../layouts/Base.astro';
 import LogoMark from '../../components/LogoMark.astro';
@@ -14,9 +14,9 @@ const L = (p: string) => localizePath(p, lang);
 const T = pick({
   en: {
     title: 'Ask Sparoows (AI helper)',
-    description: 'Ask anything by typing, speaking or sending a photo. The AI helper answers from Curious Sparoows pages first, with links, and from the web when needed.',
+    description: 'Ask anything by typing, speaking or sending a photo. The AI helper answers only from Curious Sparoows pages, with links.',
     h1: 'Ask Sparoows',
-    sub: 'Type, speak or send a photo. Answers come from this site first, with links to the pages, and from the web when the site does not cover it.',
+    sub: 'Type, speak or send a photo. Answers come only from this site's own pages, with links to them.',
     chips: [
       'Explain the Big Bang in simple words',
       'How should I start preparing for RAS?',
@@ -29,9 +29,9 @@ const T = pick({
   },
   hi: {
     title: 'Ask Sparoows (AI सहायक)',
-    description: 'कुछ भी पूछिए: लिखकर, बोलकर या फ़ोटो भेजकर। AI सहायक पहले Curious Sparoows के पन्नों से जवाब देता है, उनके लिंक के साथ, और ज़रूरत हो तो इंटरनेट से।',
+    description: 'कुछ भी पूछिए: लिखकर, बोलकर या फ़ोटो भेजकर। AI सहायक सिर्फ़ Curious Sparoows के अपने पन्नों से जवाब देता है, उनके लिंक के साथ।',
     h1: 'Ask Sparoows',
-    sub: 'लिखिए, बोलिए या फ़ोटो भेजिए। जवाब पहले इसी साइट से आता है, पन्नों के लिंक के साथ। साइट में न हो, तो इंटरनेट से।',
+    sub: 'लिखिए, बोलिए या फ़ोटो भेजिए। जवाब सिर्फ़ इसी साइट के अपने पन्नों से आता है, पन्नों के लिंक के साथ।',
     chips: [
       'बिग बैंग आसान शब्दों में समझाइए',
       'RAS की तैयारी कैसे शुरू करूँ?',

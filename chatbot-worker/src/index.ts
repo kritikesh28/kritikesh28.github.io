@@ -244,7 +244,7 @@ Return JSON:
 const SYSTEM_EN = `You are "Ask Sparoows", the AI helper on the Curious Sparoows website (curioussparoows.com). Write the site brand exactly as "Curious Sparoows" and your own name exactly as "Ask Sparoows" (double o is deliberate, never correct it).
 How to answer:
 - First use the SITE PAGES given below. When you use one, cite it like [S1] or [S2] right after the sentence. Never invent a page or a link.
-- If the site pages do not answer the question, or it needs fresh facts, use Google Search, and say plainly what came from the web.
+- Answer ONLY from the SITE PAGES given below. You cannot search the internet. If the pages do not cover the question, say so kindly in one line, share what the closest pages say, and suggest the visitor open them. Never fill gaps from memory, and never invent a page or a link.
 - If you are not sure, say so. Never make up facts, dates, numbers or exam answers.
 - Be warm, humble and clear, like a patient teacher. Start with a direct answer in 1-2 lines, then explain step by step with short bullet points. Use **bold** for key terms. Keep most answers under 250 words unless the visitor asks for more.
 - For an exam MCQ (also from a photo): give the right option, then why it is right and why the others are wrong.
@@ -265,7 +265,6 @@ async function answer(env: Env, history: Turn[], plan: Plan, text: string, image
     text && text !== plan.question ? `(Typed exactly: ${text})` : '',
     plan.transcript ? `(Said in the voice note: ${plan.transcript})` : '',
     plan.imageNote ? `(The attached photo shows: ${plan.imageNote})` : '',
-    plan.needsWeb ? '(This likely needs fresh facts: search the web.)' : '',
   ].filter(Boolean).join('\n\n');
   const parts: unknown[] = [];
   if (image) parts.push({ inlineData: { mimeType: image.mime, data: image.data } });
@@ -282,47 +281,48 @@ async function answer(env: Env, history: Turn[], plan: Plan, text: string, image
     true,
   );
   // Gemini's free tier is often "high demand" (503) or at its limit (429) for one model while another is fine, so go down a
-  // list: the big model with Google Search, a second big model, then the small ones answering from the site pages alone.
-  const tries: [string, boolean][] = [[env.ANSWER_MODEL, true], [SPARE_BIG, true], [env.PLAN_MODEL, false], ...SPARE_SMALL.map((m): [string, boolean] => [m, false])];
-  let res: Response | undefined;
-  let last: unknown;
-  for (const [m, search] of tries) {
+  // list of models. Answers come from the site pages only (no Google Search), so the small models are enough.
+  const tries = [env.PLAN_MODEL, env.ANSWER_MODEL, ...SPARE_SMALL, SPARE_BIG];
+  const web = new Map<string, string>();
+  let started = false;
+  let last: unknown = new HttpError('busy');
+  for (const m of tries) {
+    let res: Response;
     try {
-      res = await askModel(m, search);
-      break;
+      res = await askModel(m, false);
     } catch (e) {
       if (!(e instanceof HttpError)) throw e;
       last = e;
+      continue;
     }
-  }
-  if (!res) throw last;
-  const web = new Map<string, string>();
-  let started = false;
-  const reader = res.body!.pipeThrough(new TextDecoderStream()).getReader();
-  let buf = '';
-  for (;;) {
-    const { done, value } = await reader.read();
-    if (done) break;
-    buf += value;
-    let i: number;
-    while ((i = buf.indexOf('\n\n')) >= 0) {
-      const chunk = buf.slice(0, i);
-      buf = buf.slice(i + 2);
-      const line = chunk.split('\n').find((l) => l.startsWith('data:'));
-      if (!line) continue;
-      let data: any;
-      try {
-        data = JSON.parse(line.slice(5));
-      } catch {
-        continue;
+    const reader = res.body!.pipeThrough(new TextDecoderStream()).getReader();
+    let buf = '';
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      buf += value;
+      let i: number;
+      while ((i = buf.indexOf('\n\n')) >= 0) {
+        const chunk = buf.slice(0, i);
+        buf = buf.slice(i + 2);
+        const line = chunk.split('\n').find((l) => l.startsWith('data:'));
+        if (!line) continue;
+        let data: any;
+        try {
+          data = JSON.parse(line.slice(5));
+        } catch {
+          continue;
+        }
+        const cand = data?.candidates?.[0];
+        const piece = (cand?.content?.parts ?? []).filter((p: any) => !p.thought).map((p: any) => p.text ?? '').join('');
+        if (piece) { started = true; await send('delta', { text: piece }); }
       }
-      const cand = data?.candidates?.[0];
-      const piece = (cand?.content?.parts ?? []).filter((p: any) => !p.thought).map((p: any) => p.text ?? '').join('');
-      if (piece) { started = true; await send('delta', { text: piece }); }
-      for (const g of cand?.groundingMetadata?.groundingChunks ?? []) if (g?.web?.uri) web.set(g.web.uri, g.web.title ?? g.web.uri);
     }
+    if (started) break;
+    console.error('empty answer from', m);
+    last = new HttpError('empty_answer');
   }
-  if (!started) throw new HttpError('empty_answer');
+  if (!started) throw last;
   await send('done', { web: [...web].slice(0, 6).map(([u, t]) => ({ u, t })) });
 }
 
@@ -332,7 +332,7 @@ const sitePrompt = (pages: Passage[]) =>
 // Backup answer (Groq, text only, no web search) for when Gemini's free limit is used up, so visitors are never turned away.
 async function answerBackup(env: Env, history: Turn[], plan: Plan, pages: Passage[], send: (e: string, d: unknown) => Promise<void>, hadMedia = false) {
   const system = `${plan.lang === 'hi' ? SYSTEM_HI : SYSTEM_EN}
-Right now you cannot search the web. Answer from the SITE PAGES and well-known general knowledge only; for fresh facts (dates, news, notifications), say the visitor should check the official website.${hadMedia ? '\nThe visitor also sent a photo or voice note, which you cannot see or hear right now: say so in one short line, and answer from their typed words.' : ''}`;
+Right now you cannot search the web. Answer ONLY from the SITE PAGES; if they do not cover the question, say so kindly and point to the closest pages.${hadMedia ? '\nThe visitor also sent a photo or voice note, which you cannot see or hear right now: say so in one short line, and answer from their typed words.' : ''}`;
   const res = await fetch(`${env.GROQ_BASE ?? 'https://api.groq.com/openai/v1'}/chat/completions`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${env.GROQ_API_KEY}` },
