@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Anatomy done, Health next', hi: 'पेड़ पर ताज़ा: शरीर-रचना पूरी, अब स्वास्थ्य और चिकित्सा',
     lines: [
+      { en: 'Pharmacology: dose-response, half-life, grapefruit juice and the thalidomide lesson', hi: 'फ़ार्माकोलॉजी: ख़ुराक-प्रतिक्रिया, अर्धायु, ग्रेपफ़्रूट जूस और थैलिडोमाइड का सबक़', to: '/library/map/health/hsm-07-07-pharmacology-how-medicines-work-and-how-to-use/' },
       { en: 'Medical genetics: thalassaemia, sickle cell and the Genome India project', hi: 'चिकित्सा आनुवंशिकी: थैलेसीमिया, सिकल सेल और जीनोम इंडिया परियोजना', to: '/library/map/health/hsm-07-04-medical-genetics-when-illness-runs-in-families/' },
       { en: 'Germs and tissues: the Gram stain, the Red Line on antibiotics and how pathologists stage cancer', hi: 'कीटाणु और ऊतक: ग्राम स्टेन, एंटीबायोटिक पर लाल रेखा और पैथोलॉजिस्ट कैंसर की स्टेज कैसे तय करते हैं', to: '/library/map/health/hsm-07-05-medical-microbiology-finding-the-germ-and/' },
       { en: 'Medical foundations: p-values, Doll and Hill, and a sugar-salt drink that saved millions', hi: 'चिकित्सा की नींव: p-मान, डॉल और हिल, और चीनी-नमक का घोल जिसने लाखों जानें बचाईं', to: '/library/map/health/hsm-07-01-biostatistics-for-health-turning-numbers-into/' },
       { en: "Medical ethics: four principles, Tuskegee and India's living wills", hi: 'चिकित्सा नैतिकता: चार सिद्धांत, टस्कीगी और भारत की लिविंग विल', to: '/library/map/health/hsm-07-03-medical-ethics-doing-right-by-patients/' },
-      { en: 'Patient safety: the Swiss cheese model and a checklist that cut surgical deaths', hi: 'मरीज़ सुरक्षा: स्विस चीज़ मॉडल और एक चेकलिस्ट जिसने सर्जरी की मौतें घटाईं', to: '/library/map/health/hsm-06-04-patient-safety-and-quality-improvement-learning/' },
     ],
   },
   {
