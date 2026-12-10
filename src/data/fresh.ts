@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Health done, Veterinary next', hi: 'पेड़ पर ताज़ा: स्वास्थ्य पूरा, अब पशु चिकित्सा',
     lines: [
+      { en: "Animal hearts and skin: Cavaliers' valves, cats' taurine and lumpy skin disease", hi: 'जानवरों के दिल और त्वचा: कैवेलियर के वाल्व, बिल्लियों का टॉरीन और लम्पी स्किन रोग', to: '/library/map/veterinary/vah-03-01-veterinary-cardiology-caring-for-animal-hearts/' },
+      { en: 'Vet detective work: hyperthyroid cats, parvovirus 1978 and milk fever', hi: 'पशु चिकित्सक की जासूसी: हाइपरथायरॉइड बिल्लियाँ, पार्वोवायरस 1978 और मिल्क फ़ीवर', to: '/library/map/veterinary/vah-03-03-veterinary-internal-medicine-solving-the-puzzle/' },
       { en: "Animal minds: pacing tigers, pessimistic rats and Temple Grandin's curved races", hi: 'जानवरों का मन: टहलते बाघ, निराशावादी चूहे और टेम्पल ग्रैंडिन के घुमावदार रास्ते', to: '/library/map/veterinary/vah-02-01-behaviour-assessment-reading-what-animals-cannot/' },
       { en: 'Animal welfare: the Five Freedoms, battery cages and the jallikattu verdicts', hi: 'पशु कल्याण: पाँच स्वतंत्रताएँ, बैटरी पिंजरे और जल्लीकट्टू के फ़ैसले', to: '/library/map/veterinary/vah-02-03-welfare-science-and-ethics-what-we-owe-the/' },
       { en: "Animal bodies: Krogh's principle, the camel's hump and India's vanished vultures", hi: 'जानवरों के शरीर: क्रोघ का सिद्धांत, ऊँट का कूबड़ और भारत के खोए गिद्ध', to: '/library/map/veterinary/vah-01-01-comparative-physiology-how-different-animal/' },
-      { en: "Vets' maps: a cow that swallowed a nail, 52 kg of plastic and rabies in India", hi: 'पशु चिकित्सक का नक़्शा: कील निगलने वाली गाय, 52 किलो प्लास्टिक और भारत में रेबीज़', to: '/library/map/veterinary/vah-01-02-veterinary-clinical-anatomy-knowing-where/' },
-      { en: "Bones and cancer: Watanabe's arthroscope, Halsted 1882 and the sentinel node", hi: 'हड्डियाँ और कैंसर: वतानाबे का आर्थ्रोस्कोप, हैलस्टेड 1882 और सेंटिनल नोड', to: '/library/map/health/hsm-12-04-orthopaedic-surgery-mending-bones-and-joints/' },
     ],
   },
   {
