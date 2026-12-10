@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Anatomy done, Health next', hi: 'पेड़ पर ताज़ा: शरीर-रचना पूरी, अब स्वास्थ्य और चिकित्सा',
     lines: [
+      { en: "Bones and cancer: Watanabe's arthroscope, Halsted 1882 and the sentinel node", hi: 'हड्डियाँ और कैंसर: वतानाबे का आर्थ्रोस्कोप, हैलस्टेड 1882 और सेंटिनल नोड', to: '/library/map/health/hsm-12-04-orthopaedic-surgery-mending-bones-and-joints/' },
+      { en: "Transplants: the Herrick twins 1954, ciclosporin and India's organ donation law", hi: 'प्रत्यारोपण: हेरिक जुड़वाँ 1954, साइक्लोस्पोरिन और भारत का अंगदान क़ानून', to: '/library/map/health/hsm-12-06-transplantation-medicine-a-second-chance-with/' },
       { en: 'Anaesthesia: Ether Day 1846, the safety checklist and the pulse oximeter', hi: 'एनेस्थीसिया: ईथर डे 1846, सुरक्षा चेकलिस्ट और पल्स ऑक्सीमीटर', to: '/library/map/health/hsm-12-01-anaesthesia-and-perioperative-medicine-safe/' },
       { en: "Heart and brain surgery: Gibbon's heart-lung machine, Vellore 1962, the Gamma Knife", hi: 'दिल और दिमाग़ की सर्जरी: गिबन की हार्ट-लंग मशीन, वेल्लोर 1962, गामा नाइफ़', to: '/library/map/health/hsm-12-03-neurosurgery-operating-on-the-brain-and-spine/' },
       { en: "Talking therapies: Anna O.'s talking cure, Beck's CBT, ACT and lay counsellors in Goa", hi: 'बातचीत वाली थेरेपी: एना ओ. का टॉकिंग क्योर, बेक की CBT, ACT और गोवा के आम परामर्शदाता', to: '/library/map/health/hsm-11-04-psychotherapy-approaches-how-talking-therapies/' },
-      { en: 'Addiction psychiatry: the reward system, naloxone and the SHUT clinic', hi: 'लत मनोचिकित्सा: इनाम प्रणाली, नालोक्सोन और SHUT क्लिनिक', to: '/library/map/health/hsm-11-01-addiction-psychiatry-helping-people-break-free/' },
-      { en: 'Young minds and medicines: ADHD, Taare Zameen Par, lithium and chlorpromazine', hi: 'युवा मन और दवाएँ: ADHD, तारे ज़मीन पर, लिथियम और क्लोरप्रोमाज़ीन', to: '/library/map/health/hsm-11-03-psychopharmacology-medicines-for-the-mind/' },
     ],
   },
   {
