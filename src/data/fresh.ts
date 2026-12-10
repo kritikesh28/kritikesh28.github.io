@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Anatomy done, Health next', hi: 'पेड़ पर ताज़ा: शरीर-रचना पूरी, अब स्वास्थ्य और चिकित्सा',
     lines: [
+      { en: 'Health economics: QALYs, out-of-pocket bills and cheaper stents', hi: 'स्वास्थ्य अर्थशास्त्र: QALY, जेब से ख़र्च और सस्ते स्टेंट', to: '/library/map/health/hsm-06-01-health-economics-getting-the-most-health-for/' },
+      { en: "Running health systems: ABHA and CoWIN, the Bhore Committee and Aravind's assembly-line eye surgery", hi: 'स्वास्थ्य प्रणाली चलाना: ABHA और CoWIN, भोर समिति और अरविंद की असेंबली-लाइन आँख सर्जरी', to: '/library/map/health/hsm-06-03-health-policy-and-management-how-health-systems/' },
       { en: 'Health promotion: the Ottawa Charter, nudges and Fit India', hi: 'स्वास्थ्य संवर्धन: ओटावा चार्टर, नज, और फ़िट इंडिया', to: '/library/map/health/hsm-05-04-health-promotion-helping-people-choose-healthier/' },
       { en: 'Germs and outbreaks: R0, herd immunity, Nipah and TB, plus why where you live shapes health', hi: 'कीटाणु और प्रकोप: R0, झुंड प्रतिरक्षा, निपाह और टीबी, और रहने की जगह स्वास्थ्य कैसे गढ़ती है', to: '/library/map/health/hsm-05-05-infectious-disease-epidemiology-how-germs-spread/' },
       { en: 'Public health: disease surveillance, Bhopal and silicosis', hi: 'जन स्वास्थ्य: रोग निगरानी, भोपाल और सिलिकोसिस', to: '/library/map/health/hsm-05-01-disease-surveillance-public-health-s-early/' },
-      { en: 'Global health: WHO, Gavi, Vaccine Maitri and the Pandemic Agreement', hi: 'वैश्विक स्वास्थ्य: WHO, गावी, वैक्सीन मैत्री और महामारी समझौता', to: '/library/map/health/hsm-05-03-global-health-working-together-across-borders/' },
-      { en: 'Pathology: biopsies, frozen sections and FNAC', hi: 'विकृति विज्ञान: बायोप्सी, फ़्रोज़न सेक्शन और एफ़एनएसी', to: '/library/map/health/hsm-04-04-histopathology-and-cytopathology-diagnosis-under/' },
     ],
   },
   {
