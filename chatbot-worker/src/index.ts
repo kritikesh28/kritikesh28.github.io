@@ -226,17 +226,26 @@ async function answer(env: Env, history: Turn[], plan: Plan, text: string, image
   const parts: unknown[] = [];
   if (image) parts.push({ inlineData: { mimeType: image.mime, data: image.data } });
   parts.push({ text: ask });
-  const res = await gemini(
+  const askModel = (model: string, search: boolean) => gemini(
     env,
-    env.ANSWER_MODEL,
+    model,
     {
       systemInstruction: { parts: [{ text: plan.lang === 'hi' ? SYSTEM_HI : SYSTEM_EN }] },
       contents: [...historyContents(history), { role: 'user', parts }],
-      tools: [{ googleSearch: {} }],
+      ...(search ? { tools: [{ googleSearch: {} }] } : {}),
       generationConfig: { temperature: 0.4, maxOutputTokens: 1500 },
     },
     true,
   );
+  // The big model with Google Search first. If it is busy or its free quota is zero (web search often has its own,
+  // smaller limit), the small model answers from the site pages alone, so the visitor still gets an AI answer.
+  let res: Response;
+  try {
+    res = await askModel(env.ANSWER_MODEL, true);
+  } catch (e) {
+    if (!(e instanceof HttpError)) throw e;
+    res = await askModel(env.PLAN_MODEL, false);
+  }
   const web = new Map<string, string>();
   let started = false;
   const reader = res.body!.pipeThrough(new TextDecoderStream()).getReader();
