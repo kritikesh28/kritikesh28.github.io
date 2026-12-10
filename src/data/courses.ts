@@ -13,7 +13,7 @@ export const NEW_COURSES: Course[] = [
     field: 'HSM', growing: true,
     k: ['New course · Health', 'नया कोर्स · स्वास्थ्य'],
     title: ['Health and medicine, the full story', 'स्वास्थ्य और चिकित्सा की पूरी कहानी'],
-    text: ['From hearing tests and therapy to the heart, teeth, the lab, whole populations and the systems that run care: allied health, clinical medicine, dentistry, diagnostics, public health, health systems and medical foundations so far, more branches coming.', 'सुनने की जाँच और थेरेपी से दिल, दाँतों, प्रयोगशाला, पूरी आबादी और देखभाल चलाने वाली प्रणालियों तक: अब तक सहायक स्वास्थ्य, नैदानिक चिकित्सा, दंत चिकित्सा, निदान, जन स्वास्थ्य, स्वास्थ्य प्रणालियाँ और चिकित्सा की नींव, और शाखाएँ आ रही हैं।'],
+    text: ['From hearing tests and therapy to the heart, teeth, the lab, whole populations and the systems that run care: allied health, clinical medicine, dentistry, diagnostics, public health, health systems, medical foundations and nursing so far, more branches coming.', 'सुनने की जाँच और थेरेपी से दिल, दाँतों, प्रयोगशाला, पूरी आबादी और देखभाल चलाने वाली प्रणालियों तक: अब तक सहायक स्वास्थ्य, नैदानिक चिकित्सा, दंत चिकित्सा, निदान, जन स्वास्थ्य, स्वास्थ्य प्रणालियाँ, चिकित्सा की नींव और नर्सिंग, और शाखाएँ आ रही हैं।'],
   },
   {
     field: 'AMS',
