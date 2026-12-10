@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Health done, Veterinary next', hi: 'पेड़ पर ताज़ा: स्वास्थ्य पूरा, अब पशु चिकित्सा',
     lines: [
+      { en: 'Veterinary ophthalmology: pinkeye in cattle, moon blindness in horses and cataract surgery for dogs', hi: 'पशु नेत्र चिकित्सा: गायों में पिंकआई, घोड़ों में मून ब्लाइंडनेस और कुत्तों की मोतियाबिंद सर्जरी', to: '/library/map/veterinary/vah-03-04-veterinary-ophthalmology-protecting-animals/' },
+      { en: 'Veterinary surgery: from twisted stomachs in big dogs to street-dog birth control', hi: 'पशु सर्जरी: बड़े कुत्तों के मुड़े पेट से लेकर गली के कुत्तों के जन्म नियंत्रण तक', to: '/library/map/veterinary/vah-03-05-veterinary-surgery-operating-on-many-kinds-of/' },
       { en: "Animal hearts and skin: Cavaliers' valves, cats' taurine and lumpy skin disease", hi: 'जानवरों के दिल और त्वचा: कैवेलियर के वाल्व, बिल्लियों का टॉरीन और लम्पी स्किन रोग', to: '/library/map/veterinary/vah-03-01-veterinary-cardiology-caring-for-animal-hearts/' },
       { en: 'Vet detective work: hyperthyroid cats, parvovirus 1978 and milk fever', hi: 'पशु चिकित्सक की जासूसी: हाइपरथायरॉइड बिल्लियाँ, पार्वोवायरस 1978 और मिल्क फ़ीवर', to: '/library/map/veterinary/vah-03-03-veterinary-internal-medicine-solving-the-puzzle/' },
       { en: "Animal minds: pacing tigers, pessimistic rats and Temple Grandin's curved races", hi: 'जानवरों का मन: टहलते बाघ, निराशावादी चूहे और टेम्पल ग्रैंडिन के घुमावदार रास्ते', to: '/library/map/veterinary/vah-02-01-behaviour-assessment-reading-what-animals-cannot/' },
-      { en: 'Animal welfare: the Five Freedoms, battery cages and the jallikattu verdicts', hi: 'पशु कल्याण: पाँच स्वतंत्रताएँ, बैटरी पिंजरे और जल्लीकट्टू के फ़ैसले', to: '/library/map/veterinary/vah-02-03-welfare-science-and-ethics-what-we-owe-the/' },
-      { en: "Animal bodies: Krogh's principle, the camel's hump and India's vanished vultures", hi: 'जानवरों के शरीर: क्रोघ का सिद्धांत, ऊँट का कूबड़ और भारत के खोए गिद्ध', to: '/library/map/veterinary/vah-01-01-comparative-physiology-how-different-animal/' },
     ],
   },
   {
