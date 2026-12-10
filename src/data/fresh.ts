@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Anatomy done, Health next', hi: 'पेड़ पर ताज़ा: शरीर-रचना पूरी, अब स्वास्थ्य और चिकित्सा',
     lines: [
+      { en: 'Patient safety: the Swiss cheese model and a checklist that cut surgical deaths', hi: 'मरीज़ सुरक्षा: स्विस चीज़ मॉडल और एक चेकलिस्ट जिसने सर्जरी की मौतें घटाईं', to: '/library/map/health/hsm-06-04-patient-safety-and-quality-improvement-learning/' },
+      { en: "Primary health care: Alma-Ata, Jamkhed's village health workers and Ayushman Arogya Mandirs", hi: 'प्राथमिक स्वास्थ्य देखभाल: अल्मा-अता, जामखेड की ग्राम स्वास्थ्य कार्यकर्ता और आयुष्मान आरोग्य मंदिर', to: '/library/map/health/hsm-06-05-primary-health-care-the-front-door-of-every/' },
       { en: 'Health economics: QALYs, out-of-pocket bills and cheaper stents', hi: 'स्वास्थ्य अर्थशास्त्र: QALY, जेब से ख़र्च और सस्ते स्टेंट', to: '/library/map/health/hsm-06-01-health-economics-getting-the-most-health-for/' },
       { en: "Running health systems: ABHA and CoWIN, the Bhore Committee and Aravind's assembly-line eye surgery", hi: 'स्वास्थ्य प्रणाली चलाना: ABHA और CoWIN, भोर समिति और अरविंद की असेंबली-लाइन आँख सर्जरी', to: '/library/map/health/hsm-06-03-health-policy-and-management-how-health-systems/' },
       { en: 'Health promotion: the Ottawa Charter, nudges and Fit India', hi: 'स्वास्थ्य संवर्धन: ओटावा चार्टर, नज, और फ़िट इंडिया', to: '/library/map/health/hsm-05-04-health-promotion-helping-people-choose-healthier/' },
-      { en: 'Germs and outbreaks: R0, herd immunity, Nipah and TB, plus why where you live shapes health', hi: 'कीटाणु और प्रकोप: R0, झुंड प्रतिरक्षा, निपाह और टीबी, और रहने की जगह स्वास्थ्य कैसे गढ़ती है', to: '/library/map/health/hsm-05-05-infectious-disease-epidemiology-how-germs-spread/' },
-      { en: 'Public health: disease surveillance, Bhopal and silicosis', hi: 'जन स्वास्थ्य: रोग निगरानी, भोपाल और सिलिकोसिस', to: '/library/map/health/hsm-05-01-disease-surveillance-public-health-s-early/' },
     ],
   },
   {
