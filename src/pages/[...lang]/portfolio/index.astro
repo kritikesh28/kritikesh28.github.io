@@ -13,8 +13,8 @@ const lang = langFromUrl(Astro.url);
 const L = (p: string) => localizePath(p, lang);
 const projects = await getProjects(lang);
 const T = pick({
-  en: { title: 'Portfolio', description: 'Projects, research and handmade work by Kritikesh Rajpurohit: AI and data, maps, research papers, sketches, cooking and gardening.', intro: 'Projects in AI, data and maps; research from the field; and the things I make by hand. Each piece says honestly what is finished and what is still being built.', open: 'Open this shelf →', live: 'projects', way: 'on the way' },
-  hi: { title: 'मेरा काम (पोर्टफ़ोलियो)', description: 'कृतिकेश राजपुरोहित का काम: AI और डेटा, नक्शे, शोध पत्र, स्केच, खाना और बागवानी।', intro: 'AI, डेटा और नक्शों के प्रोजेक्ट; मैदान से आया शोध; और हाथ से बनी चीज़ें। हर काम ईमानदारी से बताता है कि क्या पूरा हुआ और क्या अभी बन रहा है।', open: 'यह हिस्सा खोलें →', live: 'प्रोजेक्ट', way: 'आने वाले' },
+  en: { title: 'Portfolio', description: 'Projects, research and handmade work by Kritikesh Rajpurohit: AI and data, maps, research papers, sketches, cooking and gardening.', intro: 'Data and machine learning projects you can try live, research from the field, and the code behind this site. Each piece says honestly what is finished and what is still being built.', demos: 'live demos', hands: 'Away from the screen', open: 'Open this shelf →', live: 'projects', way: 'on the way' },
+  hi: { title: 'मेरा काम (पोर्टफ़ोलियो)', description: 'कृतिकेश राजपुरोहित का काम: AI और डेटा, नक्शे, शोध पत्र, स्केच, खाना और बागवानी।', intro: 'डेटा और मशीन लर्निंग के प्रोजेक्ट, जिन्हें आप लाइव आज़मा सकते हैं; मैदान से आया शोध; और इस साइट का कोड। हर काम ईमानदारी से बताता है कि क्या पूरा हुआ और क्या अभी बन रहा है।', demos: 'लाइव डेमो', hands: 'स्क्रीन से दूर', open: 'यह हिस्सा खोलें →', live: 'प्रोजेक्ट', way: 'आने वाले' },
 }, lang);
 ---
 
@@ -24,16 +24,17 @@ const T = pick({
     <p class="muted">{T.intro}</p>
     <ul class="pf-stats">
       <li><b>{projects.length}</b> {T.live}</li>
-      <li><b>{PF_SECTIONS.length}</b> {lang === 'hi' ? 'हिस्से' : 'shelves'}</li>
-      <li><b>{PF_SECTIONS.reduce((a, s) => a + s.comingEn.length, 0)}</b> {T.way}</li>
+      <li><b>{projects.filter((p) => p.data.demo).length}</b> {T.demos}</li>
     </ul>
   </header>
 
-  {PF_GROUPS.map((g) => (
+  {/* Work first (18 Dec 2026): only shelves with finished or in-progress work; handmade shelves become one quiet row at the end */}
+  {PF_GROUPS.filter((g) => g.id !== 'hands').map((g) => (
     <section class="pf-g">
       <h2 class="pf-gh">{lang === 'hi' ? g.hi : g.en}</h2>
       {PF_SECTIONS.filter((s) => s.group === g.id).map((s) => {
         const mine = projects.filter((p) => p.data.section === s.slug);
+        if (!mine.length) return null;
         return (
           <div class="pf-shelf" id={s.slug}>
             <div class="pf-sh">
@@ -47,6 +48,7 @@ const T = pick({
       })}
     </section>
   ))}
+  <p class="pf-hands muted"><strong>{T.hands}:</strong> {PF_SECTIONS.filter((s) => s.group === 'hands').map((s, i) => <>{i > 0 && ' · '}<a href={L(pfUrl(s))}>{pfName(s, lang)}</a></>)}</p>
 </PortfolioLayout>
 
 <style>
@@ -61,4 +63,5 @@ const T = pick({
   .pf-sh h3 a { color: var(--ink); text-decoration: none; }
   .pf-sh h3 span { color: var(--accent); font-size: 0.9em; }
   .pf-shelf > p { margin: 0.3rem 0 0.9rem; }
+  .pf-hands { margin-top: 2.6rem; padding-top: 1rem; border-top: 1px solid var(--line); }
 </style>

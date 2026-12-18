@@ -27,8 +27,8 @@ export const PF_SECTIONS: PfSection[] = [
   {
     slug: 'ai-ml', group: 'projects', icon: '✦',
     en: 'AI and machine learning', hi: 'AI और मशीन लर्निंग',
-    blurbEn: 'Retrieval, agents and models built during the IIIT Bangalore programme, each with code, a demo and an honest evaluation.',
-    blurbHi: 'IIIT बैंगलोर कार्यक्रम के दौरान बने रिट्रीवल, एजेंट और मॉडल, हर एक के साथ कोड, डेमो और ईमानदार जाँच।',
+    blurbEn: 'Machine learning models with data checks, experiment tracking, tuning and drift monitoring, each with code, a live demo and an honest evaluation.',
+    blurbHi: 'मशीन लर्निंग मॉडल, डेटा की जाँच, प्रयोगों का हिसाब, ट्यूनिंग और ड्रिफ़्ट पर नज़र के साथ; हर एक के साथ कोड, लाइव डेमो और ईमानदार जाँच।',
     comingEn: ['A question-answering assistant over exam syllabi (RAG)', 'A small agent that plans a study week', 'Model cards that say what works and what does not'],
     comingHi: ['परीक्षा पाठ्यक्रम पर सवालों के जवाब देने वाला सहायक (RAG)', 'पढ़ाई का हफ़्ता प्लान करने वाला छोटा एजेंट', 'मॉडल कार्ड, जो साफ़ बताएँ कि क्या चलता है और क्या नहीं'],
   },

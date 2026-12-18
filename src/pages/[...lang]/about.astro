@@ -14,29 +14,37 @@ const schema = [{ '@type': 'ProfilePage', mainEntity: { '@id': new URL('/#person
 // Hindi note: Hindi verbs change with the speaker's gender (करता / करती). This page is written so that no verb needs it.
 const T = pick({
   en: {
-    title: 'About', description: 'About Kritikesh Rajpurohit: geology and geography graduate learning applied AI.',
+    title: 'About', description: 'About Kritikesh Rajpurohit: M.Sc. Machine Learning and AI student at Liverpool John Moores University, building data and ML projects with live demos.',
     alt: 'Kritikesh Rajpurohit', h1: 'About me',
-    lead: `I'm Kritikesh Rajpurohit, from ${SITE.location}. I studied the Earth, I teach what I learn, and I'm now building a career in applied AI.`,
-    what: ['I build with data and AI.', 'I map the Earth in QGIS.', 'I explain ideas from the basics up.', 'I stay curious, without end.'],
+    lead: `I'm Kritikesh Rajpurohit, from ${SITE.location}. I work with data and machine learning: I clean real datasets, build and track models, and check when they stop working. I came to AI from geology and geography, so real-world problems pull me most.`,
+    what: ['I analyse data with Python.', 'I build and monitor ML models.', 'I map the Earth in QGIS.', 'I explain ideas from the basics up.'],
     motto: SITE.motto,
     factsTitle: 'Quick facts',
     facts: [
       ['Name', SITE.name],
       ['Based in', SITE.location],
-      ['Studying', 'Applied AI and Agentic AI (EPGP), IIIT Bangalore, 2026 to 2027'],
+      ['Studying', 'M.Sc. Machine Learning and AI, Liverpool John Moores University, UK (2026 to 2027, expected)'],
       ['Degrees', 'M.Sc. Geography (IGNOU); B.Sc. (Hons.) Geology (Hansraj College, University of Delhi)'],
-      ['Works with', 'Python, pandas, QGIS, research and teaching'],
+      ['Works with', 'Python, pandas, XGBoost, MLflow, QGIS'],
       ['Writes as', `${SITE.blogBrand} (two o's on purpose)`],
     ],
     nowTitle: "What I'm doing now",
     now: [
-      'Executive Post Graduate Programme in Applied AI and Agentic AI, IIIT Bangalore (online with upGrad), July 2026 to March 2027.',
-      `Building portfolio projects in data analysis and AI. The first, an analysis of New York taxi demand, is in my <a href="${L('/portfolio/')}">portfolio</a>.`,
-      'Writing a research paper on water poverty in the Bhil tribal region of Banswara, Rajasthan, which includes interviews with residents.',
+      'M.Sc. Machine Learning and AI with Liverpool John Moores University, UK. I am in stage one: IIIT Bangalore\'s Executive PG Programme in Applied AI and Agentic AI (online with upGrad), to March 2027.',
+      `Data and ML projects with live demos: <a href="${L('/portfolio/predictive-maintenance-mlops/')}">predicting machine failures and watching for drift</a>, and <a href="${L('/portfolio/nyc-taxi-2023-eda/')}">New York taxi demand</a>.`,
+      'A research paper on water poverty in Banswara, Rajasthan.',
+    ],
+    studyLabel: 'Now studying', studyTitle: 'M.Sc. Machine Learning and Artificial Intelligence',
+    studyWhere: 'Liverpool John Moores University, UK · online, with IIIT Bangalore', studyWhen: '2026 to 2027 (expected)',
+    studyNote: 'Stage one is IIIT Bangalore\'s Executive PG Programme in Applied AI and Agentic AI (to March 2027). Stage two, at LJMU, is research methods and a thesis.',
+    liveTitle: 'Try my work', live: [
+      [`${L('/portfolio/predictive-maintenance-mlops/')}`, 'Predicting machine failures', 'A full MLOps loop: data checks, tracked models, tuning and drift monitoring with MLflow, Optuna and Evidently.'],
+      [`${L('/portfolio/nyc-taxi-2023-eda/')}`, 'New York taxi demand', '1.8 million trips cleaned with counted rules, then demand by hour, zone and fare, on a map.'],
     ],
     eduTitle: 'Education', eduHead: ['Programme', 'Where', 'Years'],
     edu: [
-      ['EPGP, Applied AI and Agentic AI', 'IIIT Bangalore (via upGrad)', '2026 to 2027'],
+      ['M.Sc. Machine Learning and AI', 'Liverpool John Moores University, UK (online, with IIIT Bangalore)', '2026 to 2027 (expected)'],
+      ['EPGP, Applied AI and Agentic AI (stage one of the M.Sc.)', 'IIIT Bangalore (via upGrad)', '2026 to 2027'],
       ['M.Sc. Geography', 'IGNOU', '2023 to 2026'],
       ['B.Sc. (Hons.) Geology', 'Hansraj College, University of Delhi', '2018 to 2021'],
     ],
@@ -45,45 +53,49 @@ const T = pick({
     skills: [
       '<strong>Working:</strong> QGIS mapping (georeferencing; maps of India and Rajasthan down to village level; watershed, river and peak maps), research and field questionnaires, prompt and AI workflow design.',
       '<strong>Basic:</strong> Python (NumPy, pandas, Matplotlib), SQL, Excel, satellite and terrain data (Landsat, Sentinel, DEM, NDVI).',
+      '<strong>Used in my projects:</strong> pandas, GeoPandas, Pandera, SMOTE, XGBoost, LightGBM, MLflow, Optuna, Evidently, SHAP and Hugging Face Spaces.',
       '<strong>Languages:</strong> English and Hindi.',
     ],
     teachTitle: 'Teaching and exam preparation',
-    teach: `Since 2018 I have prepared for the UPSC and RAS civil services exams alongside my degrees, and I qualified UGC-NET Geography for PhD admission. Over the same years I have tutored students for competitive exams. I teach from the prerequisites up: fill in the background first, then climb step by step. That method is what this site's library, ${SITE.blogBrand}, is built on.`,
+    teach: `Since 2018 I prepared for the UPSC and RAS exams alongside my degrees, qualified UGC-NET Geography for PhD admission, and tutored students for competitive exams. I teach from the prerequisites up, the method this site's library, ${SITE.blogBrand}, is built on.`,
     outsideTitle: 'Outside work',
-    outside: [
-      '<strong>Ideas:</strong> philosophy and psychology, and how they link with mathematics, physics, chemistry and biology. I read across genres, especially self-help.',
-      '<strong>Stories and screen:</strong> story writing, film-making, sketching and painting; films of every genre.',
-      '<strong>Practice:</strong> Vedic chanting, flute and Rajasthani safa tying.',
-      '<strong>Hands-on:</strong> badminton, gardening and cooking.',
-    ],
+    outside: `Philosophy and psychology, story writing, sketching, flute, badminton and gardening. The longer story is in <a href="${L('/about/my-story/')}">My story</a>.`,
     verifyTitle: 'Find and verify me',
     verify: 'These are my only official profiles. Each one links back to this site, so you can confirm they are really me.',
     resume: 'Download my resume (PDF)', contact: 'Get in touch →',
   },
   hi: {
-    title: 'मेरे बारे में', description: 'कृतिकेश राजपुरोहित के बारे में: भूविज्ञान और भूगोल की पढ़ाई, और अब AI सीखने का सफ़र।',
+    title: 'मेरे बारे में', description: 'कृतिकेश राजपुरोहित के बारे में: लिवरपूल जॉन मूर्स यूनिवर्सिटी से M.Sc. मशीन लर्निंग और AI, और लाइव डेमो वाले डेटा और ML प्रोजेक्ट।',
     alt: 'कृतिकेश राजपुरोहित', h1: 'मेरे बारे में',
-    lead: 'नमस्ते, मेरा नाम कृतिकेश राजपुरोहित है। मैं रावतभाटा, राजस्थान (कोटा के पास) से हूँ। मैंने पृथ्वी के बारे में पढ़ाई की है, जो सीखा है वह दूसरों को सिखाना मुझे अच्छा लगता है, और अब मेरा लक्ष्य अप्लाइड AI (असली कामों में इस्तेमाल होने वाली कृत्रिम बुद्धि) में करियर बनाना है।',
-    what: ['डेटा और AI से चीज़ें बनाना।', 'QGIS (नक्शे बनाने का सॉफ़्टवेयर) में पृथ्वी के नक्शे बनाना।', 'मुश्किल बातों को बिल्कुल शुरुआत से समझाना।', 'जानने की चाह, जो कभी ख़त्म न हो।'],
+    lead: 'नमस्ते, मेरा नाम कृतिकेश राजपुरोहित है। मैं रावतभाटा, राजस्थान (कोटा के पास) से हूँ। मेरा काम डेटा और मशीन लर्निंग है: असली डेटा को साफ़ करना, मॉडल बनाना, और यह पकड़ना कि मॉडल कब ठीक से काम करना बंद कर देता है। AI तक मेरा रास्ता भूविज्ञान और भूगोल से होकर आया है, इसलिए असली दुनिया की समस्याएँ सबसे ज़्यादा खींचती हैं।',
+    what: ['Python से डेटा की जाँच-परख।', 'मशीन लर्निंग मॉडल बनाना और उन पर नज़र रखना।', 'QGIS में पृथ्वी के नक्शे।', 'मुश्किल बातों को शुरुआत से समझाना।'],
     motto: 'दो o, दो गौरैया: जानने का मज़ा बाँटने से बढ़ता है।',
     factsTitle: 'कुछ ज़रूरी बातें',
     facts: [
       ['नाम', 'कृतिकेश राजपुरोहित'],
       ['कहाँ से', 'रावतभाटा, राजस्थान (कोटा के पास), भारत'],
-      ['अभी की पढ़ाई', 'अप्लाइड AI और एजेंटिक AI (ख़ुद से कई काम पूरे करने वाली AI) में EPGP (एक साल का पोस्ट-ग्रेजुएट प्रोग्राम), IIIT बेंगलुरु, 2026 से 2027'],
+      ['अभी की पढ़ाई', 'M.Sc. मशीन लर्निंग और AI, लिवरपूल जॉन मूर्स यूनिवर्सिटी, यूके (2026 से 2027, अपेक्षित)'],
       ['डिग्रियाँ', 'M.Sc. भूगोल (IGNOU); B.Sc. (ऑनर्स) भूविज्ञान, यानी जियोलॉजी: चट्टानों और धरती की बनावट का विज्ञान (हंसराज कॉलेज, दिल्ली विश्वविद्यालय)'],
-      ['किन चीज़ों से काम', 'Python (कंप्यूटर प्रोग्रामिंग की भाषा), pandas (डेटा सँभालने का टूल), QGIS, रिसर्च (खोजबीन) और पढ़ाना'],
+      ['किन चीज़ों से काम', 'Python, pandas, XGBoost, MLflow, QGIS'],
       ['लिखने का नाम', 'Curious Sparoows (दो o जान-बूझकर)'],
     ],
     nowTitle: 'अभी मेरे काम',
     now: [
-      'अप्लाइड AI और एजेंटिक AI में एग्ज़िक्यूटिव पोस्ट ग्रेजुएट प्रोग्राम (EPGP), IIIT बेंगलुरु (upGrad के साथ ऑनलाइन), जुलाई 2026 से मार्च 2027 तक।',
-      `डेटा एनालिसिस (आँकड़ों की जाँच-परख) और AI के प्रोजेक्ट बनाना। पहला प्रोजेक्ट, न्यूयॉर्क में टैक्सी की माँग की जाँच, मेरे <a href="${L('/portfolio/')}">काम वाले पन्ने</a> पर है।`,
-      'बाँसवाड़ा, राजस्थान के भील आदिवासी इलाक़े में पानी की ग़रीबी (साफ़ पानी तक पहुँच की कमी) पर एक रिसर्च पेपर लिखना, जिसमें वहाँ के लोगों से की गई बातचीत भी शामिल है।',
+      'M.Sc. मशीन लर्निंग और AI, लिवरपूल जॉन मूर्स यूनिवर्सिटी, यूके। अभी पहला चरण चल रहा है: IIIT बेंगलुरु का अप्लाइड AI और एजेंटिक AI एग्ज़िक्यूटिव पोस्ट ग्रेजुएट प्रोग्राम (upGrad के साथ ऑनलाइन), मार्च 2027 तक।',
+      `लाइव डेमो वाले डेटा और मशीन लर्निंग प्रोजेक्ट: <a href="${L('/portfolio/predictive-maintenance-mlops/')}">मशीन ख़राबी का अनुमान और ड्रिफ़्ट पर नज़र</a> और <a href="${L('/portfolio/nyc-taxi-2023-eda/')}">न्यूयॉर्क टैक्सी की माँग</a>।`,
+      'बाँसवाड़ा, राजस्थान में पानी की ग़रीबी पर एक रिसर्च पेपर।',
+    ],
+    studyLabel: 'अभी की पढ़ाई', studyTitle: 'M.Sc. मशीन लर्निंग और आर्टिफ़िशियल इंटेलिजेंस',
+    studyWhere: 'लिवरपूल जॉन मूर्स यूनिवर्सिटी, यूके · ऑनलाइन, IIIT बेंगलुरु के साथ', studyWhen: '2026 से 2027 (अपेक्षित)',
+    studyNote: 'पहला चरण IIIT बेंगलुरु का अप्लाइड AI और एजेंटिक AI प्रोग्राम है (मार्च 2027 तक)। दूसरा चरण, LJMU में, रिसर्च के तरीके और थीसिस है।',
+    liveTitle: 'आज़माकर देखिए', live: [
+      [`${L('/portfolio/predictive-maintenance-mlops/')}`, 'मशीन ख़राबी का अनुमान', 'MLflow, Optuna और Evidently के साथ पूरा MLOps चक्र: डेटा की जाँच, मॉडल, ट्यूनिंग और ड्रिफ़्ट।'],
+      [`${L('/portfolio/nyc-taxi-2023-eda/')}`, 'न्यूयॉर्क टैक्सी की माँग', '18 लाख सफ़र साफ़ करके घंटे, इलाक़े और किराए का विश्लेषण, नक्शे के साथ।'],
     ],
     eduTitle: 'पढ़ाई', eduHead: ['कोर्स', 'कहाँ से', 'साल'],
     edu: [
-      ['EPGP, अप्लाइड AI और एजेंटिक AI', 'IIIT बेंगलुरु (upGrad के ज़रिए)', '2026 से 2027'],
+      ['M.Sc. मशीन लर्निंग और AI', 'लिवरपूल जॉन मूर्स यूनिवर्सिटी, यूके (ऑनलाइन, IIIT बेंगलुरु के साथ)', '2026 से 2027 (अपेक्षित)'],
+      ['EPGP, अप्लाइड AI और एजेंटिक AI (M.Sc. का पहला चरण)', 'IIIT बेंगलुरु (upGrad के ज़रिए)', '2026 से 2027'],
       ['M.Sc. भूगोल', 'IGNOU', '2023 से 2026'],
       ['B.Sc. (ऑनर्स) भूविज्ञान', 'हंसराज कॉलेज, दिल्ली विश्वविद्यालय', '2018 से 2021'],
     ],
@@ -91,18 +103,14 @@ const T = pick({
     skillsTitle: 'मेरे हुनर, ईमानदारी से',
     skills: [
       '<strong>काम चलाने लायक़ अच्छा:</strong> QGIS में नक्शे बनाना (जियोरेफ़रेंसिंग, यानी पुराने काग़ज़ी नक्शे को असली जगह से मिलाना; भारत और राजस्थान के गाँव स्तर तक के नक्शे; जलग्रहण क्षेत्र यानी वॉटरशेड, नदियों और पहाड़ की चोटियों के नक्शे), रिसर्च और गाँव-शहर में जाकर सवाल-जवाब (प्रश्नावली), AI से काम करवाने के निर्देश (प्रॉम्प्ट) और AI के काम का तरीका बनाना।',
-      '<strong>शुरुआती:</strong> Python (NumPy, pandas, Matplotlib), SQL (डेटाबेस से जानकारी निकालने की भाषा), Excel, सैटेलाइट और ज़मीन की ऊँचाई-नीचाई वाला डेटा (Landsat, Sentinel, DEM, और NDVI, यानी पेड़-पौधों की हरियाली नापने का पैमाना)।',
+      '<strong>शुरुआती:</strong> Python (NumPy, pandas, Matplotlib), SQL, Excel, सैटेलाइट और भू-भाग का डेटा (Landsat, Sentinel, DEM, NDVI)।',
+      '<strong>मेरे प्रोजेक्ट में इस्तेमाल:</strong> pandas, GeoPandas, Pandera, SMOTE, XGBoost, LightGBM, MLflow, Optuna, Evidently, SHAP और Hugging Face Spaces।',
       '<strong>भाषाएँ:</strong> हिंदी और अंग्रेज़ी।',
     ],
     teachTitle: 'पढ़ाना और परीक्षा की तैयारी',
-    teach: '2018 से अपनी डिग्रियों के साथ-साथ मैंने UPSC और RAS (सिविल सेवा, यानी बड़े सरकारी अफ़सरों की परीक्षाएँ) की तैयारी की है, और PhD में दाख़िले के लिए UGC-NET भूगोल पास किया है। इन्हीं सालों में प्रतियोगी परीक्षाओं के छात्रों को पढ़ाया भी है। मेरा पढ़ाने का तरीका है: पहले वह नींव (ज़रूरी पुरानी बातें) भरना जिस पर नया टॉपिक टिका है, फिर एक-एक कदम ऊपर चढ़ना। इस साइट की लाइब्रेरी, Curious Sparoows, इसी तरीके पर बनी है।',
+    teach: '2018 से डिग्रियों के साथ-साथ UPSC और RAS की तैयारी की, PhD दाख़िले के लिए UGC-NET भूगोल पास किया, और प्रतियोगी परीक्षाओं के छात्रों को पढ़ाया। पढ़ाने का तरीका: पहले नींव, फिर एक-एक कदम ऊपर। इस साइट की लाइब्रेरी इसी तरीके पर बनी है।',
     outsideTitle: 'काम के बाहर',
-    outside: [
-      '<strong>विचार:</strong> दर्शन (जीवन के बड़े सवाल) और मनोविज्ञान (मन कैसे काम करता है), और ये गणित, भौतिकी, रसायन और जीव विज्ञान से कैसे जुड़ते हैं। हर तरह की किताबें, ख़ासकर सेल्फ़-हेल्प (ख़ुद को बेहतर बनाने वाली) किताबें।',
-      '<strong>कहानियाँ और परदा:</strong> कहानी लिखना, फ़िल्म बनाना, स्केच और पेंटिंग; हर तरह की फ़िल्में।',
-      '<strong>साधना:</strong> वैदिक मंत्र-पाठ, बाँसुरी और राजस्थानी साफ़ा बाँधना।',
-      '<strong>हाथ से करने वाले काम:</strong> बैडमिंटन, बागवानी और खाना बनाना।',
-    ],
+    outside: `दर्शन और मनोविज्ञान, कहानी लिखना, स्केच, बाँसुरी, बैडमिंटन और बागवानी। पूरी कहानी <a href="${L('/about/my-story/')}">मेरी कहानी</a> में है।`,
     verifyTitle: 'मुझे ढूँढिए और पक्का कीजिए',
     verify: 'ये ही मेरी असली (ऑफ़िशियल) प्रोफ़ाइल हैं। हर एक में इस साइट का लिंक है, ताकि आप पक्का कर सकें कि ये सच में मेरी ही हैं।',
     resume: 'मेरा रिज़्यूमे (PDF) डाउनलोड करें', contact: 'मुझसे बात करें →',
@@ -123,8 +131,15 @@ const T = pick({
       </div>
     </header>
 
-    <StoryTeaser />
+    {/* The M.Sc. leads (Kritikesh, 18 Dec 2026): it is the career filter, so it sits right under the intro, quiet but first */}
+    <section class="study" aria-labelledby="study-h">
+      <p class="study-label">{T.studyLabel}</p>
+      <h2 id="study-h">{T.studyTitle}</h2>
+      <p class="study-where">{T.studyWhere} <span class="study-when">{T.studyWhen}</span></p>
+      <p class="study-note">{T.studyNote}</p>
+    </section>
 
+    {/* Facts and the AI sections first, so a recruiter sees them without scrolling (18 Dec 2026) */}
     <div class="ab-grid">
       <aside class="ab-card facts">
         <h2>{T.factsTitle}</h2>
@@ -137,27 +152,22 @@ const T = pick({
       </section>
 
       <section class="ab-card">
-        <h2>{T.skillsTitle}</h2>
-        <ul>{T.skills.map((x) => <li set:html={x} />)}</ul>
+        <h2>{T.liveTitle}</h2>
+        <ul class="live">{T.live.map(([href, name, line]) => <li><a href={href}>{name} →</a><span>{line}</span></li>)}</ul>
       </section>
 
       <section class="ab-card wide">
         <h2>{T.eduTitle}</h2>
         <table>
           <thead><tr>{T.eduHead.map((h) => <th>{h}</th>)}</tr></thead>
-          <tbody>{T.edu.map((r) => <tr>{r.map((c) => <td>{c}</td>)}</tr>)}</tbody>
+          <tbody>{T.edu.map((r, i) => <tr class={i === 0 ? 'lead-row' : undefined}>{r.map((c) => <td>{c}</td>)}</tr>)}</tbody>
         </table>
         <p set:html={T.dissertation} />
       </section>
 
       <section class="ab-card">
-        <h2>{T.teachTitle}</h2>
-        <p>{T.teach}</p>
-      </section>
-
-      <section class="ab-card">
-        <h2>{T.outsideTitle}</h2>
-        <ul>{T.outside.map((x) => <li set:html={x} />)}</ul>
+        <h2>{T.skillsTitle}</h2>
+        <ul>{T.skills.map((x) => <li set:html={x} />)}</ul>
       </section>
 
       <section class="ab-card wide verify">
@@ -169,7 +179,15 @@ const T = pick({
           <a href={L('/contact/')}>{T.contact}</a>
         </p>
       </section>
+
+      <section class="ab-card">
+        <h2>{T.teachTitle}</h2>
+        <p>{T.teach}</p>
+        <p class="outside"><strong>{T.outsideTitle}:</strong> <span set:html={T.outside} /></p>
+      </section>
     </div>
+
+    <StoryTeaser />
     <CtaBand />
   </article>
 </Base>
@@ -183,6 +201,20 @@ const T = pick({
   .what { list-style: none; padding: 0; margin: 1rem 0 0.4rem; display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; font-family: var(--font-serif); color: var(--ink); }
   .what li::before { content: "·"; margin-right: 0.45rem; color: var(--accent); }
   .motto { font-family: var(--font-serif); font-style: italic; color: var(--ink-soft); margin: 0.4rem 0 0; }
+
+  .study { margin: 0 0 clamp(1.2rem, 2.4vw, 2rem); padding: clamp(1.1rem, 2vw, 1.6rem) clamp(1.2rem, 2.4vw, 2rem); border-radius: 22px; background: var(--surface);
+    border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); border-left: 6px solid var(--accent); }
+  .study-label { margin: 0; font-size: 0.85rem; font-weight: 600; color: var(--accent); }
+  .study h2 { margin: 0.2rem 0 0.35rem; font-size: clamp(1.4rem, 2.4vw, 2rem); }
+  .study-where { margin: 0; font-size: 1.05rem; color: var(--ink); }
+  .study-when { color: var(--ink-soft); white-space: nowrap; margin-left: 0.4rem; }
+  .study-note { margin: 0.5rem 0 0; color: var(--ink-soft); max-width: 80ch; }
+  .live { list-style: none; padding: 0 !important; gap: 0.8rem !important; }
+  .live li { display: grid; gap: 0.15rem; }
+  .live a { font-weight: 600; }
+  .live span { color: var(--ink-soft); font-size: 0.95rem; }
+  .lead-row td { font-weight: 600; }
+  .outside { font-size: 0.95rem; color: var(--ink-soft); }
 
   /* the facts as separate hairline cards, three across on wide screens */
   .ab-grid { display: grid; grid-auto-flow: dense; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 26px); margin: clamp(1.6rem, 3vw, 2.6rem) 0; }

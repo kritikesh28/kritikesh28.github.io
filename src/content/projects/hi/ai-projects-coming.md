@@ -3,6 +3,7 @@ title: "अप्लाइड AI प्रोजेक्ट"
 summary: "IIIT बेंगलुरु की पढ़ाई के दौरान बनने वाले रिट्रीवल और एजेंट वाले प्रोजेक्ट। हर एक के साथ कोड, डेमो और जाँच के नतीजे होंगे।"
 date: 2026-10-23
 status: planned
+draft: true
 tags: [LLM, RAG, agents]
 section: ai-ml
 order: 4
