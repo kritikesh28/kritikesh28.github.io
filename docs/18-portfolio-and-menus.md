@@ -61,3 +61,9 @@ To change a band's colour, change its `--band-edge` and `--band` at the bottom o
 ## 5. The question card
 
 The curious-question card no longer shows a counter ("135 / 644"). It still shows every question once before repeating ([17](17-library-map.md)).
+
+## 5. Changes on 18 Dec 2026 (AI first)
+
+- **About** (`src/pages/[...lang]/about.astro`): the LJMU M.Sc. in Machine Learning and AI sits in its own band right under the intro (`study*` keys), then the cards: Quick facts, What I'm doing now, Try my work (`live`), Education (M.Sc. row first, EPGP shown as its stage one), Skills, Find and verify me, and a short Teaching card with one "Outside work" line. My story moved below the cards. Wording rule: the M.Sc. is "2026 to 2027 (expected)", never "completed" or "final year".
+- **Portfolio** (`src/pages/[...lang]/portfolio/index.astro`): shelves with no work are hidden, "Made by hand" is one line of links at the bottom, and the stats show live demos. `ai-projects-coming.md` is a draft until a real project replaces it.
+- **Resume PDF** (`public/Kritikesh_Rajpurohit_Resume.pdf`): built from the career inventory; no phone number on the public copy.
