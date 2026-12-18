@@ -5,6 +5,7 @@ import ProjectCard from '../../../components/ProjectCard.astro';
 import Workbench from '../../../components/portfolio/Workbench.astro';
 import { getProjects } from '../../../lib';
 import { PF_GROUPS, PF_SECTIONS, pfName, pfUrl } from '../../../portfolio.config';
+import { SITE } from '../../../site.config';
 import { langFromUrl, langParams, localizePath, pick } from '../../../i18n/config';
 
 export const getStaticPaths = () => langParams().map((params) => ({ params }));
@@ -13,14 +14,32 @@ const lang = langFromUrl(Astro.url);
 const L = (p: string) => localizePath(p, lang);
 const projects = await getProjects(lang);
 const T = pick({
-  en: { title: 'Portfolio', description: 'Projects, research and handmade work by Kritikesh Rajpurohit: AI and data, maps, research papers, sketches, cooking and gardening.', intro: 'Data and machine learning projects you can try live, research from the field, and the code behind this site. Each piece says honestly what is finished and what is still being built.', demos: 'live demos', hands: 'Away from the screen', open: 'Open this shelf →', live: 'projects', way: 'on the way' },
-  hi: { title: 'मेरा काम (पोर्टफ़ोलियो)', description: 'कृतिकेश राजपुरोहित का काम: AI और डेटा, नक्शे, शोध पत्र, स्केच, खाना और बागवानी।', intro: 'डेटा और मशीन लर्निंग के प्रोजेक्ट, जिन्हें आप लाइव आज़मा सकते हैं; मैदान से आया शोध; और इस साइट का कोड। हर काम ईमानदारी से बताता है कि क्या पूरा हुआ और क्या अभी बन रहा है।', demos: 'लाइव डेमो', hands: 'स्क्रीन से दूर', open: 'यह हिस्सा खोलें →', live: 'प्रोजेक्ट', way: 'आने वाले' },
+  en: { title: 'Portfolio', description: 'Projects, research and handmade work by Kritikesh Rajpurohit: AI and data, maps, research papers, sketches, cooking and gardening.', intro: 'Data and machine learning projects you can try live, research from the field, and the code behind this site. Each piece says honestly what is finished and what is still being built.', demos: 'live demos', hands: 'Away from the screen', open: 'Open this shelf →', live: 'projects', way: 'on the way',
+    alt: 'Kritikesh Rajpurohit', name: 'Kritikesh Rajpurohit',
+    lead: `From ${SITE.location}. I work with data and machine learning: I clean real datasets, build and track models, and check when they stop working. I came to AI from geology and geography, so real-world problems pull me most.`,
+    studyLabel: 'Now studying', study: 'M.Sc. Machine Learning and Artificial Intelligence', studyWhere: 'Liverpool John Moores University, UK · online, with IIIT Bangalore · 2026 to 2027 (expected)', more: 'More about me →' },
+  hi: { title: 'मेरा काम (पोर्टफ़ोलियो)', description: 'कृतिकेश राजपुरोहित का काम: AI और डेटा, नक्शे, शोध पत्र, स्केच, खाना और बागवानी।', intro: 'डेटा और मशीन लर्निंग के प्रोजेक्ट, जिन्हें आप लाइव आज़मा सकते हैं; मैदान से आया शोध; और इस साइट का कोड। हर काम ईमानदारी से बताता है कि क्या पूरा हुआ और क्या अभी बन रहा है।', demos: 'लाइव डेमो', hands: 'स्क्रीन से दूर', open: 'यह हिस्सा खोलें →', live: 'प्रोजेक्ट', way: 'आने वाले',
+    alt: 'कृतिकेश राजपुरोहित', name: 'कृतिकेश राजपुरोहित',
+    lead: 'रावतभाटा, राजस्थान (कोटा के पास) से। मेरा काम डेटा और मशीन लर्निंग है: असली डेटा को साफ़ करना, मॉडल बनाना, और यह पकड़ना कि मॉडल कब ठीक से काम करना बंद कर देता है। AI तक मेरा रास्ता भूविज्ञान और भूगोल से होकर आया है।',
+    studyLabel: 'अभी की पढ़ाई', study: 'M.Sc. मशीन लर्निंग और आर्टिफ़िशियल इंटेलिजेंस', studyWhere: 'लिवरपूल जॉन मूर्स यूनिवर्सिटी, यूके · ऑनलाइन, IIIT बेंगलुरु के साथ · 2026 से 2027 (अपेक्षित)', more: 'मेरे बारे में और →' },
 }, lang);
 ---
 
 <PortfolioLayout title={T.title} description={T.description}>
+  {/* Same top as the About page (Kritikesh, 18 Dec 2026): photo, intro and the M.Sc., then the work */}
   <header class="pf-head">
-    <h1>{T.title}</h1>
+    <div class="pf-me-head">
+      <img class="pf-photo" src="/images/kritikesh.jpg" alt={T.alt} width="140" height="140" />
+      <div>
+        <h1>{T.title}</h1>
+        <p class="pf-lead"><strong>{T.name}.</strong> {T.lead}</p>
+      </div>
+    </div>
+    <section class="pf-study">
+      <p class="pf-study-label">{T.studyLabel}</p>
+      <h2>{T.study}</h2>
+      <p class="pf-study-where">{T.studyWhere} · <a href={L('/about/')}>{T.more}</a></p>
+    </section>
     <p class="muted">{T.intro}</p>
     <ul class="pf-stats">
       <li><b>{projects.length}</b> {T.live}</li>
@@ -52,7 +71,17 @@ const T = pick({
 </PortfolioLayout>
 
 <style>
-  .pf-head h1 { margin-bottom: 0.4rem; }
+  .pf-head h1 { margin: 0 0 0.5rem; }
+  .pf-me-head { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: clamp(1rem, 2.4vw, 2rem); align-items: center; }
+  .pf-photo { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 5px var(--bg), 0 0 0 6px color-mix(in srgb, var(--gold) 60%, transparent), 0 20px 40px -24px rgb(42 35 80 / 0.6); }
+  .pf-lead { font-family: var(--font-serif); font-size: clamp(1.02rem, 1.3vw, 1.2rem); line-height: 1.6; margin: 0; }
+  .pf-study { margin: 1.4rem 0 1.2rem; padding: 1rem 1.3rem; border-radius: 18px; background: var(--surface); border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); border-left: 6px solid var(--accent); }
+  .pf-study-label { margin: 0; font-size: 0.82rem; font-weight: 600; color: var(--accent); }
+  .pf-study h2 { margin: 0.15rem 0 0.3rem; font-size: clamp(1.2rem, 2vw, 1.6rem); }
+  .pf-study-where { margin: 0; color: var(--ink-soft); }
+  /* one project card per row, the full width between the two side columns (18 Dec 2026) */
+  .pf-shelf .grid { grid-template-columns: minmax(0, 1fr); }
+  @media (max-width: 560px) { .pf-me-head { grid-template-columns: 1fr; } .pf-photo { width: 110px; height: 110px; } }
   .pf-stats { display: flex; flex-wrap: wrap; gap: 0.5rem 1.4rem; list-style: none; padding: 0; margin: 1rem 0 0; color: var(--ink-soft); }
   .pf-stats b { font-family: var(--font-serif); font-size: 1.4rem; color: var(--ink); margin-right: 0.2rem; }
   .pf-g { margin-top: 2.6rem; }
