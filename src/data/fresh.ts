@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Earth sciences done, Geography next', hi: 'पेड़ पर ताज़ा: पृथ्वी विज्ञान पूरा, अब भूगोल',
     lines: [
+      { en: 'A Kansas farm, a river island and volunteer maps: how good is spatial data?', hi: 'कैनसस का एक फ़ार्म, नदी का एक द्वीप और स्वयंसेवी नक्शे: स्थानिक आँकड़े कितने अच्छे हैं?', to: '/library/map/geography/ggp-03-01-spatial-data-quality-how-good-is-the-map-in-your/' },
+      { en: 'Boxes inside boxes: how spatial databases store and search the world', hi: 'डिब्बों में डिब्बे: स्थानिक डेटाबेस दुनिया को कैसे सहेजते और खोजते हैं', to: '/library/map/geography/ggp-03-02-spatial-databases-storing-and-searching-the/' },
       { en: 'From Kargil to NVS-03: how GPS and India NavIC tell us where we are', hi: 'कारगिल से NVS-03 तक: GPS और भारत का NavIC हमें कैसे बताते हैं कि हम कहाँ हैं', to: '/library/map/geography/ggp-02-03-global-navigation-satellite-systems-how/' },
       { en: "Gunter's chain, Gauss and village drones: surveying and adjustment", hi: 'गंटर की ज़ंजीर, गाउस और गाँवों के ड्रोन: सर्वेक्षण और समायोजन', to: '/library/map/geography/ggp-02-04-surveying-and-adjustment-measuring-land-and/' },
       { en: 'Why GPS puts zero longitude 102 metres from the Greenwich line: coordinate reference systems', hi: 'GPS शून्य देशांतर को ग्रीनविच रेखा से 102 मीटर दूर क्यों रखता है: निर्देशांक संदर्भ प्रणालियाँ', to: '/library/map/geography/ggp-02-01-coordinate-reference-systems-giving-every-place/' },
-      { en: 'Lambton, Everest and a continent that moved 1.8 metres: geodetic datums', hi: 'लैम्बटन, एवरेस्ट और 1.8 मीटर खिसका एक महाद्वीप: भूगणितीय डेटम', to: '/library/map/geography/ggp-02-02-geodetic-datums-measuring-the-true-shape-of-the/' },
-      { en: 'Why does Greenland look as big as Africa? Map projections, from Mercator to Equal Earth', hi: 'ग्रीनलैंड अफ्रीका जितना बड़ा क्यों दिखता है? मर्केटर से इक्वल अर्थ तक मानचित्र प्रक्षेप', to: '/library/map/geography/ggp-01-03-map-projections-flattening-the-round-earth/' },
     ],
   },
   {
