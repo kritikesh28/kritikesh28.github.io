@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Food done, Sport next', hi: 'पेड़ पर ताज़ा: भोजन पूरा, अब खेल',
     lines: [
+      { en: 'Back in the game: from RICE to PEACE and LOVE, ACL comebacks and Rishabh Pant', hi: 'खेल में वापसी: RICE से PEACE और LOVE तक, ACL वापसी और ऋषभ पंत', to: '/library/map/sports/sem-06-02-rehabilitation-and-return-to-play-bringing/' },
+      { en: 'Fuel for sport: glycogen, the birth of Gatorade, supplements that work and REDs', hi: 'खेल का ईंधन: ग्लाइकोजन, गेटोरेड का जन्म, असरदार सप्लीमेंट और REDs', to: '/library/map/sports/sem-06-03-sports-nutrition-fuelling-training-competition/' },
       { en: 'Sport and society: Mohun Bagan 1911, Palwankar Baloo, raised fists and equal match fees', hi: 'खेल और समाज: मोहन बागान 1911, पालवणकर बालू, उठी मुट्ठियाँ और बराबर मैच फ़ीस', to: '/library/map/sports/sem-05-04-sport-sociology-and-culture-how-sport-reflects/' },
       { en: 'Keeping athletes on the field: FIFA 11+, Nordic hamstrings and cricket after Phillip Hughes', hi: 'खिलाड़ियों को मैदान पर रखना: FIFA 11+, नॉर्डिक हैमस्ट्रिंग और फ़िलिप ह्यूज़ के बाद क्रिकेट', to: '/library/map/sports/sem-06-01-exercise-injury-prevention-keeping-athletes-on/' },
       { en: "Who runs sport? From the IOC and FIFA scandals to India's 2025 sports governance law", hi: 'खेल कौन चलाता है? IOC और FIFA घोटालों से भारत के 2025 खेल शासन कानून तक', to: '/library/map/sports/sem-05-02-sport-governance-who-runs-sport-and-how-it-is/' },
-      { en: "The mind in sport: Triplett's cyclists, goal setting, flow and Simone Biles", hi: 'खेल में मन: ट्रिपलेट के साइकिल चालक, लक्ष्य निर्धारण, फ़्लो और सिमोन बाइल्स', to: '/library/map/sports/sem-05-03-sport-psychology-the-mind-in-sport/' },
-      { en: "Physical literacy: Margaret Whitehead's 1993 idea, the Canadian test of 10,000 children, a 7% fall in kids' fitness and the critics", hi: 'फ़िज़िकल लिटरेसी: मार्गरेट व्हाइटहेड का 1993 का विचार, 10,000 बच्चों की कनाडाई जाँच, बच्चों की फ़िटनेस में 7% गिरावट और आलोचक', to: '/library/map/sports/sem-04-03-physical-literacy-the-skills-confidence-and-love/' },
     ],
   },
   {
