@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Sport done, Earth next', hi: 'पेड़ पर ताज़ा: खेल पूरा, अब धरती',
     lines: [
+      { en: 'Economic geology: medieval zinc stills at Zawar, the 3-km-deep Kolar gold mines and a coalfield burning since 1916', hi: 'आर्थिक भूविज्ञान: ज़ावर के मध्यकालीन जस्ता आसवन, 3 किमी गहरी कोलार सोने की खदानें और 1916 से जलता कोयला क्षेत्र', to: '/library/map/earth-sciences/esg-03-01-economic-geology-finding-the-earth-s-treasures/' },
+      { en: 'Engineering geology: the Vajont wave, sinking Joshimath and the 17-day Silkyara tunnel rescue', hi: 'अभियांत्रिकी भूविज्ञान: वायोंट की लहर, धँसता जोशीमठ और 17 दिन का सिल्क्यारा सुरंग बचाव', to: '/library/map/earth-sciences/esg-03-02-engineering-geology-building-safely-on-and-in/' },
       { en: "Seismology: how an Indian survey geologist found the Earth's core, and how an IIT Roorkee app warns of quakes", hi: 'भूकंप विज्ञान: भारतीय सर्वेक्षण के एक भूवैज्ञानिक ने पृथ्वी का कोर कैसे खोजा, और IIT रुड़की का ऐप भूकंप की चेतावनी कैसे देता है', to: '/library/map/earth-sciences/esg-02-03-seismology-listening-to-earthquakes-and-seeing/' },
       { en: 'Solid-Earth geophysics: a core as hot as the Sun, the 12-km Kola hole and the deep borehole at Koyna', hi: 'ठोस-पृथ्वी भूभौतिकी: सूर्य जितना गर्म कोर, 12 किमी गहरा कोला छेद और कोयना का गहरा बोरहोल', to: '/library/map/earth-sciences/esg-02-04-solid-earth-geophysics-exploring-the-deep-earth/' },
       { en: 'Gravity and geomagnetism: how a Calcutta clergyman found the hidden roots of the Himalaya, and how satellites saw groundwater vanish under Punjab', hi: 'गुरुत्व और भू-चुंबकत्व: कलकत्ता के एक पादरी ने हिमालय की छिपी जड़ें कैसे खोजीं, और उपग्रहों ने पंजाब के नीचे भूजल घटता कैसे देखा', to: '/library/map/earth-sciences/esg-02-01-gravity-and-geomagnetic-fields-the-invisible/' },
-      { en: "Plate tectonics: from Wegener's mocked jigsaw to India racing north and raising the Himalaya", hi: 'प्लेट विवर्तनिकी: वेगेनर की मज़ाक बनी पहेली से भारत की तेज़ उत्तरी यात्रा और हिमालय के उठने तक', to: '/library/map/earth-sciences/esg-02-02-plate-tectonics-and-geodynamics-how-the-earth-s/' },
-      { en: "Atomic clocks in rocks: Soddy's isotopes, Patterson's 4.55-billion-year Earth and Devendra Lal", hi: 'चट्टानों में परमाणु घड़ियाँ: सॉडी के समस्थानिक, पैटरसन की 4.55 अरब साल की धरती और देवेंद्र लाल', to: '/library/map/earth-sciences/esg-01-03-isotope-geochemistry-atomic-clocks-and/' },
     ],
   },
   {
