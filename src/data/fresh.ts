@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Sport done, Earth next', hi: 'पेड़ पर ताज़ा: खेल पूरा, अब धरती',
     lines: [
+      { en: 'Fluvial geomorphology: the Hjulström curve, the wandering Kosi, shrinking Majuli and a river given back its bends', hi: 'नदी भू-आकृति विज्ञान: ह्यूलस्ट्रॉम वक्र, भटकती कोसी, सिकुड़ता माजुली और अपने मोड़ वापस पाने वाली नदी', to: '/library/map/earth-sciences/esg-04-02-fluvial-geomorphology-how-rivers-shape-the-land/' },
+      { en: "Glacial and periglacial geomorphology: Agassiz's ice age, the retreating Gangotri and the Sikkim and Chamoli floods", hi: 'हिमनद और परिहिमनद भू-आकृति विज्ञान: अगासी का हिमयुग, पीछे हटता गंगोत्री और सिक्किम और चमोली की बाढ़', to: '/library/map/earth-sciences/esg-04-03-glacial-and-periglacial-geomorphology-landscapes/' },
       { en: 'Structural geology: the Highlands controversy, the Main Central Thrust and how rocks bend and break', hi: 'संरचनात्मक भूविज्ञान: हाइलैंड्स विवाद, मुख्य केंद्रीय क्षेप और चट्टानें कैसे मुड़ती और टूटती हैं', to: '/library/map/earth-sciences/esg-03-07-structural-geology-how-rocks-bend-break-and/' },
       { en: "Coastal geomorphology: sea stacks, the Sundarbans, Chilika's new mouth and the lost town of Dhanushkodi", hi: 'तटीय भू-आकृति विज्ञान: समुद्री स्तंभ, सुंदरबन, चिल्का का नया मुहाना और खोया शहर धनुषकोडी', to: '/library/map/earth-sciences/esg-04-01-coastal-geomorphology-where-land-meets-the-sea/' },
       { en: "Petrology: the fire-or-water quarrel over basalt, a rock named after Kolkata's founder, and the Deccan lava floods", hi: 'शैल विज्ञान: बेसाल्ट पर आग-या-पानी का झगड़ा, कोलकाता के संस्थापक के नाम की चट्टान और दक्कन के लावा प्रवाह', to: '/library/map/earth-sciences/esg-03-05-petrology-and-igneous-processes-rocks-born-from/' },
-      { en: "Sedimentology and stratigraphy: the Red Fort's Vindhyan sandstone, Siwalik ape fossils and Rajasthan's stromatolites", hi: 'अवसाद विज्ञान और स्तरविज्ञान: लाल क़िले का विंध्य बलुआ पत्थर, शिवालिक के वानर जीवाश्म और राजस्थान के स्ट्रोमैटोलाइट', to: '/library/map/earth-sciences/esg-03-06-sedimentology-and-stratigraphy-the-earth-s/' },
-      { en: "Historical geology: Hutton's deep time, the first map of a nation and the Meghalayan Age named after a cave in Meghalaya", hi: 'ऐतिहासिक भूविज्ञान: हटन का गहन काल, किसी देश का पहला नक्शा और मेघालय की एक गुफा पर रखा गया मेघालयन युग', to: '/library/map/earth-sciences/esg-03-03-historical-geology-reading-the-earth-s-diary-in/' },
     ],
   },
   {
