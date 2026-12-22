@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Food done, Sport next', hi: 'पेड़ पर ताज़ा: भोजन पूरा, अब खेल',
     lines: [
+      { en: "Who runs sport? From the IOC and FIFA scandals to India's 2025 sports governance law", hi: 'खेल कौन चलाता है? IOC और FIFA घोटालों से भारत के 2025 खेल शासन कानून तक', to: '/library/map/sports/sem-05-02-sport-governance-who-runs-sport-and-how-it-is/' },
+      { en: "The mind in sport: Triplett's cyclists, goal setting, flow and Simone Biles", hi: 'खेल में मन: ट्रिपलेट के साइकिल चालक, लक्ष्य निर्धारण, फ़्लो और सिमोन बाइल्स', to: '/library/map/sports/sem-05-03-sport-psychology-the-mind-in-sport/' },
       { en: "Physical literacy: Margaret Whitehead's 1993 idea, the Canadian test of 10,000 children, a 7% fall in kids' fitness and the critics", hi: 'फ़िज़िकल लिटरेसी: मार्गरेट व्हाइटहेड का 1993 का विचार, 10,000 बच्चों की कनाडाई जाँच, बच्चों की फ़िटनेस में 7% गिरावट और आलोचक', to: '/library/map/sports/sem-04-03-physical-literacy-the-skills-confidence-and-love/' },
       { en: "Sport economics: Rottenberg's 1956 paper, the 48,390 crore IPL rights deal, the Bosman ruling and Olympics that overrun by 172%", hi: 'खेल अर्थशास्त्र: रॉटनबर्ग का 1956 का लेख, 48,390 करोड़ का IPL अधिकार सौदा, बोसमैन फ़ैसला और 172% बजट पार करते ओलंपिक', to: '/library/map/sports/sem-05-01-sport-economics-the-business-of-sport/' },
       { en: "PE curriculum and teaching: Ling and Jahn's gymnastics, Mosston's spectrum, Teaching Games for Understanding and why 81% of teens move too little", hi: 'शारीरिक शिक्षा पाठ्यक्रम और शिक्षण: लिंग और यान का जिमनास्टिक, मॉस्टन का स्पेक्ट्रम, टीचिंग गेम्स फ़ॉर अंडरस्टैंडिंग और 81% किशोर कम क्यों हिलते हैं', to: '/library/map/sports/sem-04-01-physical-education-curriculum-and-pedagogy-how/' },
-      { en: "Inclusive PE: Guttmann's 1948 archery contest, Special Olympics, the STEP tool, India's 29 Paris Paralympic medals and This Girl Can", hi: 'समावेशी शारीरिक शिक्षा: गुटमैन की 1948 तीरंदाज़ी, स्पेशल ओलंपिक्स, STEP उपकरण, पेरिस पैरालंपिक में भारत के 29 पदक और दिस गर्ल कैन', to: '/library/map/sports/sem-04-02-inclusive-physical-education-pe-for-every-child/' },
-      { en: 'Motor learning theory: patient H.M. tracing a star in a mirror, schema theory, jumbled practice that sticks, sleep that adds 20% and pressure-proof putting', hi: 'गति सीखने का सिद्धांत: दर्पण में तारा बनाता मरीज़ एच.एम., स्कीमा सिद्धांत, टिकने वाला मिला-जुला अभ्यास, 20% जोड़ने वाली नींद और दबाव में न टूटने वाला पट', to: '/library/map/sports/sem-03-03-motor-learning-theory-how-movements-are-learned/' },
     ],
   },
   {
