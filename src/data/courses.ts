@@ -10,6 +10,12 @@ type Course = { field?: string; href?: string; growing?: boolean; k: [string, st
 
 export const NEW_COURSES: Course[] = [
   {
+    field: 'SEM', growing: true,
+    k: ['New course · Sport', 'नया कोर्स · खेल'],
+    title: ['Sport, exercise and movement, the full story', 'खेल, व्यायाम और गति की पूरी कहानी'],
+    text: ['From a galloping horse caught on camera in 1878 to a footballer landing from a jump and a sprinter tearing a hamstring: gait analysis and injury biomechanics so far, more branches coming.', '1878 में कैमरे में क़ैद दौड़ते घोड़े से छलाँग के बाद उतरते फ़ुटबॉलर और हैमस्ट्रिंग फाड़ते धावक तक: अब तक चाल विश्लेषण और चोट बायोमैकेनिक्स, और शाखाएँ आ रही हैं।'],
+  },
+  {
     field: 'FNC',
     k: ['New course · Food', 'नया कोर्स · भोजन'],
     title: ['Food, nutrition and cooking, the full story', 'भोजन, पोषण और रसोई की पूरी कहानी'],
