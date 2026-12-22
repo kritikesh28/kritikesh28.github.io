@@ -13,7 +13,7 @@ export const NEW_COURSES: Course[] = [
     field: 'FNC', growing: true,
     k: ['New course · Food', 'नया कोर्स · भोजन'],
     title: ['Food, nutrition and cooking, the full story', 'भोजन, पोषण और रसोई की पूरी कहानी'],
-    text: ['From a loaf rising under a cloth to a pressure cooker whistle and a langar that feeds a hundred thousand people a day: baking, kitchen skills, food history and menu design so far, more branches coming.', 'कपड़े के नीचे फूलती ब्रेड से प्रेशर कुकर की सीटी और रोज़ लाखों लोगों को खिलाने वाले लंगर तक: अब तक बेकिंग, रसोई के हुनर, खाने का इतिहास और मेन्यू डिज़ाइन, और शाखाएँ आ रही हैं।'],
+    text: ['From a loaf rising under a cloth to a pressure cooker whistle and a langar that feeds a hundred thousand people a day: the whole culinary arts branch, now with flavour chemistry and food additives, more branches coming.', 'कपड़े के नीचे फूलती ब्रेड से प्रेशर कुकर की सीटी और रोज़ लाखों लोगों को खिलाने वाले लंगर तक: पूरी पाक कला शाखा, अब फ़्लेवर रसायन और खाद्य योजक के साथ, और शाखाएँ आ रही हैं।'],
   },
   {
     field: 'VAH',
