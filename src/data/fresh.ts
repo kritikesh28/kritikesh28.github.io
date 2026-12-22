@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Sport done, Earth next', hi: 'पेड़ पर ताज़ा: खेल पूरा, अब धरती',
     lines: [
+      { en: 'Tectonic geomorphology: the Kaikoura uplift, the Allah Bund of 1819, the Shillong Plateau pop-up and the Indus cutting through the Himalaya', hi: 'विवर्तनिक भू-आकृति विज्ञान: काइकोउरा उत्थान, 1819 का अल्लाह बंद, शिलांग पठार का उभार और हिमालय को काटती सिंधु', to: '/library/map/earth-sciences/esg-04-06-tectonic-geomorphology-how-moving-plates-raise/' },
+      { en: "Catchment hydrology: the water balance, Sherman's unit hydrograph, the Chennai floods of 2015 and the Hubbard Brook and Sukhomajri experiments", hi: 'जलग्रहण जलविज्ञान: जल संतुलन, शर्मन का इकाई जलारेख, 2015 की चेन्नई बाढ़ और हबर्ड ब्रुक व सुखोमाजरी के प्रयोग', to: '/library/map/earth-sciences/esg-05-01-catchment-hydrology-how-rain-on-the-land-becomes/' },
       { en: 'Hillslope processes: soil creep, the Landslide Atlas of India, Wayanad 2024 and how Hong Kong made its slopes safe', hi: 'पहाड़ी ढलान प्रक्रियाएँ: मृदा सर्पण, भारत का भूस्खलन एटलस, वायनाड 2024 और हांगकांग ने अपनी ढलानें कैसे सुरक्षित कीं', to: '/library/map/earth-sciences/esg-04-04-hillslope-processes-how-slopes-creep-slide-and/' },
       { en: 'Karst geomorphology: carbonic acid, the Meghalayan Age stalagmite, the caves of Meghalaya and why sinkholes open', hi: 'कार्स्ट भू-आकृति विज्ञान: कार्बोनिक अम्ल, मेघालय युग का स्टैलेग्माइट, मेघालय की गुफाएँ और सिंकहोल क्यों खुलते हैं', to: '/library/map/earth-sciences/esg-04-05-karst-geomorphology-landscapes-dissolved-by/' },
       { en: 'Fluvial geomorphology: the Hjulström curve, the wandering Kosi, shrinking Majuli and a river given back its bends', hi: 'नदी भू-आकृति विज्ञान: ह्यूलस्ट्रॉम वक्र, भटकती कोसी, सिकुड़ता माजुली और अपने मोड़ वापस पाने वाली नदी', to: '/library/map/earth-sciences/esg-04-02-fluvial-geomorphology-how-rivers-shape-the-land/' },
-      { en: "Glacial and periglacial geomorphology: Agassiz's ice age, the retreating Gangotri and the Sikkim and Chamoli floods", hi: 'हिमनद और परिहिमनद भू-आकृति विज्ञान: अगासी का हिमयुग, पीछे हटता गंगोत्री और सिक्किम और चमोली की बाढ़', to: '/library/map/earth-sciences/esg-04-03-glacial-and-periglacial-geomorphology-landscapes/' },
-      { en: 'Structural geology: the Highlands controversy, the Main Central Thrust and how rocks bend and break', hi: 'संरचनात्मक भूविज्ञान: हाइलैंड्स विवाद, मुख्य केंद्रीय क्षेप और चट्टानें कैसे मुड़ती और टूटती हैं', to: '/library/map/earth-sciences/esg-03-07-structural-geology-how-rocks-bend-break-and/' },
     ],
   },
   {
