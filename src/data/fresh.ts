@@ -10,7 +10,7 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Food done, Sport next', hi: 'पेड़ पर ताज़ा: भोजन पूरा, अब खेल',
+    en: 'Fresh on the tree: Sport done, Earth next', hi: 'पेड़ पर ताज़ा: खेल पूरा, अब धरती',
     lines: [
       { en: 'Back in the game: from RICE to PEACE and LOVE, ACL comebacks and Rishabh Pant', hi: 'खेल में वापसी: RICE से PEACE और LOVE तक, ACL वापसी और ऋषभ पंत', to: '/library/map/sports/sem-06-02-rehabilitation-and-return-to-play-bringing/' },
       { en: 'Fuel for sport: glycogen, the birth of Gatorade, supplements that work and REDs', hi: 'खेल का ईंधन: ग्लाइकोजन, गेटोरेड का जन्म, असरदार सप्लीमेंट और REDs', to: '/library/map/sports/sem-06-03-sports-nutrition-fuelling-training-competition/' },
