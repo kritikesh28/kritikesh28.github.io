@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Sport done, Earth next', hi: 'पेड़ पर ताज़ा: खेल पूरा, अब धरती',
     lines: [
+      { en: 'New theme, Earth: why rivers taste different, red Rio Tinto and arsenic in Bengal wells', hi: 'नया विषय, धरती: नदियों का स्वाद अलग क्यों, लाल रियो टिंटो और बंगाल के कुओं में आर्सेनिक', to: '/library/map/earth-sciences/esg-01-01-aqueous-geochemistry-the-chemistry-of-natural/' },
+      { en: 'How life moves the elements: Vernadsky, the Keeling curve and the fertiliser that feeds half the world', hi: 'जीवन तत्वों को कैसे घुमाता है: वर्नाडस्की, कीलिंग वक्र और आधी दुनिया को खिलाने वाली खाद', to: '/library/map/earth-sciences/esg-01-02-biogeochemistry-how-life-moves-the-earth-s/' },
       { en: 'Back in the game: from RICE to PEACE and LOVE, ACL comebacks and Rishabh Pant', hi: 'खेल में वापसी: RICE से PEACE और LOVE तक, ACL वापसी और ऋषभ पंत', to: '/library/map/sports/sem-06-02-rehabilitation-and-return-to-play-bringing/' },
       { en: 'Fuel for sport: glycogen, the birth of Gatorade, supplements that work and REDs', hi: 'खेल का ईंधन: ग्लाइकोजन, गेटोरेड का जन्म, असरदार सप्लीमेंट और REDs', to: '/library/map/sports/sem-06-03-sports-nutrition-fuelling-training-competition/' },
       { en: 'Sport and society: Mohun Bagan 1911, Palwankar Baloo, raised fists and equal match fees', hi: 'खेल और समाज: मोहन बागान 1911, पालवणकर बालू, उठी मुट्ठियाँ और बराबर मैच फ़ीस', to: '/library/map/sports/sem-05-04-sport-sociology-and-culture-how-sport-reflects/' },
-      { en: 'Keeping athletes on the field: FIFA 11+, Nordic hamstrings and cricket after Phillip Hughes', hi: 'खिलाड़ियों को मैदान पर रखना: FIFA 11+, नॉर्डिक हैमस्ट्रिंग और फ़िलिप ह्यूज़ के बाद क्रिकेट', to: '/library/map/sports/sem-06-01-exercise-injury-prevention-keeping-athletes-on/' },
-      { en: "Who runs sport? From the IOC and FIFA scandals to India's 2025 sports governance law", hi: 'खेल कौन चलाता है? IOC और FIFA घोटालों से भारत के 2025 खेल शासन कानून तक', to: '/library/map/sports/sem-05-02-sport-governance-who-runs-sport-and-how-it-is/' },
     ],
   },
   {

@@ -10,6 +10,12 @@ type Course = { field?: string; href?: string; growing?: boolean; k: [string, st
 
 export const NEW_COURSES: Course[] = [
   {
+    field: 'ESG', growing: true,
+    k: ['New course · Earth', 'नया कोर्स · धरती'],
+    title: ['Earth sciences and geology, the full story', 'पृथ्वी विज्ञान और भूविज्ञान की पूरी कहानी'],
+    text: ['From rain that dissolves limestone to a red river in Spain and arsenic in the wells of Bengal: geochemistry from the chemistry of natural water to how life moves carbon and nitrogen so far, more branches coming.', 'चूना पत्थर घोलती बारिश से स्पेन की लाल नदी और बंगाल के कुओं में आर्सेनिक तक: अब तक प्राकृतिक पानी के रसायन से जीवन द्वारा कार्बन और नाइट्रोजन के चक्र तक भू-रसायन, और शाखाएँ आ रही हैं।'],
+  },
+  {
     field: 'SEM',
     k: ['New course · Sport', 'नया कोर्स · खेल'],
     title: ['Sport, exercise and movement, the full story', 'खेल, व्यायाम और गति की पूरी कहानी'],
