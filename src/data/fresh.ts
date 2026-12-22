@@ -10,7 +10,7 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Sport done, Earth next', hi: 'पेड़ पर ताज़ा: खेल पूरा, अब धरती',
+    en: 'Fresh on the tree: Earth sciences done, Geography next', hi: 'पेड़ पर ताज़ा: पृथ्वी विज्ञान पूरा, अब भूगोल',
     lines: [
       { en: "Soil genesis and morphology: how rock becomes soil, Darwin's earthworms, laterite named in Malabar and buried soils of Kashmir and the Deccan", hi: 'मृदा उत्पत्ति और आकारिकी: चट्टान मिट्टी कैसे बनती है, डार्विन के केंचुए, मालाबार में नामित लैटेराइट और कश्मीर व दक्कन की दबी मिट्टियाँ', to: '/library/map/earth-sciences/esg-08-03-soil-genesis-and-morphology-how-rock-becomes/' },
       { en: "Soil physics: sand, silt and clay, Darcy's law from the fountains of Dijon, the Dust Bowl and the ravines of the Chambal", hi: 'मृदा भौतिकी: रेत, गाद और मृत्तिका, डिजॉन के फ़व्वारों से निकला डार्सी का नियम, डस्ट बाउल और चंबल के बीहड़', to: '/library/map/earth-sciences/esg-08-04-soil-physics-water-air-and-the-movement-of-soil/' },
