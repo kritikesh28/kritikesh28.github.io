@@ -13,7 +13,7 @@ export const NEW_COURSES: Course[] = [
     field: 'ESG', growing: true,
     k: ['New course · Earth', 'नया कोर्स · धरती'],
     title: ['Earth sciences and geology, the full story', 'पृथ्वी विज्ञान और भूविज्ञान की पूरी कहानी'],
-    text: ['From rain that dissolves limestone to a red river in Spain and arsenic in the wells of Bengal: the whole geochemistry branch, from the chemistry of natural water and how life moves carbon and nitrogen to isotope clocks and the molecules of life in oil so far, more branches coming.', 'चूना पत्थर घोलती बारिश से स्पेन की लाल नदी और बंगाल के कुओं में आर्सेनिक तक: अब तक प्राकृतिक पानी के रसायन और जीवन द्वारा कार्बन-नाइट्रोजन चक्र से समस्थानिक घड़ियों और तेल में जीवन के अणुओं तक पूरा भू-रसायन, और शाखाएँ आ रही हैं।'],
+    text: ['From rain that dissolves limestone to a red river in Spain and arsenic in the wells of Bengal: the whole geochemistry branch, from the chemistry of natural water and how life moves carbon and nitrogen to isotope clocks and the molecules of life in oil, plus geophysics from gravity and the magnetic field to plate tectonics and the rise of the Himalaya so far, more branches coming.', 'चूना पत्थर घोलती बारिश से स्पेन की लाल नदी और बंगाल के कुओं में आर्सेनिक तक: अब तक प्राकृतिक पानी के रसायन और जीवन द्वारा कार्बन-नाइट्रोजन चक्र से समस्थानिक घड़ियों और तेल में जीवन के अणुओं तक पूरा भू-रसायन, साथ में गुरुत्व और चुंबकीय क्षेत्र से प्लेट विवर्तनिकी और हिमालय के उठने तक भूभौतिकी, और शाखाएँ आ रही हैं।'],
   },
   {
     field: 'SEM',

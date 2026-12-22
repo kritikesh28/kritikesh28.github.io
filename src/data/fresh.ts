@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Sport done, Earth next', hi: 'पेड़ पर ताज़ा: खेल पूरा, अब धरती',
     lines: [
+      { en: 'Gravity and geomagnetism: how a Calcutta clergyman found the hidden roots of the Himalaya, and how satellites saw groundwater vanish under Punjab', hi: 'गुरुत्व और भू-चुंबकत्व: कलकत्ता के एक पादरी ने हिमालय की छिपी जड़ें कैसे खोजीं, और उपग्रहों ने पंजाब के नीचे भूजल घटता कैसे देखा', to: '/library/map/earth-sciences/esg-02-01-gravity-and-geomagnetic-fields-the-invisible/' },
+      { en: "Plate tectonics: from Wegener's mocked jigsaw to India racing north and raising the Himalaya", hi: 'प्लेट विवर्तनिकी: वेगेनर की मज़ाक बनी पहेली से भारत की तेज़ उत्तरी यात्रा और हिमालय के उठने तक', to: '/library/map/earth-sciences/esg-02-02-plate-tectonics-and-geodynamics-how-the-earth-s/' },
       { en: "Atomic clocks in rocks: Soddy's isotopes, Patterson's 4.55-billion-year Earth and Devendra Lal", hi: 'चट्टानों में परमाणु घड़ियाँ: सॉडी के समस्थानिक, पैटरसन की 4.55 अरब साल की धरती और देवेंद्र लाल', to: '/library/map/earth-sciences/esg-01-03-isotope-geochemistry-atomic-clocks-and/' },
       { en: "Molecules of life in rocks: chlorophyll in crude oil, Dickinsonia's cholesterol and oil in Barmer", hi: 'चट्टानों में जीवन के अणु: कच्चे तेल में क्लोरोफ़िल, डिकिन्सोनिया का कोलेस्ट्रॉल और बाड़मेर का तेल', to: '/library/map/earth-sciences/esg-01-04-organic-geochemistry-the-molecules-of-life-in/' },
       { en: 'New theme, Earth: why rivers taste different, red Rio Tinto and arsenic in Bengal wells', hi: 'नया विषय, धरती: नदियों का स्वाद अलग क्यों, लाल रियो टिंटो और बंगाल के कुओं में आर्सेनिक', to: '/library/map/earth-sciences/esg-01-01-aqueous-geochemistry-the-chemistry-of-natural/' },
-      { en: 'How life moves the elements: Vernadsky, the Keeling curve and the fertiliser that feeds half the world', hi: 'जीवन तत्वों को कैसे घुमाता है: वर्नाडस्की, कीलिंग वक्र और आधी दुनिया को खिलाने वाली खाद', to: '/library/map/earth-sciences/esg-01-02-biogeochemistry-how-life-moves-the-earth-s/' },
-      { en: 'Back in the game: from RICE to PEACE and LOVE, ACL comebacks and Rishabh Pant', hi: 'खेल में वापसी: RICE से PEACE और LOVE तक, ACL वापसी और ऋषभ पंत', to: '/library/map/sports/sem-06-02-rehabilitation-and-return-to-play-bringing/' },
     ],
   },
   {
