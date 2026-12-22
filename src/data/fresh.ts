@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Sport done, Earth next', hi: 'पेड़ पर ताज़ा: खेल पूरा, अब धरती',
     lines: [
+      { en: "Seismology: how an Indian survey geologist found the Earth's core, and how an IIT Roorkee app warns of quakes", hi: 'भूकंप विज्ञान: भारतीय सर्वेक्षण के एक भूवैज्ञानिक ने पृथ्वी का कोर कैसे खोजा, और IIT रुड़की का ऐप भूकंप की चेतावनी कैसे देता है', to: '/library/map/earth-sciences/esg-02-03-seismology-listening-to-earthquakes-and-seeing/' },
+      { en: 'Solid-Earth geophysics: a core as hot as the Sun, the 12-km Kola hole and the deep borehole at Koyna', hi: 'ठोस-पृथ्वी भूभौतिकी: सूर्य जितना गर्म कोर, 12 किमी गहरा कोला छेद और कोयना का गहरा बोरहोल', to: '/library/map/earth-sciences/esg-02-04-solid-earth-geophysics-exploring-the-deep-earth/' },
       { en: 'Gravity and geomagnetism: how a Calcutta clergyman found the hidden roots of the Himalaya, and how satellites saw groundwater vanish under Punjab', hi: 'गुरुत्व और भू-चुंबकत्व: कलकत्ता के एक पादरी ने हिमालय की छिपी जड़ें कैसे खोजीं, और उपग्रहों ने पंजाब के नीचे भूजल घटता कैसे देखा', to: '/library/map/earth-sciences/esg-02-01-gravity-and-geomagnetic-fields-the-invisible/' },
       { en: "Plate tectonics: from Wegener's mocked jigsaw to India racing north and raising the Himalaya", hi: 'प्लेट विवर्तनिकी: वेगेनर की मज़ाक बनी पहेली से भारत की तेज़ उत्तरी यात्रा और हिमालय के उठने तक', to: '/library/map/earth-sciences/esg-02-02-plate-tectonics-and-geodynamics-how-the-earth-s/' },
       { en: "Atomic clocks in rocks: Soddy's isotopes, Patterson's 4.55-billion-year Earth and Devendra Lal", hi: 'चट्टानों में परमाणु घड़ियाँ: सॉडी के समस्थानिक, पैटरसन की 4.55 अरब साल की धरती और देवेंद्र लाल', to: '/library/map/earth-sciences/esg-01-03-isotope-geochemistry-atomic-clocks-and/' },
-      { en: "Molecules of life in rocks: chlorophyll in crude oil, Dickinsonia's cholesterol and oil in Barmer", hi: 'चट्टानों में जीवन के अणु: कच्चे तेल में क्लोरोफ़िल, डिकिन्सोनिया का कोलेस्ट्रॉल और बाड़मेर का तेल', to: '/library/map/earth-sciences/esg-01-04-organic-geochemistry-the-molecules-of-life-in/' },
-      { en: 'New theme, Earth: why rivers taste different, red Rio Tinto and arsenic in Bengal wells', hi: 'नया विषय, धरती: नदियों का स्वाद अलग क्यों, लाल रियो टिंटो और बंगाल के कुओं में आर्सेनिक', to: '/library/map/earth-sciences/esg-01-01-aqueous-geochemistry-the-chemistry-of-natural/' },
     ],
   },
   {
