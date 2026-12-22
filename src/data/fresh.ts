@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Veterinary done, Food next', hi: 'पेड़ पर ताज़ा: पशु चिकित्सा पूरी, अब भोजन',
     lines: [
+      { en: 'Spoilage organisms: fishy fridge bacteria, the juice bug that tastes of antiseptic, Turkey X disease and the Banswara aflatoxin outbreak', hi: 'खराब करने वाले जीव: फ़्रिज के मछली-गंध वाले बैक्टीरिया, एंटीसेप्टिक स्वाद वाला जूस बैक्टीरिया, टर्की X रोग और बांसवाड़ा का एफ़्लाटॉक्सिन प्रकोप', to: '/library/map/food-and-cooking/fnc-04-04-spoilage-organisms-the-bacteria-yeasts-and/' },
+      { en: "Clinical nutrition: diagnosing hospital malnutrition, Dudrick's intravenous-fed puppies, refeeding syndrome and the ketogenic diet for epilepsy", hi: 'क्लिनिकल पोषण: अस्पताल में कुपोषण की पहचान, नस से पोषित डड्रिक के पिल्ले, रीफ़ीडिंग सिंड्रोम और मिर्गी के लिए कीटोजेनिक आहार', to: '/library/map/food-and-cooking/fnc-05-01-clinical-nutrition-food-and-feeding-as-part-of/' },
       { en: "Food safety systems: HACCP born for astronauts, ISO 22000, India's recall rules and the melamine milk scandal", hi: 'खाद्य सुरक्षा प्रणालियाँ: अंतरिक्ष यात्रियों के लिए जन्मा HACCP, ISO 22000, भारत के रिकॉल नियम और मेलामाइन दूध कांड', to: '/library/map/food-and-cooking/fnc-04-02-food-safety-management-systems-haccp-iso-22000/' },
       { en: "Foodborne pathogens: fried rice syndrome, 18 norovirus particles, the pork tapeworm and Germany's fenugreek sprout outbreak", hi: 'खाद्यजनित रोगाणु: फ़्राइड राइस सिंड्रोम, नोरोवायरस के 18 कण, सूअर का फीताकृमि और जर्मनी का मेथी अंकुर प्रकोप', to: '/library/map/food-and-cooking/fnc-04-03-foodborne-pathogens-the-microbes-and-parasites/' },
       { en: "Novel processing: juice kept fresh by 6,000 atmospheres, electric pulses for crisper chips and Singapore's cultivated chicken", hi: 'नई प्रसंस्करण तकनीकें: 6,000 वायुमंडल दबाव से ताज़ा जूस, कुरकुरे चिप्स के लिए बिजली के झटके और सिंगापुर का कल्टीवेटेड चिकन', to: '/library/map/food-and-cooking/fnc-03-05-novel-food-processing-making-food-safe-with-less/' },
-      { en: "Food hygiene: the story of Typhoid Mary, biofilms in factory drains and Indore's clean street food hub", hi: 'खाद्य स्वच्छता: टाइफ़ॉइड मैरी की कहानी, कारख़ाने की नालियों में बायोफ़िल्म और इंदौर का स्वच्छ स्ट्रीट फ़ूड हब', to: '/library/map/food-and-cooking/fnc-04-01-food-hygiene-and-sanitation-keeping-germs-out-of/' },
-      { en: "Food preservation: hurdle technology in a lime pickle, Birdseye's quick freezing and irradiated onions at Lasalgaon", hi: 'खाद्य संरक्षण: नींबू के अचार में हर्डल तकनीक, बर्ड्सआई की तेज़ फ़्रीज़िंग और लासलगाँव के विकिरणित प्याज़', to: '/library/map/food-and-cooking/fnc-03-03-food-preservation-keeping-food-safe-and-good-for/' },
     ],
   },
   {
