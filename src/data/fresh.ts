@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Sport done, Earth next', hi: 'पेड़ पर ताज़ा: खेल पूरा, अब धरती',
     lines: [
+      { en: 'Hydrogeology: fragile hard-rock aquifers, the Indo-Gangetic aquifer, helicopters hunting water and drying Himalayan springs', hi: 'जलभूविज्ञान: नाज़ुक कठोर-चट्टान जलभृत, सिंधु-गंगा जलभृत, पानी खोजते हेलिकॉप्टर और सूखते हिमालयी झरने', to: '/library/map/earth-sciences/esg-05-04-hydrogeology-how-rocks-store-and-guide/' },
+      { en: "Snow and ice hydrology: snow pillows, the Indus water tower, shrinking Himalayan glaciers and Ladakh's artificial glaciers and ice stupas", hi: 'हिम और बर्फ़ जलविज्ञान: हिम तकिये, सिंधु जल मीनार, सिकुड़ते हिमालयी हिमनद और लद्दाख के कृत्रिम हिमनद व बर्फ़ स्तूप', to: '/library/map/earth-sciences/esg-05-05-snow-and-ice-hydrology-frozen-water-that-feeds/' },
       { en: "Groundwater hydrology: Darcy's sand columns, the Theis equation, GRACE and India's falling water tables, and recharging aquifers", hi: 'भूजल जलविज्ञान: डार्सी के रेत स्तंभ, थीस समीकरण, ग्रेस और भारत के गिरते जल स्तर, और जलभृतों का पुनर्भरण', to: '/library/map/earth-sciences/esg-05-02-groundwater-hydrology-the-hidden-water-beneath/' },
       { en: 'Hydraulics and open-channel flow: Chézy and Manning, the hydraulic jump, the Grand Anicut and the Machchhu and Oroville spillway disasters', hi: 'जलगति विज्ञान और खुली धारा प्रवाह: शेज़ी और मैनिंग, जलगतिक उछाल, ग्रैंड एनीकट और मच्छू व ओरोविल उत्प्लव मार्ग आपदाएँ', to: '/library/map/earth-sciences/esg-05-03-hydraulics-and-open-channel-flow-how-water-runs/' },
       { en: 'Tectonic geomorphology: the Kaikoura uplift, the Allah Bund of 1819, the Shillong Plateau pop-up and the Indus cutting through the Himalaya', hi: 'विवर्तनिक भू-आकृति विज्ञान: काइकोउरा उत्थान, 1819 का अल्लाह बंद, शिलांग पठार का उभार और हिमालय को काटती सिंधु', to: '/library/map/earth-sciences/esg-04-06-tectonic-geomorphology-how-moving-plates-raise/' },
-      { en: "Catchment hydrology: the water balance, Sherman's unit hydrograph, the Chennai floods of 2015 and the Hubbard Brook and Sukhomajri experiments", hi: 'जलग्रहण जलविज्ञान: जल संतुलन, शर्मन का इकाई जलारेख, 2015 की चेन्नई बाढ़ और हबर्ड ब्रुक व सुखोमाजरी के प्रयोग', to: '/library/map/earth-sciences/esg-05-01-catchment-hydrology-how-rain-on-the-land-becomes/' },
-      { en: 'Hillslope processes: soil creep, the Landslide Atlas of India, Wayanad 2024 and how Hong Kong made its slopes safe', hi: 'पहाड़ी ढलान प्रक्रियाएँ: मृदा सर्पण, भारत का भूस्खलन एटलस, वायनाड 2024 और हांगकांग ने अपनी ढलानें कैसे सुरक्षित कीं', to: '/library/map/earth-sciences/esg-04-04-hillslope-processes-how-slopes-creep-slide-and/' },
     ],
   },
   {
