@@ -13,7 +13,7 @@ export const NEW_COURSES: Course[] = [
     field: 'FNC', growing: true,
     k: ['New course · Food', 'नया कोर्स · भोजन'],
     title: ['Food, nutrition and cooking, the full story', 'भोजन, पोषण और रसोई की पूरी कहानी'],
-    text: ['From a loaf rising under a cloth to a pressure cooker whistle and a langar that feeds a hundred thousand people a day: culinary arts, food chemistry, food engineering, food safety from hygiene to HACCP, pathogens and spoilage, and now human nutrition from hospital wards, school meals and metabolism to the womb, old age and how diet studies are done, more branches coming.', 'कपड़े के नीचे फूलती ब्रेड से प्रेशर कुकर की सीटी और रोज़ लाखों लोगों को खिलाने वाले लंगर तक: पाक कला, खाद्य रसायन, खाद्य इंजीनियरिंग, स्वच्छता से HACCP, रोगाणुओं और खराबी तक खाद्य सुरक्षा, और अब अस्पताल के वार्ड, स्कूली भोजन और चयापचय से गर्भ, बुढ़ापे और आहार अध्ययनों तक मानव पोषण, और शाखाएँ आ रही हैं।'],
+    text: ['From a loaf rising under a cloth to a pressure cooker whistle and a langar that feeds a hundred thousand people a day: culinary arts, food chemistry, food engineering, food safety from hygiene to HACCP, pathogens and spoilage, human nutrition from hospital wards and school meals to the womb and old age, and now sensory science from blind taste tests to crisp crunch and runny ketchup, one branch to go.', 'कपड़े के नीचे फूलती ब्रेड से प्रेशर कुकर की सीटी और रोज़ लाखों लोगों को खिलाने वाले लंगर तक: पाक कला, खाद्य रसायन, खाद्य इंजीनियरिंग, स्वच्छता से HACCP, रोगाणुओं और खराबी तक खाद्य सुरक्षा, अस्पताल के वार्ड और स्कूली भोजन से गर्भ और बुढ़ापे तक मानव पोषण, और अब ब्लाइंड टेस्ट से कुरकुरेपन और बहते केचप तक संवेदी विज्ञान।'],
   },
   {
     field: 'VAH',
