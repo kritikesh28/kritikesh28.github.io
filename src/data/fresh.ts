@@ -10,7 +10,7 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Veterinary done, Food next', hi: 'पेड़ पर ताज़ा: पशु चिकित्सा पूरी, अब भोजन',
+    en: 'Fresh on the tree: Food done, Sport next', hi: 'पेड़ पर ताज़ा: भोजन पूरा, अब खेल',
     lines: [
       { en: "Consumer testing: the US Army's 9-point hedonic scale, three-digit sample codes, check-all-that-apply and the New Coke flop of 1985", hi: 'उपभोक्ता परीक्षण: अमेरिकी सेना का 9-बिंदु हेडोनिक स्केल, तीन अंकों के कोड, चेक-ऑल-दैट-अप्लाई और 1985 की न्यू कोक विफलता', to: '/library/map/food-and-cooking/fnc-06-01-consumer-testing-how-food-makers-find-out-what/' },
       { en: "Sensory evaluation methods: Fisher's lady tasting tea, the triangle test, trained descriptive panels, the wine aroma wheel and red-lit booths", hi: 'संवेदी मूल्यांकन विधियाँ: फ़िशर की चाय चखने वाली महिला, ट्रायंगल टेस्ट, प्रशिक्षित पैनल, वाइन एरोमा व्हील और लाल रोशनी वाले बूथ', to: '/library/map/food-and-cooking/fnc-06-02-sensory-evaluation-methods-measuring-taste-smell/' },
