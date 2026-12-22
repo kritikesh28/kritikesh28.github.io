@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Veterinary done, Food next', hi: 'पेड़ पर ताज़ा: पशु चिकित्सा पूरी, अब भोजन',
     lines: [
+      { en: 'Food chemistry: why bread goes stale, how milk becomes paneer and what acrylamide is', hi: 'खाद्य रसायन: ब्रेड बासी क्यों होती है, दूध पनीर कैसे बनता है और एक्रिलामाइड क्या है', to: '/library/map/food-and-cooking/fnc-02-03-food-components-and-reactions-what-food-is-made/' },
+      { en: "Rancid fats: the free-radical chain, nitrogen in chips packets, FSSAI's 25% frying-oil rule and trans fats", hi: 'बासी वसा: फ़्री-रेडिकल शृंखला, चिप्स के पैकेट में नाइट्रोजन, तलने के तेल पर FSSAI का 25% नियम और ट्रांस फ़ैट', to: '/library/map/food-and-cooking/fnc-02-04-lipid-oxidation-and-stability-why-fats-go-rancid/' },
       { en: "Flavour chemistry: Ikeda's umami, the chilli receptor behind a Nobel Prize and the molecule that makes basmati smell", hi: 'फ़्लेवर रसायन: इकेदा का उमामी, नोबेल दिलाने वाला मिर्च रिसेप्टर और बासमती की ख़ुशबू वाला अणु', to: '/library/map/food-and-cooking/fnc-02-01-flavour-chemistry-the-molecules-behind-taste-and/' },
       { en: "Food additives: what INS numbers mean, India's permitted colours, metanil yellow and the aspartame verdict", hi: 'खाद्य योजक: INS नंबरों का मतलब, भारत के अनुमत रंग, मेटानिल येलो और एस्पार्टेम पर फ़ैसला', to: '/library/map/food-and-cooking/fnc-02-02-food-additives-and-ingredients-what-is-added-to/' },
       { en: 'Food culture: a 14,400-year-old bread, pepper from Muziris, chillies via Goa and the thali', hi: 'खाद्य संस्कृति: 14,400 साल पुरानी रोटी, मुज़िरिस की काली मिर्च, गोवा से आई मिर्च और थाली', to: '/library/map/food-and-cooking/fnc-01-03-food-culture-and-culinary-history-how-humans/' },
-      { en: "Menu design: a Kandinsky salad, sweeter mousse on white plates and India's veg and calorie labels", hi: 'मेन्यू डिज़ाइन: कैंडिंस्की सलाद, सफ़ेद प्लेट पर ज़्यादा मीठा मूस और भारत के वेज व कैलोरी लेबल', to: '/library/map/food-and-cooking/fnc-01-04-sensory-presentation-and-menu-design-how-food/' },
-      { en: "Baking and pastry: why bread rises, Alfred Bird's baking powder and the 729 layers of puff pastry", hi: 'बेकिंग और पेस्ट्री: ब्रेड क्यों फूलती है, अल्फ़्रेड बर्ड का बेकिंग पाउडर और पफ़ पेस्ट्री की 729 परतें', to: '/library/map/food-and-cooking/fnc-01-01-baking-and-pastry-the-science-of-flour-heat-and/' },
     ],
   },
   {
