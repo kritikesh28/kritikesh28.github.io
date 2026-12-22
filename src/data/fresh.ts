@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Earth sciences done, Geography next', hi: 'पेड़ पर ताज़ा: पृथ्वी विज्ञान पूरा, अब भूगोल',
     lines: [
+      { en: 'From Kargil to NVS-03: how GPS and India NavIC tell us where we are', hi: 'कारगिल से NVS-03 तक: GPS और भारत का NavIC हमें कैसे बताते हैं कि हम कहाँ हैं', to: '/library/map/geography/ggp-02-03-global-navigation-satellite-systems-how/' },
+      { en: "Gunter's chain, Gauss and village drones: surveying and adjustment", hi: 'गंटर की ज़ंजीर, गाउस और गाँवों के ड्रोन: सर्वेक्षण और समायोजन', to: '/library/map/geography/ggp-02-04-surveying-and-adjustment-measuring-land-and/' },
       { en: 'Why GPS puts zero longitude 102 metres from the Greenwich line: coordinate reference systems', hi: 'GPS शून्य देशांतर को ग्रीनविच रेखा से 102 मीटर दूर क्यों रखता है: निर्देशांक संदर्भ प्रणालियाँ', to: '/library/map/geography/ggp-02-01-coordinate-reference-systems-giving-every-place/' },
       { en: 'Lambton, Everest and a continent that moved 1.8 metres: geodetic datums', hi: 'लैम्बटन, एवरेस्ट और 1.8 मीटर खिसका एक महाद्वीप: भूगणितीय डेटम', to: '/library/map/geography/ggp-02-02-geodetic-datums-measuring-the-true-shape-of-the/' },
       { en: 'Why does Greenland look as big as Africa? Map projections, from Mercator to Equal Earth', hi: 'ग्रीनलैंड अफ्रीका जितना बड़ा क्यों दिखता है? मर्केटर से इक्वल अर्थ तक मानचित्र प्रक्षेप', to: '/library/map/geography/ggp-01-03-map-projections-flattening-the-round-earth/' },
-      { en: 'The first shaded map of France, 1826: how thematic maps turn data into pictures', hi: '1826 में फ्रांस का पहला छायांकित नक्शा: विषयगत नक्शे आँकड़ों को चित्र कैसे बनाते हैं', to: '/library/map/geography/ggp-01-04-thematic-mapping-turning-data-into-pictures-of/' },
-      { en: "Cartographic design: visual hierarchy, Bertin's visual variables, ColorBrewer, Harry Beck's Tube map and Survey of India toposheets", hi: 'मानचित्र डिज़ाइन: दृश्य पदानुक्रम, बर्टिन के दृश्य चर, कलरब्रूअर, हैरी बेक का ट्यूब नक्शा और भारतीय सर्वेक्षण विभाग की टोपोशीट', to: '/library/map/geography/ggp-01-01-cartographic-design-how-good-maps-are-made/' },
     ],
   },
   {
