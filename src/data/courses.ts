@@ -13,7 +13,7 @@ export const NEW_COURSES: Course[] = [
     field: 'GGP', growing: true,
     k: ['New course · Geography', 'नया कोर्स · भूगोल'],
     title: ['Geography, geospatial science and planning, the full story', 'भूगोल, भू-स्थानिक विज्ञान और नियोजन की पूरी कहानी'],
-    text: ['From the London Tube map to cholera in Soho and a virus tracker viewed billions of times: cartography from map design, projections and thematic maps to telling stories with maps so far, more branches coming.', 'लंदन के ट्यूब नक्शे से सोहो के हैजे और अरबों बार देखे गए वायरस ट्रैकर तक: नक्शों के डिज़ाइन, प्रक्षेपों और विषयगत नक्शों से नक्शों से कहानी कहने तक मानचित्रकला, और शाखाएँ आ रही हैं।'],
+    text: ['From the London Tube map to cholera in Soho and a virus tracker viewed billions of times: cartography from map design, projections and thematic maps to telling stories with maps, and geodesy from coordinates to datums so far, more branches coming.', 'लंदन के ट्यूब नक्शे से सोहो के हैजे और अरबों बार देखे गए वायरस ट्रैकर तक: नक्शों के डिज़ाइन, प्रक्षेपों और विषयगत नक्शों से नक्शों से कहानी कहने तक मानचित्रकला, और निर्देशांकों से डेटम तक भूगणित, और शाखाएँ आ रही हैं।'],
   },
   {
     field: 'ESG',
