@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Sport done, Earth next', hi: 'पेड़ पर ताज़ा: खेल पूरा, अब धरती',
     lines: [
+      { en: "Groundwater hydrology: Darcy's sand columns, the Theis equation, GRACE and India's falling water tables, and recharging aquifers", hi: 'भूजल जलविज्ञान: डार्सी के रेत स्तंभ, थीस समीकरण, ग्रेस और भारत के गिरते जल स्तर, और जलभृतों का पुनर्भरण', to: '/library/map/earth-sciences/esg-05-02-groundwater-hydrology-the-hidden-water-beneath/' },
+      { en: 'Hydraulics and open-channel flow: Chézy and Manning, the hydraulic jump, the Grand Anicut and the Machchhu and Oroville spillway disasters', hi: 'जलगति विज्ञान और खुली धारा प्रवाह: शेज़ी और मैनिंग, जलगतिक उछाल, ग्रैंड एनीकट और मच्छू व ओरोविल उत्प्लव मार्ग आपदाएँ', to: '/library/map/earth-sciences/esg-05-03-hydraulics-and-open-channel-flow-how-water-runs/' },
       { en: 'Tectonic geomorphology: the Kaikoura uplift, the Allah Bund of 1819, the Shillong Plateau pop-up and the Indus cutting through the Himalaya', hi: 'विवर्तनिक भू-आकृति विज्ञान: काइकोउरा उत्थान, 1819 का अल्लाह बंद, शिलांग पठार का उभार और हिमालय को काटती सिंधु', to: '/library/map/earth-sciences/esg-04-06-tectonic-geomorphology-how-moving-plates-raise/' },
       { en: "Catchment hydrology: the water balance, Sherman's unit hydrograph, the Chennai floods of 2015 and the Hubbard Brook and Sukhomajri experiments", hi: 'जलग्रहण जलविज्ञान: जल संतुलन, शर्मन का इकाई जलारेख, 2015 की चेन्नई बाढ़ और हबर्ड ब्रुक व सुखोमाजरी के प्रयोग', to: '/library/map/earth-sciences/esg-05-01-catchment-hydrology-how-rain-on-the-land-becomes/' },
       { en: 'Hillslope processes: soil creep, the Landslide Atlas of India, Wayanad 2024 and how Hong Kong made its slopes safe', hi: 'पहाड़ी ढलान प्रक्रियाएँ: मृदा सर्पण, भारत का भूस्खलन एटलस, वायनाड 2024 और हांगकांग ने अपनी ढलानें कैसे सुरक्षित कीं', to: '/library/map/earth-sciences/esg-04-04-hillslope-processes-how-slopes-creep-slide-and/' },
-      { en: 'Karst geomorphology: carbonic acid, the Meghalayan Age stalagmite, the caves of Meghalaya and why sinkholes open', hi: 'कार्स्ट भू-आकृति विज्ञान: कार्बोनिक अम्ल, मेघालय युग का स्टैलेग्माइट, मेघालय की गुफाएँ और सिंकहोल क्यों खुलते हैं', to: '/library/map/earth-sciences/esg-04-05-karst-geomorphology-landscapes-dissolved-by/' },
-      { en: 'Fluvial geomorphology: the Hjulström curve, the wandering Kosi, shrinking Majuli and a river given back its bends', hi: 'नदी भू-आकृति विज्ञान: ह्यूलस्ट्रॉम वक्र, भटकती कोसी, सिकुड़ता माजुली और अपने मोड़ वापस पाने वाली नदी', to: '/library/map/earth-sciences/esg-04-02-fluvial-geomorphology-how-rivers-shape-the-land/' },
     ],
   },
   {
