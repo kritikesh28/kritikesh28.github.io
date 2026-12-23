@@ -13,7 +13,7 @@ export const NEW_COURSES: Course[] = [
     field: 'ESS', growing: true,
     k: ['New course · Environment', 'नया कोर्स · पर्यावरण'],
     title: ['Environmental and sustainability sciences, the full story', 'पर्यावरण और सततता विज्ञान की पूरी कहानी'],
-    text: ['From wolves back in Yellowstone to a 2004 rezoning of the Great Barrier Reef and 3,682 tigers counted by camera traps: the whole biodiversity and conservation branch, from planning reserves and corridors and restoring damaged ecosystems to running national parks and saving vultures and cheetahs so far, more branches coming.', 'येलोस्टोन में लौटे भेड़ियों से ग्रेट बैरियर रीफ़ के 2004 के नए क्षेत्रांकन और कैमरा ट्रैप से गिने गए 3,682 बाघों तक: अभयारण्यों और गलियारों की योजना और क्षतिग्रस्त पारितंत्रों की बहाली से राष्ट्रीय उद्यानों के प्रबंधन और गिद्धों व चीतों को बचाने तक पूरी जैव विविधता और संरक्षण शाखा, और शाखाएँ आ रही हैं।'],
+    text: ['From wolves back in Yellowstone to a 2004 rezoning of the Great Barrier Reef and 3,682 tigers counted by camera traps: the whole biodiversity and conservation branch, from planning reserves and corridors and restoring damaged ecosystems to running national parks and saving vultures and cheetahs, plus climate science from the greenhouse effect and the monsoon to heat action plans and cyclone shelters so far, more branches coming.', 'येलोस्टोन में लौटे भेड़ियों से ग्रेट बैरियर रीफ़ के 2004 के नए क्षेत्रांकन और कैमरा ट्रैप से गिने गए 3,682 बाघों तक: अभयारण्यों और गलियारों की योजना और क्षतिग्रस्त पारितंत्रों की बहाली से राष्ट्रीय उद्यानों के प्रबंधन और गिद्धों व चीतों को बचाने तक पूरी जैव विविधता और संरक्षण शाखा, साथ में ग्रीनहाउस प्रभाव और मानसून से ताप कार्य योजनाओं और चक्रवात आश्रयों तक जलवायु विज्ञान, और शाखाएँ आ रही हैं।'],
   },
   {
     field: 'GGP',
