@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Environment done, Agriculture next', hi: 'पेड़ पर ताज़ा: पर्यावरण पूरा, अब खेती',
     lines: [
+      { en: 'Landscape horticulture: designing gardens, parks and green cities', hi: 'भूदृश्य बागवानी: बगीचे, पार्क और हरे शहर रचना', to: '/library/map/agriculture/aff-08-03-landscape-horticulture-designing-gardens-parks/' },
       { en: 'Fruit science: how orchards are bred, grown and protected', hi: 'फल विज्ञान: बाग़ कैसे विकसित, उगाए और बचाए जाते हैं', to: '/library/map/agriculture/aff-08-02-fruit-science-how-orchards-are-bred-grown-and/' },
       { en: 'Floriculture and ornamental plants: growing flowers for beauty and trade', hi: 'पुष्प कृषि और सजावटी पौधे: सुंदरता और व्यापार के लिए फूल उगाना', to: '/library/map/agriculture/aff-08-01-floriculture-and-ornamental-plants-growing/' },
       { en: 'Wood science and forest products: from tree cells to timber towers', hi: 'लकड़ी विज्ञान और वन उत्पाद: पेड़ की कोशिकाओं से लकड़ी की मीनारों तक', to: '/library/map/agriculture/aff-07-06-wood-science-and-forest-products-from-tree-cells/' },
       { en: 'Silviculture: the art and science of growing forests', hi: 'सिल्वीकल्चर: वन उगाने की कला और विज्ञान', to: '/library/map/agriculture/aff-07-05-silviculture-the-art-and-science-of-growing/' },
-      { en: 'Forest restoration: bringing back forests to degraded land', hi: 'वन पुनर्स्थापना: क्षरित ज़मीन पर वनों को लौटाना', to: '/library/map/agriculture/aff-07-04-forest-restoration-bringing-back-forests-to/' },
     ],
   },
   {
