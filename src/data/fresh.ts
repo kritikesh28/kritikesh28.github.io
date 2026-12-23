@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Environment done, Agriculture next', hi: 'पेड़ पर ताज़ा: पर्यावरण पूरा, अब खेती',
     lines: [
+      { en: 'Irrigation agronomy: the right water at the right time', hi: 'सिंचाई शस्य विज्ञान: सही समय पर सही पानी', to: '/library/map/agriculture/aff-04-05-irrigation-agronomy-giving-crops-the-right-water/' },
+      { en: 'Dryland and rain-fed farming: living on the rain', hi: 'शुष्क भूमि और वर्षा-आधारित खेती: बारिश के भरोसे', to: '/library/map/agriculture/aff-04-04-dryland-and-rain-fed-agriculture-farming-with/' },
       { en: 'Cropping systems and rotations: which crop follows which', hi: 'फ़सल प्रणालियाँ और फ़सल चक्र: कौन-सी फ़सल किसके बाद', to: '/library/map/agriculture/aff-04-03-cropping-systems-and-rotations-planning-which/' },
       { en: 'Crop physiology: how crops grow, fill grain and cope with stress', hi: 'फ़सल शरीर-क्रिया विज्ञान: फ़सलें कैसे बढ़ती हैं, दाना भरती हैं और तनाव झेलती हैं', to: '/library/map/agriculture/aff-04-02-crop-physiology-how-crops-grow-use-light-and/' },
       { en: 'Crop ecology: how crops live with climate, soil and each other', hi: 'फ़सल पारिस्थितिकी: फ़सलें जलवायु, मिट्टी और एक-दूसरे के साथ कैसे रहती हैं', to: '/library/map/agriculture/aff-04-01-crop-ecology-how-crops-live-with-climate-soil/' },
-      { en: 'Soil health and nutrient cycling: the living ground beneath every harvest', hi: 'मिट्टी का स्वास्थ्य और पोषक चक्र: हर फ़सल के नीचे की जीवित ज़मीन', to: '/library/map/agriculture/aff-03-05-soil-health-and-nutrient-cycling-the-living/' },
-      { en: 'Organic agriculture: farming without synthetic chemicals', hi: 'जैविक खेती: कृत्रिम रसायनों के बिना खेती', to: '/library/map/agriculture/aff-03-04-organic-agriculture-farming-without-synthetic/' },
     ],
   },
   {
