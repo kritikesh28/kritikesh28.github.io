@@ -14,7 +14,7 @@ export const NEW_COURSES: Course[] = [
     growing: true,
     k: ['New course · Philosophy, Ethics and Logic', 'नया कोर्स · दर्शन, नीति और तर्क'],
     title: ['Philosophy, ethics and logic, the full story', 'दर्शन, नीति और तर्क की पूरी कहानी'],
-    text: ['From a fog at sea to the flavours of a Sanskrit drama: what makes an experience aesthetic, how Indian rasa theory explained why we enjoy weeping at a tragedy and what brain scans reveal about beauty, so far, more branches coming.', 'समुद्र के कोहरे से लेकर संस्कृत नाटक के रसों तक: कोई अनुभव सौंदर्यात्मक क्यों होता है, भारतीय रस सिद्धांत ने बताया कि हम त्रासदी पर रोकर भी आनंद क्यों लेते हैं और मस्तिष्क स्कैन सौंदर्य के बारे में क्या बताते हैं, और शाखाएँ आ रही हैं।'],
+    text: ['From a fog at sea to the flavours of a Sanskrit drama: what makes an experience aesthetic, how Indian rasa theory explained why we enjoy weeping at a tragedy, what brain scans reveal about beauty, what made a urinal a work of art, whether the author or the reader decides what a work means and how a poem can suggest more than it says, so far, more branches coming.', 'समुद्र के कोहरे से लेकर संस्कृत नाटक के रसों तक: कोई अनुभव सौंदर्यात्मक क्यों होता है, भारतीय रस सिद्धांत ने बताया कि हम त्रासदी पर रोकर भी आनंद क्यों लेते हैं, मस्तिष्क स्कैन सौंदर्य के बारे में क्या बताते हैं, एक मूत्रालय कलाकृति कैसे बना, किसी कृति का अर्थ लेखक तय करता है या पाठक और एक कविता जितना कहती है उससे अधिक कैसे सुझाती है, और शाखाएँ आ रही हैं।'],
   },
   {
     field: 'BEH',
