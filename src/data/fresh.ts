@@ -10,7 +10,7 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Earth sciences done, Geography next', hi: 'पेड़ पर ताज़ा: पृथ्वी विज्ञान पूरा, अब भूगोल',
+    en: 'Fresh on the tree: Geography done, Environment next', hi: 'पेड़ पर ताज़ा: भूगोल पूरा, अब पर्यावरण',
     lines: [
       { en: 'Spectral signatures and indices: why leaves glow in infrared and how NDVI watches crops', hi: 'वर्णक्रमीय चिह्न और सूचकांक: पत्तियाँ अवरक्त में क्यों चमकती हैं और NDVI फ़सलों पर कैसे नज़र रखता है', to: '/library/map/geography/ggp-07-05-spectral-signatures-and-indices-how-light/' },
       { en: 'Satellite image processing: from raw pixels and clouds to Earth Engine and Bhuvan', hi: 'उपग्रह छवि संसाधन: कच्चे पिक्सेलों और बादलों से अर्थ इंजन और भुवन तक', to: '/library/map/geography/ggp-07-04-satellite-image-processing-from-raw-pixels-to/' },
