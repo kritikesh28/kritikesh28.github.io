@@ -1,0 +1,80 @@
+# ESS.07.02 Material flow analysis: tracking where resources come from and where they go
+> A diagram drawn in 1898 to show where the energy in a steam engine went, an engineer who in 1965 described a city as a living body with a metabolism of water, food and fuel, a United Nations report showing that the materials the world uses rose from 30 to 106 billion tonnes a year between 1970 and 2020, a study finding that the buildings, roads and machines humanity has built grew 23-fold in the twentieth century, and another showing that only 9% of all the plastic waste ever made had been recycled by 2015: material flow analysis is a method for tracing and measuring the flows and stocks of materials through a system, from a single factory or city to a country or the whole world, based on the principle that matter is neither created nor destroyed. What is material flow analysis and how is it done, how are national and global material flows measured, and how is material flow analysis used to manage resources and waste?
+
+## What is material flow analysis and how is it done?
+
+**Short answer:** **Material flow analysis**, or MFA, is a systematic account of the flows and stocks of materials within a defined system over a given time, based on the **law of conservation of mass**: everything that enters a process must leave it or accumulate there. An MFA defines a **system boundary**, the **processes** inside it, such as mining, manufacturing, use and waste management, the **flows** of materials between them and the **stocks** that build up, such as buildings or landfills, and checks that inputs equal outputs plus changes in stock. The results are often shown as **Sankey diagrams**, in which the width of each arrow is proportional to the size of the flow, revealing where materials are used, lost or could be recovered.
+
+### What are the building blocks of an MFA?
+
+- **System boundary and time span**: the place, such as a city or country, and the period studied.
+- **Processes and flows**: activities that transform or move materials, and the amounts passing between them.
+- **Stocks**: materials accumulated in the system, such as buildings, machines, landfills and soils.
+
+### How did material flow analysis develop?
+
+The idea that matter is conserved goes back to the chemist Antoine Lavoisier in the eighteenth century, and the **Sankey diagram** takes its name from the Irish engineer Matthew Sankey, who in 1898 used arrows of different widths to show the energy flows in a steam engine. In 1965 the American engineer **Abel Wolman** published "The Metabolism of Cities" in Scientific American, calculating the water, food and fuel flowing into a hypothetical American city of a million people and the sewage, refuse and air pollutants flowing out, which launched the field of **urban metabolism**. In the late 1960s the economists Robert Ayres and Allen Kneese applied a **materials balance** approach to the whole economy, showing that the materials extracted must eventually return to the environment as waste or emissions, and in 1991 the Swiss engineers Peter Baccini and Paul Brunner set out MFA methods in their book on the **metabolism of the anthroposphere**. Statistical offices, led by Eurostat, standardised **economy-wide material flow accounts** in the 2000s, and the method is now part of the United Nations System of Environmental-Economic Accounting.
+
+### How is an MFA carried out?
+
+An analyst first defines the question, such as how much copper a country uses and where it ends up, and sets the system boundary, time period and the **goods**, such as cars or packaging, or **substances**, such as copper, phosphorus or lead, to be traced. The next step is to draw a model of the processes and flows, from extraction and imports through production, use and waste management to exports, recycling and losses to the environment, and to gather data from production statistics, trade data, waste records, surveys and scientific studies. Because data are often incomplete, analysts use the **mass balance** to fill gaps and check consistency: if inputs to a process do not equal outputs plus stock change, something is missing or wrong. Free software such as **STAN**, developed at TU Wien in Vienna, helps balance the accounts and handle uncertainty, and the results are presented as Sankey diagrams that make it easy to see the largest flows, the biggest losses and the best opportunities for recycling and efficiency.
+
+**Did you know?** The Sankey diagram, now used to show flows of materials, energy and money, is named after an engineer who used it in 1898 to show where the energy in a steam engine went.
+
+**Sources:** [The Metabolism of Cities (Scientific American)](https://www.scientificamerican.com/article/the-metabolism-of-cities/) · [Abel Wolman and urban metabolism (University of Toronto Magazine)](https://magazine.utoronto.ca/blogs/abel-wolman-urban-metabolism-sustainability-theory-chris-kennedy-engineer/) · [Economy-wide material flow accounts handbook (Eurostat, via UN SEEA)](https://seea.un.org/sites/seea.un.org/files/ks-gq-18-006-en-n.pdf) · [Material flow accounts and resource productivity (Eurostat)](https://ec.europa.eu/eurostat/statistics-explained/index.php/Material_flow_accounts_and_resource_productivity) · [Economy-wide material flow accounts (Wikipedia)](https://en.wikipedia.org/wiki/Economy-wide_material_flow_accounts)
+
+**Next:** The same method can be scaled up from a factory to the whole planet. How are national and global material flows measured?
+
+?? On which scientific principle is material flow analysis based? || The law of gravity || *The conservation of mass: what enters a process must leave it or accumulate there || The second law of thermodynamics only || Analysts use this mass balance to check data and fill gaps.
+
+## How are national and global material flows measured?
+
+**Short answer:** Countries measure material flows with **economy-wide material flow accounts**, which record **domestic extraction** of biomass, metal ores, non-metallic minerals and fossil fuels, plus imports and exports, giving indicators such as **domestic material consumption** and **resource productivity**. Because imports hide the materials used abroad to make them, researchers also calculate a **material footprint**, the raw materials extracted anywhere in the world to meet a country's final demand. The United Nations' **Global Resources Outlook 2024** found that the world's use of materials rose from 30 to 106 billion tonnes a year since 1970, from 23 to 39 kilograms per person per day, and could rise by another 60% by 2060 without new policies.
+
+### What indicators are used?
+
+- **Domestic extraction and domestic material consumption**: materials extracted at home, and extraction plus imports minus exports.
+- **Material footprint**: raw materials extracted worldwide to meet a country's consumption.
+- **Resource productivity**: economic output, such as GDP, per tonne of material used.
+
+### What do global material flows show?
+
+The International Resource Panel's **Global Resources Outlook 2024**, published by the UN Environment Programme in March 2024, reported that the extraction of materials has tripled over five decades, from 30 to 106 billion tonnes a year, and is projected to rise by 60% by 2060 under current trends. Resource extraction and processing account for more than 60% of planet-warming emissions and 40% of health impacts from air pollution, while the extraction and processing of biomass, such as crops and timber, drive 90% of land-related biodiversity loss and water stress. The use of materials is very unequal: according to the report, low-income countries use six times less material per person than high-income countries and generate ten times less climate impact. The largest category by weight is non-metallic minerals, such as sand, gravel and limestone for cement, used mainly in construction, which has grown fastest as cities and infrastructure expand in Asia, Africa and Latin America; the report found that policies combining efficiency, circularity and changes in consumption could make extraction peak by 2040 and cut greenhouse gas emissions by more than 80%.
+
+### What is a material footprint and why does it matter?
+
+**Domestic material consumption** counts only the weight of materials extracted in a country plus the weight of goods imported, minus exports, so a country that imports finished cars rather than iron ore and coal appears to use fewer materials than one that makes cars itself. The **material footprint**, also called raw material consumption, corrects this by counting all the raw materials extracted around the world to produce the goods and services a country consumes. A 2015 study in the Proceedings of the National Academy of Sciences, "The material footprint of nations", found that countries' use of resources from abroad is about three times the physical weight of traded goods, that a 10% rise in GDP is associated with about a 6% rise in material footprint, and that the apparent **decoupling** of economic growth from material use in rich countries is smaller than domestic indicators suggest, or nonexistent. In the European Union, Eurostat reports domestic material consumption of about 13.7 tonnes per person in 2025 and resource productivity of about 2.32 euros of GDP per kilogram, up about 50% since 2000, but the EU's material footprint is higher because of the resources embodied in imports.
+
+**Did you know?** The amount of materials the world uses each year rose from 30 billion tonnes in 1970 to 106 billion tonnes, or from 23 to 39 kilograms per person per day, according to the UN Environment Programme.
+
+**Sources:** [Global Resources Outlook 2024 (UN Environment Programme)](https://www.unep.org/resources/global-resource-outlook-2024) · [Rich countries use six times more resources, generate 10 times the climate impacts (UN Environment Programme)](https://www.unep.org/news-and-stories/press-release/rich-countries-use-six-times-more-resources-generate-10-times) · [The material footprint of nations (Proceedings of the National Academy of Sciences)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4443380) · [Material flow accounts statistics: material footprints (Eurostat)](https://ec.europa.eu/eurostat/statistics-explained/index.php/Material_flow_accounts_statistics_-_material_footprints) · [Raw material consumption: Europe's material footprint (European Environment Agency)](https://eea.europa.eu/publications/european-union-8th-environment-action-programme/indicators/05-raw-material-consumption-europes)
+
+**Next:** Knowing the flows is only useful if it changes decisions. How is material flow analysis used to manage resources and waste?
+
+?? What does a country's material footprint measure? || Only the materials mined inside the country || *All the raw materials extracted worldwide to meet the country's consumption || The weight of its exports || It corrects for the materials hidden in imported goods, which domestic indicators miss.
+
+## How is material flow analysis used to manage resources and waste?
+
+**Short answer:** MFA helps governments and companies see where materials are used, stored and lost, so they can plan recycling, reduce waste and pollution and secure supplies. Studies of **in-use stocks** show that the materials accumulated in buildings, infrastructure and machines grew 23-fold between 1900 and 2010, to about 792 billion tonnes, and that about half of all materials extracted each year go into building or renewing these stocks. **Dynamic MFA** models predict when these stocks will become waste and how much scrap will be available for **urban mining**, while **substance flow analysis** traces single elements such as phosphorus, lead, mercury or plastics, revealing, for example, that only about 9% of all the plastic waste ever generated had been recycled by 2015.
+
+### What is MFA used for?
+
+- **Resource and waste planning**: designing recycling systems and waste infrastructure.
+- **Pollution control**: finding where toxic substances leak into air, water and soil.
+- **Supply security and policy**: tracking critical materials and setting circular economy targets.
+
+### How do stocks and dynamic MFA help?
+
+Much of what humanity extracts is not consumed immediately but accumulates as **in-use stocks**: concrete and steel in buildings and roads, copper in power lines, aluminium in vehicles and metals in electronics. A 2017 study in the Proceedings of the National Academy of Sciences led by Fridolin Krausmann found that global material stocks rose 23-fold over the twentieth century, to about 792 billion tonnes in 2010, or about 115 tonnes per person, and that building up and renewing these stocks requires about half of all the materials extracted each year. **Dynamic MFA** models track products as they enter use, age and are discarded, so planners can forecast future waste flows and recycling potential, for instance how much steel scrap or end-of-life batteries will become available as today's cars and buildings reach the end of their lives. This supports **urban mining**, the recovery of materials from old buildings, landfills and discarded electronics, which can contain higher concentrations of metals such as gold and copper than natural ores, and shows that rapidly growing economies like India will need large amounts of new materials before their stocks mature.
+
+### How does substance flow analysis track specific elements?
+
+**Substance flow analysis** follows a single element or compound through the economy and environment. For **phosphorus**, an essential and non-substitutable plant nutrient mined from phosphate rock, studies show that much of what is mined is lost from fields, livestock manure and sewage into rivers and seas, where it causes eutrophication, while reserves of phosphate rock are concentrated in a few countries, with Morocco holding the largest share, which raises concerns about long-term supply for countries such as India that import most of their phosphate fertilisers. For **plastics**, a 2017 study in Science Advances by Roland Geyer, Jenna Jambeck and Kara Lavender Law estimated that more than 8 billion tonnes of plastics had been produced since the 1950s, generating about 6.3 billion tonnes of waste by 2015, of which about 9% had been recycled, 12% incinerated and 79% accumulated in landfills or the natural environment. Similar analyses of **lead**, **mercury** and other toxic substances have helped identify the main sources of pollution, such as leaded petrol or coal burning, and guide bans and controls, while analyses of critical materials such as lithium, cobalt and rare earths inform strategies for securing supplies and recycling for clean energy technologies.
+
+**Did you know?** By 2015 only about 9% of all the plastic waste ever generated had been recycled, while 79% had accumulated in landfills or the environment, according to a 2017 study in Science Advances.
+
+**Sources:** [Global socioeconomic material stocks rise 23-fold over the 20th century (Proceedings of the National Academy of Sciences)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5338421) · [Production, use, and fate of all plastics ever made (Science Advances)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5517107/) · [A Plastic Planet (University of California, Santa Barbara)](https://news.ucsb.edu/2017/018137/plastic-planet) · [8.3 billion metric tons (University of Georgia)](https://news.uga.edu/83-billion-metric-tons/) · [Material flows and resource productivity data (Eurostat)](https://ec.europa.eu/eurostat/web/environment/information-data/material-flows-resource-productivity)
+
+**Next:** Measuring flows shows how much we use; the next step is to get more value from less. What is resource efficiency and how can economies do more with fewer resources?
+
+?? According to a 2017 study, roughly what share of all plastic waste ever generated had been recycled by 2015? || About 50% || *About 9% || About 90% || About 12% had been incinerated and 79% had accumulated in landfills or the natural environment.

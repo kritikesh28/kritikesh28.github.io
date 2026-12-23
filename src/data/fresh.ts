@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Geography done, Environment next', hi: 'पेड़ पर ताज़ा: भूगोल पूरा, अब पर्यावरण',
     lines: [
+      { en: 'Resource efficiency: more value from fewer resources', hi: 'संसाधन दक्षता: कम संसाधनों से अधिक मूल्य', to: '/library/map/environment/ess-07-03-resource-efficiency-getting-more-value-from/' },
+      { en: 'Material flow analysis: where resources come from and go', hi: 'सामग्री प्रवाह विश्लेषण: संसाधन कहाँ से आते और कहाँ जाते हैं', to: '/library/map/environment/ess-07-02-material-flow-analysis-tracking-where-resources/' },
       { en: 'Circular economy: keeping materials in use', hi: 'चक्रीय अर्थव्यवस्था: सामग्री को उपयोग में बनाए रखना', to: '/library/map/environment/ess-07-01-circular-economy-keeping-materials-in-use/' },
       { en: 'Terrestrial environments: forests, grasslands, deserts and soils', hi: 'स्थलीय पर्यावरण: जंगल, घास के मैदान, रेगिस्तान और मिट्टी', to: '/library/map/environment/ess-06-04-terrestrial-environments-forests-grasslands/' },
       { en: 'Marine environments: the oceans that cover most of our planet', hi: 'समुद्री पर्यावरण: हमारे ग्रह के अधिकांश भाग को ढकने वाले महासागर', to: '/library/map/environment/ess-06-03-marine-environments-the-oceans-that-cover-most/' },
-      { en: 'Freshwater environments: rivers, lakes and wetlands', hi: 'मीठे पानी के पर्यावरण: नदियाँ, झीलें और आर्द्रभूमियाँ', to: '/library/map/environment/ess-06-02-freshwater-environments-rivers-lakes-and/' },
-      { en: 'Atmospheric environment: the thin shell of air around Earth', hi: 'वायुमंडलीय पर्यावरण: पृथ्वी के चारों ओर हवा का पतला आवरण', to: '/library/map/environment/ess-06-01-atmospheric-environment-the-thin-shell-of-air/' },
     ],
   },
   {
