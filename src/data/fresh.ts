@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Environment done, Agriculture next', hi: 'पेड़ पर ताज़ा: पर्यावरण पूरा, अब खेती',
     lines: [
+      { en: 'Ruminant production systems: how cattle, buffaloes, sheep and goats are farmed', hi: 'जुगाली करने वाले पशुओं की उत्पादन प्रणालियाँ: गाय, भैंस, भेड़ और बकरी कैसे पाली जाती हैं', to: '/library/map/agriculture/aff-05-06-ruminant-production-systems-how-cattle-buffaloes/' },
+      { en: 'Poultry science: raising chickens for eggs and meat', hi: 'कुक्कुट विज्ञान: अंडों और मांस के लिए मुर्गी पालन', to: '/library/map/agriculture/aff-05-05-poultry-science-raising-chickens-and-other-birds/' },
       { en: 'Livestock behaviour and welfare: how farm animals live and feel', hi: 'पशुधन व्यवहार और कल्याण: खेत के पशु कैसे जीते और महसूस करते हैं', to: '/library/map/agriculture/aff-05-04-livestock-behaviour-and-welfare-understanding/' },
       { en: 'Dairy science: from udder to curd', hi: 'डेयरी विज्ञान: थन से दही तक', to: '/library/map/agriculture/aff-05-03-dairy-science-producing-processing-and/' },
       { en: 'Animal nutrition: feeding livestock well', hi: 'पशु पोषण: पशुओं को सही आहार', to: '/library/map/agriculture/aff-05-02-animal-nutrition-feeding-livestock-for-health/' },
-      { en: 'Animal breeding and genetics: better livestock, generation by generation', hi: 'पशु प्रजनन और आनुवंशिकी: पीढ़ी दर पीढ़ी बेहतर पशु', to: '/library/map/agriculture/aff-05-01-animal-breeding-and-genetics-improving-livestock/' },
-      { en: 'Weed science: the plants that compete with crops', hi: 'खरपतवार विज्ञान: फ़सलों से होड़ करने वाले पौधे', to: '/library/map/agriculture/aff-04-06-weed-science-understanding-and-managing-the/' },
     ],
   },
   {
