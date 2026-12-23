@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Agriculture done, Architecture next', hi: 'पेड़ पर ताज़ा: खेती पूरी, अब वास्तुकला',
     lines: [
+      { en: 'Structural systems', hi: 'संरचनात्मक प्रणालियाँ', to: '/library/map/architecture/alb-07-03-structural-systems-how-buildings-carry-their/' },
       { en: 'Façade engineering', hi: 'अग्रभाग अभियांत्रिकी', to: '/library/map/architecture/alb-07-02-fa-ade-engineering-designing-the-skin-of-a/' },
       { en: 'Building services engineering', hi: 'भवन सेवा अभियांत्रिकी', to: '/library/map/architecture/alb-07-01-building-services-engineering-the-systems-that/' },
       { en: 'Urban morphology', hi: 'नगरीय आकृति विज्ञान', to: '/library/map/architecture/alb-06-05-urban-morphology-reading-the-form-of-cities/' },
       { en: 'Street design and walkability', hi: 'गली डिज़ाइन और पैदल चलने योग्यता', to: '/library/map/architecture/alb-06-04-street-design-and-walkability-designing-streets/' },
-      { en: 'Regional and metropolitan planning', hi: 'क्षेत्रीय और महानगरीय योजना', to: '/library/map/architecture/alb-06-03-regional-and-metropolitan-planning-planning/' },
     ],
   },
   {
