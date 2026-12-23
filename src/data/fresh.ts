@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Geography done, Environment next', hi: 'पेड़ पर ताज़ा: भूगोल पूरा, अब पर्यावरण',
     lines: [
+      { en: 'Ecosystem restoration: wolves back in Yellowstone, the UN Decade, and the Aravalli Green Wall', hi: 'पारितंत्र बहाली: येलोस्टोन में लौटे भेड़िये, संयुक्त राष्ट्र दशक और अरावली हरित दीवार', to: '/library/map/environment/ess-01-02-ecosystem-restoration-helping-damaged-nature/' },
+      { en: 'Conservation planning: how reserves, corridors and 30 by 30 are designed', hi: 'संरक्षण योजना: अभयारण्य, गलियारे और 30 बाय 30 कैसे बनते हैं', to: '/library/map/environment/ess-01-01-conservation-planning-choosing-designing-and/' },
       { en: 'Spectral signatures and indices: why leaves glow in infrared and how NDVI watches crops', hi: 'वर्णक्रमीय चिह्न और सूचकांक: पत्तियाँ अवरक्त में क्यों चमकती हैं और NDVI फ़सलों पर कैसे नज़र रखता है', to: '/library/map/geography/ggp-07-05-spectral-signatures-and-indices-how-light/' },
       { en: 'Satellite image processing: from raw pixels and clouds to Earth Engine and Bhuvan', hi: 'उपग्रह छवि संसाधन: कच्चे पिक्सेलों और बादलों से अर्थ इंजन और भुवन तक', to: '/library/map/geography/ggp-07-04-satellite-image-processing-from-raw-pixels-to/' },
       { en: 'Photogrammetry: from Laussedat and Cartosat-1 to drones mapping Indian villages', hi: 'फ़ोटोग्रामेट्री: लोसेदा और कार्टोसैट-1 से भारतीय गाँवों का मानचित्रण करते ड्रोन तक', to: '/library/map/geography/ggp-07-03-photogrammetry-turning-photographs-into-maps-and/' },
-      { en: 'Lidar and radar: lost cities under the jungle, NISAR and a sinking Joshimath', hi: 'लाइडार और रडार: जंगल के नीचे खोए शहर, निसार और धँसता जोशीमठ', to: '/library/map/geography/ggp-07-02-lidar-and-radar-remote-sensing-seeing-through/' },
-      { en: 'Image classification: how computers turn satellite images into land-cover maps', hi: 'छवि वर्गीकरण: कंप्यूटर उपग्रह छवियों को भूमि आवरण के नक्शों में कैसे बदलते हैं', to: '/library/map/geography/ggp-07-01-image-classification-how-computers-turn/' },
     ],
   },
   {
