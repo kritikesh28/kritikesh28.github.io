@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Architecture done, Mind & Meaning next', hi: 'पेड़ पर ताज़ा: वास्तुकला पूरी, अब मन और अर्थ',
     lines: [
+      { en: 'Cognitive neuroscience: how the brain produces thought', hi: 'संज्ञानात्मक तंत्रिका-विज्ञान: मस्तिष्क विचार कैसे पैदा करता है', to: '/library/map/psychology/pcs-06-04-cognitive-neuroscience-how-the-brain-produces/' },
       { en: 'Brain-behaviour relationships: how parts of the brain map onto what we do', hi: 'मस्तिष्क-व्यवहार संबंध: मस्तिष्क के हिस्से हमारे कामों से कैसे जुड़ते हैं', to: '/library/map/psychology/pcs-06-03-brain-behaviour-relationships-how-parts-of-the/' },
       { en: 'Behavioural genetics: how genes and environments shape who we are', hi: 'व्यवहार आनुवंशिकी: जीन और परिवेश हमें कैसे गढ़ते हैं', to: '/library/map/psychology/pcs-06-02-behavioural-genetics-how-genes-and-environments/' },
       { en: 'Affective neuroscience: how the brain makes our emotions', hi: 'भावात्मक तंत्रिका-विज्ञान: मस्तिष्क हमारी भावनाएँ कैसे रचता है', to: '/library/map/psychology/pcs-06-01-affective-neuroscience-how-the-brain-makes-our/' },
       { en: 'Reproducibility and open science: how psychology learned to check its own work', hi: 'पुनरुत्पादन और खुला विज्ञान: मनोविज्ञान ने अपने काम की जाँच करना कैसे सीखा', to: '/library/map/psychology/pcs-05-04-reproducibility-and-open-science-how-psychology/' },
-      { en: 'Measurement and psychometrics: how psychologists measure the invisible', hi: 'मापन और मनोमिति: मनोवैज्ञानिक अदृश्य को कैसे मापते हैं', to: '/library/map/psychology/pcs-05-03-measurement-and-psychometrics-how-psychologists/' },
     ],
   },
   {
