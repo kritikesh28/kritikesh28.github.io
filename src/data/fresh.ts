@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Behavioural Sciences done, Philosophy, Ethics & Logic next', hi: 'पेड़ पर ताज़ा: व्यवहार विज्ञान पूरा, अब दर्शन, नीति और तर्क',
     lines: [
+      { en: 'Non-classical logics: three truth values, fuzzy subways, intuitionism and logics that tolerate contradiction', hi: 'गैर-शास्त्रीय तर्कशास्त्र: तीन सत्य-मान, फ़ज़ी मेट्रो, अंतर्ज्ञानवाद और विरोधाभास सहने वाले तर्कशास्त्र', to: '/library/map/philosophy/pel-04-04-non-classical-logics-what-happens-when-a/' },
       { en: 'Modal and temporal logic: possible worlds, the sea battle, model checking and the muddy children', hi: 'मोडल और कालिक तर्कशास्त्र: संभव जगत, समुद्री युद्ध, मॉडल जाँच और कीचड़ से सने बच्चे', to: '/library/map/philosophy/pel-04-03-modal-and-temporal-logic-how-logic-reasons-about/' },
       { en: 'Informal logic: Toulmin, fallacies, Nyaya debate and lateral reading', hi: 'अनौपचारिक तर्कशास्त्र: टूलमिन, तर्कदोष, न्याय वाद और पार्श्व पठन', to: '/library/map/philosophy/pel-04-02-informal-logic-and-critical-thinking-what-makes/' },
       { en: 'Classical logic: Chrysippus, the first truth table, the Tortoise and Achilles and the horse head', hi: 'शास्त्रीय तर्कशास्त्र: क्रिसिपस, पहली सत्य-सारणी, कछुआ और अकिलीज़ और घोड़े का सिर', to: '/library/map/philosophy/pel-04-01-classical-logic-how-propositional-logic-and/' },
       { en: 'Normative ethics: the drowning child, the trolley problem, the Gita and the Good Samaritan', hi: 'मानकीय नीतिशास्त्र: डूबता बच्चा, ट्रॉली समस्या, गीता और अच्छा सामरी', to: '/library/map/philosophy/pel-03-03-normative-ethics-whether-right-actions-are-those/' },
-      { en: 'Metaethics: Moore, Mackie, Ayer, Darius and the Mimamsa view of duty', hi: 'अधिनीतिशास्त्र: मूर, मैकी, एयर, दारा और कर्तव्य पर मीमांसा का मत', to: '/library/map/philosophy/pel-03-02-metaethics-whether-there-are-moral-facts-what-we/' },
     ],
   },
   {
