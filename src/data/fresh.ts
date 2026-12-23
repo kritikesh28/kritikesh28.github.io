@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Geography done, Environment next', hi: 'पेड़ पर ताज़ा: भूगोल पूरा, अब पर्यावरण',
     lines: [
+      { en: 'Climate impacts and adaptation: heat action plans, cyclone shelters and the loss and damage fund', hi: 'जलवायु प्रभाव और अनुकूलन: ताप कार्य योजनाएँ, चक्रवात आश्रय और हानि व क्षति कोष', to: '/library/map/environment/ess-02-02-climate-impacts-and-adaptation-living-with-a/' },
+      { en: 'Climate dynamics: the greenhouse effect, El Nino and the monsoon, and a warming planet', hi: 'जलवायु गतिकी: ग्रीनहाउस प्रभाव, अल नीनो और मानसून, और गर्म होता ग्रह', to: '/library/map/environment/ess-02-01-climate-dynamics-how-sunlight-air-and-oceans/' },
       { en: 'Species conservation: condors, vultures, bustards and cheetahs pulled back from the brink', hi: 'प्रजाति संरक्षण: कगार से लौटाए गए कोंडोर, गिद्ध, गोडावण और चीते', to: '/library/map/environment/ess-01-04-species-conservation-saving-animals-and-plants/' },
       { en: 'Protected areas: from Yellowstone in 1872 to Indian parks, tiger reserves and Gir lions', hi: 'संरक्षित क्षेत्र: 1872 के येलोस्टोन से भारत के उद्यानों, बाघ अभयारण्यों और गिर के शेरों तक', to: '/library/map/environment/ess-01-03-protected-area-management-running-national-parks/' },
       { en: 'Ecosystem restoration: wolves back in Yellowstone, the UN Decade, and the Aravalli Green Wall', hi: 'पारितंत्र बहाली: येलोस्टोन में लौटे भेड़िये, संयुक्त राष्ट्र दशक और अरावली हरित दीवार', to: '/library/map/environment/ess-01-02-ecosystem-restoration-helping-damaged-nature/' },
-      { en: 'Conservation planning: how reserves, corridors and 30 by 30 are designed', hi: 'संरक्षण योजना: अभयारण्य, गलियारे और 30 बाय 30 कैसे बनते हैं', to: '/library/map/environment/ess-01-01-conservation-planning-choosing-designing-and/' },
-      { en: 'Spectral signatures and indices: why leaves glow in infrared and how NDVI watches crops', hi: 'वर्णक्रमीय चिह्न और सूचकांक: पत्तियाँ अवरक्त में क्यों चमकती हैं और NDVI फ़सलों पर कैसे नज़र रखता है', to: '/library/map/geography/ggp-07-05-spectral-signatures-and-indices-how-light/' },
     ],
   },
   {
