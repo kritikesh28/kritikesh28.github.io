@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Environment done, Agriculture next', hi: 'पेड़ पर ताज़ा: पर्यावरण पूरा, अब खेती',
     lines: [
+      { en: 'Forest ecology: how forests live, breathe and renew themselves', hi: 'वन पारिस्थितिकी: वन कैसे जीते, साँस लेते और ख़ुद को नया करते हैं', to: '/library/map/agriculture/aff-07-01-forest-ecology-how-forests-live-breathe-and/' },
       { en: 'Sustainable fisheries management: catching fish today, keeping fish for tomorrow', hi: 'टिकाऊ मत्स्य प्रबंधन: आज मछली पकड़ना, कल के लिए मछली बचाना', to: '/library/map/agriculture/aff-06-06-sustainable-fisheries-management-catching-fish/' },
       { en: 'Marine aquaculture: farming salmon, shellfish and seaweed in the sea', hi: 'समुद्री जलीय कृषि: समुद्र में सैल्मन, शंख-सीपी और समुद्री शैवाल की खेती', to: '/library/map/agriculture/aff-06-05-marine-aquaculture-farming-salmon-shellfish-and/' },
       { en: 'Freshwater aquaculture: farming carp, catfish and tilapia', hi: 'मीठे पानी की जलीय कृषि: कार्प, कैटफ़िश और तिलापिया का पालन', to: '/library/map/agriculture/aff-06-04-freshwater-aquaculture-farming-carp-catfish-and/' },
       { en: 'Fisheries economics and governance: who gets to catch the fish', hi: 'मत्स्यिकी अर्थशास्त्र और शासन: मछली पकड़ने का हक़ किसे मिलता है', to: '/library/map/agriculture/aff-06-03-fisheries-economics-and-governance-who-gets-to/' },
-      { en: 'Fish biology and stock assessment: counting fish we cannot see', hi: 'मछली जीवविज्ञान और भंडार आकलन: उन मछलियों की गिनती जिन्हें हम देख नहीं सकते', to: '/library/map/agriculture/aff-06-02-fish-biology-and-stock-assessment-counting-fish/' },
     ],
   },
   {
