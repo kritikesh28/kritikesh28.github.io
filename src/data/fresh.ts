@@ -10,7 +10,7 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Psychology done, Behavioural Sciences next', hi: 'पेड़ पर ताज़ा: मनोविज्ञान पूरा, अब व्यवहार विज्ञान',
+    en: 'Fresh on the tree: Behavioural Sciences done, Philosophy, Ethics & Logic next', hi: 'पेड़ पर ताज़ा: व्यवहार विज्ञान पूरा, अब दर्शन, नीति और तर्क',
     lines: [
       { en: 'Work design', hi: 'कार्य डिज़ाइन', to: '/library/map/behaviour/beh-05-04-work-design-how-scientific-management-split-work/' },
       { en: 'Safety and human error', hi: 'सुरक्षा और मानवीय त्रुटि', to: '/library/map/behaviour/beh-05-03-safety-and-human-error-why-people-make-mistakes/' },
