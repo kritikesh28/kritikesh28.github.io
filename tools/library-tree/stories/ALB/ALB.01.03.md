@@ -29,7 +29,7 @@ The seven principles are **equitable use**, design that is useful and appealing 
 
 ## How do laws make buildings accessible?
 
-**Short answer:** Many countries now require public buildings, streets and transport to be accessible. Internationally, the **UN Convention on the Rights of Persons with Disabilities** obliges states to remove barriers in buildings, roads, transport and information. In the United States, the **Americans with Disabilities Act** of 1990 required features such as kerb cuts. In India, the **Rights of Persons with Disabilities Act, 2016** makes accessibility standards binding, links building permissions to them, and sets deadlines for existing buildings; in November 2024 the Supreme Court ordered the government to turn its largely advisory standards into mandatory rules.
+**Short answer:** Many countries now require public buildings, streets and transport to be accessible. Internationally, the **UN Convention on the Rights of Persons with Disabilities** obliges states to remove barriers in buildings, roads, transport and information. In the United States, the **Americans with Disabilities Act** of 1990 required features such as kerb cuts. In India, the **Rights of Persons with Disabilities Act, 2016** makes accessibility standards binding and links building permissions to them; in November 2024 the Supreme Court ordered the government to turn its largely advisory standards into mandatory rules.
 
 ### Which laws require accessible buildings?
 
