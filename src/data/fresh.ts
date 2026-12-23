@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Architecture done, Mind & Meaning next', hi: 'पेड़ पर ताज़ा: वास्तुकला पूरी, अब मन और अर्थ',
     lines: [
+      { en: 'Self-regulated learning: how learners take charge of their own learning', hi: 'आत्म-नियमित सीखना: शिक्षार्थी अपने सीखने की बागडोर कैसे सँभालते हैं', to: '/library/map/psychology/pcs-04-03-self-regulated-learning-how-learners-take-charge/' },
       { en: 'Learning sciences: what research says about how we learn best', hi: 'सीखने का विज्ञान: शोध बताता है कि हम सबसे अच्छा कैसे सीखते हैं', to: '/library/map/psychology/pcs-04-02-learning-sciences-what-research-says-about-how/' },
       { en: 'Learning motivation: what makes students want to learn', hi: 'सीखने की प्रेरणा: विद्यार्थियों में सीखने की चाह क्या जगाता है', to: '/library/map/psychology/pcs-04-01-learning-motivation-what-makes-students-want-to/' },
       { en: 'Social and emotional development: how children learn to feel, care and get along', hi: 'सामाजिक और भावनात्मक विकास: बच्चे महसूस करना, परवाह करना और मिलजुलकर रहना कैसे सीखते हैं', to: '/library/map/psychology/pcs-03-05-social-and-emotional-development-how-children/' },
       { en: 'Early childhood: why the first years shape a lifetime', hi: 'शुरुआती बचपन: पहले वर्ष पूरे जीवन को कैसे आकार देते हैं', to: '/library/map/psychology/pcs-03-04-early-childhood-why-the-first-years-shape-a/' },
-      { en: 'Cognitive development: how children build a mind', hi: 'संज्ञानात्मक विकास: बच्चे अपना मन कैसे गढ़ते हैं', to: '/library/map/psychology/pcs-03-03-cognitive-development-how-children-build-a-mind/' },
     ],
   },
   {
