@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Agriculture done, Architecture next', hi: 'पेड़ पर ताज़ा: खेती पूरी, अब वास्तुकला',
     lines: [
+      { en: 'Street design and walkability', hi: 'गली डिज़ाइन और पैदल चलने योग्यता', to: '/library/map/architecture/alb-06-04-street-design-and-walkability-designing-streets/' },
       { en: 'Regional and metropolitan planning', hi: 'क्षेत्रीय और महानगरीय योजना', to: '/library/map/architecture/alb-06-03-regional-and-metropolitan-planning-planning/' },
       { en: 'Land-use planning', hi: 'भूमि उपयोग योजना', to: '/library/map/architecture/alb-06-02-land-use-planning-deciding-what-each-piece-of/' },
       { en: 'Housing and neighbourhood planning', hi: 'आवास और मोहल्ला योजना', to: '/library/map/architecture/alb-06-01-housing-and-neighbourhood-planning-shaping-where/' },
       { en: 'Public-space design', hi: 'सार्वजनिक स्थल डिज़ाइन', to: '/library/map/architecture/alb-05-05-public-space-design-making-squares-plazas-and/' },
-      { en: 'Planting design', hi: 'रोपण डिज़ाइन', to: '/library/map/architecture/alb-05-04-planting-design-choosing-and-arranging-plants-in/' },
     ],
   },
   {
