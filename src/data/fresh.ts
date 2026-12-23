@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Earth sciences done, Geography next', hi: 'पेड़ पर ताज़ा: पृथ्वी विज्ञान पूरा, अब भूगोल',
     lines: [
+      { en: 'Satellite image processing: from raw pixels and clouds to Earth Engine and Bhuvan', hi: 'उपग्रह छवि संसाधन: कच्चे पिक्सेलों और बादलों से अर्थ इंजन और भुवन तक', to: '/library/map/geography/ggp-07-04-satellite-image-processing-from-raw-pixels-to/' },
+      { en: 'Photogrammetry: from Laussedat and Cartosat-1 to drones mapping Indian villages', hi: 'फ़ोटोग्रामेट्री: लोसेदा और कार्टोसैट-1 से भारतीय गाँवों का मानचित्रण करते ड्रोन तक', to: '/library/map/geography/ggp-07-03-photogrammetry-turning-photographs-into-maps-and/' },
       { en: 'Lidar and radar: lost cities under the jungle, NISAR and a sinking Joshimath', hi: 'लाइडार और रडार: जंगल के नीचे खोए शहर, निसार और धँसता जोशीमठ', to: '/library/map/geography/ggp-07-02-lidar-and-radar-remote-sensing-seeing-through/' },
       { en: 'Image classification: how computers turn satellite images into land-cover maps', hi: 'छवि वर्गीकरण: कंप्यूटर उपग्रह छवियों को भूमि आवरण के नक्शों में कैसे बदलते हैं', to: '/library/map/geography/ggp-07-01-image-classification-how-computers-turn/' },
       { en: 'Urban and regional planning: from garden cities and Chandigarh to Delhi master plans', hi: 'नगरीय और प्रादेशिक नियोजन: गार्डन सिटी और चंडीगढ़ से दिल्ली के मास्टर प्लान तक', to: '/library/map/geography/ggp-06-04-urban-and-regional-planning-how-cities-and/' },
-      { en: 'Spatial interaction models: how gravity models predict flows of people and trade', hi: 'स्थानिक अंतःक्रिया मॉडल: गुरुत्व मॉडल लोगों और व्यापार के प्रवाह का पूर्वानुमान कैसे लगाते हैं', to: '/library/map/geography/ggp-06-03-spatial-interaction-models-how-geographers/' },
-      { en: 'Regional development: Myrdal and cumulative causation, southern states at 30 percent of GDP, and 112 aspirational districts', hi: 'प्रादेशिक विकास: मिर्डल और संचयी कार्य-कारण, GDP में दक्षिणी राज्यों का 30 प्रतिशत, और 112 आकांक्षी ज़िले', to: '/library/map/geography/ggp-06-02-regional-development-why-some-regions-prosper/' },
     ],
   },
   {
