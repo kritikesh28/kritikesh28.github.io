@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Architecture done, Mind & Meaning next', hi: 'पेड़ पर ताज़ा: वास्तुकला पूरी, अब मन और अर्थ',
     lines: [
+      { en: 'Occupational health psychology', hi: 'व्यावसायिक स्वास्थ्य मनोविज्ञान', to: '/library/map/psychology/pcs-09-02-occupational-health-psychology-what-makes-work/' },
       { en: 'Human performance', hi: 'मानव प्रदर्शन', to: '/library/map/psychology/pcs-09-01-human-performance-designing-work-around-people/' },
       { en: 'Social influence', hi: 'सामाजिक प्रभाव', to: '/library/map/psychology/pcs-08-05-social-influence-why-people-conform-comply-and/' },
       { en: 'Social cognition', hi: 'सामाजिक संज्ञान', to: '/library/map/psychology/pcs-08-04-social-cognition-how-we-explain-other-people/' },
       { en: 'Prejudice and stereotyping', hi: 'पूर्वाग्रह और रूढ़िबद्धता', to: '/library/map/psychology/pcs-08-03-prejudice-and-stereotyping-where-biased-beliefs/' },
-      { en: 'Groups and intergroup relations', hi: 'समूह और अंतर-समूह संबंध', to: '/library/map/psychology/pcs-08-02-groups-and-intergroup-relations-how-us-and-them/' },
     ],
   },
   {
