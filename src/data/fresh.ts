@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Psychology done, Behavioural Sciences next', hi: 'पेड़ पर ताज़ा: मनोविज्ञान पूरा, अब व्यवहार विज्ञान',
     lines: [
+      { en: 'Applied behaviour analysis', hi: 'व्यावहारिक व्यवहार विश्लेषण', to: '/library/map/behaviour/beh-01-01-applied-behaviour-analysis-how-principles-of/' },
       { en: 'Personnel selection', hi: 'कर्मचारी चयन', to: '/library/map/psychology/pcs-09-04-personnel-selection-which-hiring-methods-predict/' },
       { en: 'Organisational behaviour', hi: 'संगठनात्मक व्यवहार', to: '/library/map/psychology/pcs-09-03-organisational-behaviour-what-motivates-people/' },
       { en: 'Occupational health psychology', hi: 'व्यावसायिक स्वास्थ्य मनोविज्ञान', to: '/library/map/psychology/pcs-09-02-occupational-health-psychology-what-makes-work/' },
       { en: 'Human performance', hi: 'मानव प्रदर्शन', to: '/library/map/psychology/pcs-09-01-human-performance-designing-work-around-people/' },
-      { en: 'Social influence', hi: 'सामाजिक प्रभाव', to: '/library/map/psychology/pcs-08-05-social-influence-why-people-conform-comply-and/' },
     ],
   },
   {
