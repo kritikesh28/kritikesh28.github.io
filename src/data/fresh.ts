@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Geography done, Environment next', hi: 'पेड़ पर ताज़ा: भूगोल पूरा, अब पर्यावरण',
     lines: [
+      { en: 'Circular economy: keeping materials in use', hi: 'चक्रीय अर्थव्यवस्था: सामग्री को उपयोग में बनाए रखना', to: '/library/map/environment/ess-07-01-circular-economy-keeping-materials-in-use/' },
+      { en: 'Terrestrial environments: forests, grasslands, deserts and soils', hi: 'स्थलीय पर्यावरण: जंगल, घास के मैदान, रेगिस्तान और मिट्टी', to: '/library/map/environment/ess-06-04-terrestrial-environments-forests-grasslands/' },
       { en: 'Marine environments: the oceans that cover most of our planet', hi: 'समुद्री पर्यावरण: हमारे ग्रह के अधिकांश भाग को ढकने वाले महासागर', to: '/library/map/environment/ess-06-03-marine-environments-the-oceans-that-cover-most/' },
       { en: 'Freshwater environments: rivers, lakes and wetlands', hi: 'मीठे पानी के पर्यावरण: नदियाँ, झीलें और आर्द्रभूमियाँ', to: '/library/map/environment/ess-06-02-freshwater-environments-rivers-lakes-and/' },
       { en: 'Atmospheric environment: the thin shell of air around Earth', hi: 'वायुमंडलीय पर्यावरण: पृथ्वी के चारों ओर हवा का पतला आवरण', to: '/library/map/environment/ess-06-01-atmospheric-environment-the-thin-shell-of-air/' },
-      { en: 'Pollution prevention and control: at the source and the pipe', hi: 'प्रदूषण निवारण और नियंत्रण: स्रोत पर और पाइप पर', to: '/library/map/environment/ess-05-04-pollution-prevention-and-control-stopping/' },
-      { en: 'Life-cycle assessment: a product footprint from cradle to grave', hi: 'जीवन-चक्र आकलन: पालने से क़ब्र तक उत्पाद का पदचिह्न', to: '/library/map/environment/ess-05-03-life-cycle-assessment-measuring-a-product-s/' },
     ],
   },
   {
