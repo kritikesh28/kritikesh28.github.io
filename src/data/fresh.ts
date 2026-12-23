@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Agriculture done, Architecture next', hi: 'पेड़ पर ताज़ा: खेती पूरी, अब वास्तुकला',
     lines: [
+      { en: 'Landscape planning', hi: 'भू-दृश्य योजना', to: '/library/map/architecture/alb-05-03-landscape-planning-caring-for-whole-regions-of/' },
       { en: 'Garden history and design', hi: 'बगीचों का इतिहास और डिज़ाइन', to: '/library/map/architecture/alb-05-02-garden-history-and-design-how-gardens-have-been/' },
       { en: 'Ecological landscape design', hi: 'पारिस्थितिक भू-दृश्य डिज़ाइन', to: '/library/map/architecture/alb-05-01-ecological-landscape-design-designing-land-to/' },
       { en: 'Quality, safety and site management', hi: 'गुणवत्ता, सुरक्षा और साइट प्रबंधन', to: '/library/map/architecture/alb-04-05-quality-safety-and-site-management-how-buildings/' },
       { en: 'Project planning and controls: how construction projects are scheduled and kept on track', hi: 'परियोजना योजना और नियंत्रण: निर्माण परियोजनाओं की समय-सारणी कैसे बनती और उन्हें पटरी पर कैसे रखा जाता है', to: '/library/map/architecture/alb-04-04-project-planning-and-controls-how-construction/' },
-      { en: 'Construction economics: how the cost of buildings is estimated, controlled and kept good value', hi: 'निर्माण अर्थशास्त्र: इमारतों की लागत का अनुमान, नियंत्रण और उसका अच्छा मूल्य कैसे सुनिश्चित होता है', to: '/library/map/architecture/alb-04-03-construction-economics-how-the-cost-of-buildings/' },
     ],
   },
   {
