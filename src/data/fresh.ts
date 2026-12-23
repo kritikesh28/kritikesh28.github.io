@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Environment done, Agriculture next', hi: 'पेड़ पर ताज़ा: पर्यावरण पूरा, अब खेती',
     lines: [
+      { en: 'Crop ecology: how crops live with climate, soil and each other', hi: 'फ़सल पारिस्थितिकी: फ़सलें जलवायु, मिट्टी और एक-दूसरे के साथ कैसे रहती हैं', to: '/library/map/agriculture/aff-04-01-crop-ecology-how-crops-live-with-climate-soil/' },
+      { en: 'Soil health and nutrient cycling: the living ground beneath every harvest', hi: 'मिट्टी का स्वास्थ्य और पोषक चक्र: हर फ़सल के नीचे की जीवित ज़मीन', to: '/library/map/agriculture/aff-03-05-soil-health-and-nutrient-cycling-the-living/' },
       { en: 'Organic agriculture: farming without synthetic chemicals', hi: 'जैविक खेती: कृत्रिम रसायनों के बिना खेती', to: '/library/map/agriculture/aff-03-04-organic-agriculture-farming-without-synthetic/' },
       { en: 'Integrated pest management: controlling pests with the least harm', hi: 'समेकित कीट प्रबंधन: कम से कम नुक़सान के साथ कीट नियंत्रण', to: '/library/map/agriculture/aff-03-03-integrated-pest-management-controlling-pests/' },
       { en: 'Biodiversity in farming landscapes: the life farms depend on', hi: 'खेती के परिदृश्यों में जैव विविधता: वह जीवन जिस पर खेत टिके हैं', to: '/library/map/agriculture/aff-03-02-biodiversity-in-farming-landscapes-the-wild-and/' },
-      { en: 'Agroforestry systems: trees together with crops and livestock', hi: 'कृषि वानिकी प्रणालियाँ: फ़सलों और पशुओं के साथ पेड़', to: '/library/map/agriculture/aff-03-01-agroforestry-systems-growing-trees-together-with/' },
-      { en: 'Precision agriculture systems: the right input in the right place', hi: 'सटीक कृषि प्रणालियाँ: सही जगह पर सही आदान', to: '/library/map/agriculture/aff-02-06-precision-agriculture-systems-the-right-input-in/' },
     ],
   },
   {
