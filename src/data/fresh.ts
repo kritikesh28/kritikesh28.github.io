@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Architecture done, Mind & Meaning next', hi: 'पेड़ पर ताज़ा: वास्तुकला पूरी, अब मन और अर्थ',
     lines: [
+      { en: 'Attention: how the mind chooses what to notice', hi: 'ध्यान: मन कैसे चुनता है कि क्या देखें', to: '/library/map/psychology/pcs-02-01-attention-how-the-mind-chooses-what-to-notice/' },
       { en: 'Psychopathology: understanding mental disorders', hi: 'मनोविकृति विज्ञान: मानसिक विकारों की समझ', to: '/library/map/psychology/pcs-01-05-psychopathology-understanding-mental-disorders/' },
       { en: 'Evidence-based psychotherapy', hi: 'प्रमाण-आधारित मनोचिकित्सा', to: '/library/map/psychology/pcs-01-04-evidence-based-psychotherapy-knowing-which/' },
       { en: 'Counselling theories and practice', hi: 'परामर्श के सिद्धांत और अभ्यास', to: '/library/map/psychology/pcs-01-03-counselling-theories-and-practice-helping-people/' },
       { en: 'Cognitive behavioural approaches', hi: 'संज्ञानात्मक व्यवहार दृष्टिकोण', to: '/library/map/psychology/pcs-01-02-cognitive-behavioural-approaches-changing/' },
-      { en: 'Assessment and diagnosis in psychology', hi: 'मनोविज्ञान में आकलन और निदान', to: '/library/map/psychology/pcs-01-01-assessment-and-diagnosis-understanding-what-is/' },
     ],
   },
   {
