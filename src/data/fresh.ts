@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Architecture done, Mind & Meaning next', hi: 'पेड़ पर ताज़ा: वास्तुकला पूरी, अब मन और अर्थ',
     lines: [
+      { en: 'Counselling theories and practice', hi: 'परामर्श के सिद्धांत और अभ्यास', to: '/library/map/psychology/pcs-01-03-counselling-theories-and-practice-helping-people/' },
       { en: 'Cognitive behavioural approaches', hi: 'संज्ञानात्मक व्यवहार दृष्टिकोण', to: '/library/map/psychology/pcs-01-02-cognitive-behavioural-approaches-changing/' },
       { en: 'Assessment and diagnosis in psychology', hi: 'मनोविज्ञान में आकलन और निदान', to: '/library/map/psychology/pcs-01-01-assessment-and-diagnosis-understanding-what-is/' },
       { en: 'Sustainable building materials', hi: 'टिकाऊ भवन सामग्री', to: '/library/map/architecture/alb-07-04-sustainable-building-materials-building-with/' },
       { en: 'Structural systems', hi: 'संरचनात्मक प्रणालियाँ', to: '/library/map/architecture/alb-07-03-structural-systems-how-buildings-carry-their/' },
-      { en: 'Façade engineering', hi: 'अग्रभाग अभियांत्रिकी', to: '/library/map/architecture/alb-07-02-fa-ade-engineering-designing-the-skin-of-a/' },
     ],
   },
   {
