@@ -13,7 +13,7 @@ export const NEW_COURSES: Course[] = [
     field: 'GGP', growing: true,
     k: ['New course · Geography', 'नया कोर्स · भूगोल'],
     title: ['Geography, geospatial science and planning, the full story', 'भूगोल, भू-स्थानिक विज्ञान और नियोजन की पूरी कहानी'],
-    text: ['From the London Tube map to cholera in Soho and a virus tracker viewed billions of times: cartography from map design, projections and thematic maps to telling stories with maps, and geodesy from coordinates and datums to satellite navigation and surveying, and GIS from data quality to spatial statistics, plus cultural geography so far, more branches coming.', 'लंदन के ट्यूब नक्शे से सोहो के हैजे और अरबों बार देखे गए वायरस ट्रैकर तक: नक्शों के डिज़ाइन, प्रक्षेपों और विषयगत नक्शों से नक्शों से कहानी कहने तक मानचित्रकला, और निर्देशांकों और डेटम से उपग्रह नौवहन और सर्वेक्षण तक भूगणित, और आँकड़ों की गुणवत्ता से स्थानिक सांख्यिकी तक GIS, साथ में सांस्कृतिक भूगोल, और शाखाएँ आ रही हैं।'],
+    text: ['From the London Tube map to cholera in Soho and a virus tracker viewed billions of times: cartography from map design, projections and thematic maps to telling stories with maps, and geodesy from coordinates and datums to satellite navigation and surveying, and GIS from data quality to spatial statistics, plus human geography from culture to economy and health so far, more branches coming.', 'लंदन के ट्यूब नक्शे से सोहो के हैजे और अरबों बार देखे गए वायरस ट्रैकर तक: नक्शों के डिज़ाइन, प्रक्षेपों और विषयगत नक्शों से नक्शों से कहानी कहने तक मानचित्रकला, और निर्देशांकों और डेटम से उपग्रह नौवहन और सर्वेक्षण तक भूगणित, और आँकड़ों की गुणवत्ता से स्थानिक सांख्यिकी तक GIS, साथ में संस्कृति से अर्थव्यवस्था और स्वास्थ्य तक मानव भूगोल, और शाखाएँ आ रही हैं।'],
   },
   {
     field: 'ESG',
