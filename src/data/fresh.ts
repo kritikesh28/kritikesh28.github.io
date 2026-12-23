@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Earth sciences done, Geography next', hi: 'पेड़ पर ताज़ा: पृथ्वी विज्ञान पूरा, अब भूगोल',
     lines: [
+      { en: 'Von Thünen rings, Krugman and Bengaluru: why wealth and work cluster', hi: 'फ़ॉन थ्यूनेन के वलय, क्रुगमैन और बेंगलुरु: धन और काम कुछ जगहों पर क्यों जुटते हैं', to: '/library/map/geography/ggp-04-02-economic-geography-why-wealth-and-work-cluster/' },
+      { en: 'Malaria maps, kala-azar and dirty air: health geography', hi: 'मलेरिया के नक्शे, काला-अज़ार और ज़हरीली हवा: स्वास्थ्य भूगोल', to: '/library/map/geography/ggp-04-03-health-geography-where-we-live-and-how-long-we/' },
       { en: 'Moran, hotspots and the Texas sharpshooter: spatial statistics', hi: 'मोरान, हॉटस्पॉट और टेक्सास का निशानेबाज़: स्थानिक सांख्यिकी', to: '/library/map/geography/ggp-03-05-spatial-statistics-telling-real-patterns-from/' },
       { en: 'Sauer, Tuan and 19,500 mother tongues: cultural geography', hi: 'सावर, तुआन और 19,500 मातृभाषाएँ: सांस्कृतिक भूगोल', to: '/library/map/geography/ggp-04-01-cultural-geography-how-people-shape-and-give/' },
       { en: 'McHarg overlays, a Dijkstra café and kriging: how GIS analysis asks questions of maps', hi: 'मैकहार्ग के ओवरले, डाइक्स्ट्रा का कैफ़े और क्रिगिंग: GIS विश्लेषण नक्शों से सवाल कैसे पूछता है', to: '/library/map/geography/ggp-03-03-gis-analysis-and-modelling-asking-questions-of/' },
-      { en: "From Canada's land inventory to QGIS and the cloud: GIS software and workflows", hi: 'कनाडा की भूमि सूची से QGIS और क्लाउड तक: GIS सॉफ़्टवेयर और कार्यप्रवाह', to: '/library/map/geography/ggp-03-04-gis-software-and-workflows-from-mainframes-to/' },
-      { en: 'A Kansas farm, a river island and volunteer maps: how good is spatial data?', hi: 'कैनसस का एक फ़ार्म, नदी का एक द्वीप और स्वयंसेवी नक्शे: स्थानिक आँकड़े कितने अच्छे हैं?', to: '/library/map/geography/ggp-03-01-spatial-data-quality-how-good-is-the-map-in-your/' },
     ],
   },
   {
