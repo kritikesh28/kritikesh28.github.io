@@ -10,6 +10,13 @@ type Course = { field?: string; href?: string; growing?: boolean; k: [string, st
 
 export const NEW_COURSES: Course[] = [
   {
+    field: 'AFF',
+    growing: true,
+    k: ['New course · Agriculture', 'नया कोर्स · खेती'],
+    title: ['Agriculture, forestry and fisheries, the full story', 'खेती, जंगल और मछली पालन की पूरी कहानी'],
+    text: ['From a Chicago grain exchange founded in 1848 and world food prices at a record high in March 2022 to an online market linking 1,656 Indian mandis and an average farm that shrank below one hectare: how farm markets and prices work and how farmers plan and manage their farms so far, more branches coming.', '1848 में बने शिकागो के अनाज बाज़ार और मार्च 2022 में रिकॉर्ड ऊँचाई पर पहुँची विश्व खाद्य क़ीमतों से 1,656 भारतीय मंडियों को जोड़ने वाले ऑनलाइन बाज़ार और एक हेक्टेयर से छोटे हो चुके औसत खेत तक: कृषि बाज़ार और क़ीमतें कैसे काम करती हैं और किसान अपने खेतों की योजना और प्रबंधन कैसे करते हैं, और शाखाएँ आ रही हैं।'],
+  },
+  {
     field: 'ESS',
     k: ['New course · Environment', 'नया कोर्स · पर्यावरण'],
     title: ['Environmental and sustainability sciences, the full story', 'पर्यावरण और सततता विज्ञान की पूरी कहानी'],
