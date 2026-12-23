@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Environment done, Agriculture next', hi: 'पेड़ पर ताज़ा: पर्यावरण पूरा, अब खेती',
     lines: [
+      { en: 'Controlled-environment agriculture: farming under glass, plastic and LEDs', hi: 'नियंत्रित-पर्यावरण कृषि: काँच, प्लास्टिक और LED के नीचे खेती', to: '/library/map/agriculture/aff-02-02-controlled-environment-agriculture-farming-under/' },
+      { en: 'Agricultural machinery: from the seed drill to the self-driving tractor', hi: 'कृषि मशीनें: बीज ड्रिल से बिना चालक के ट्रैक्टर तक', to: '/library/map/agriculture/aff-02-01-agricultural-machinery-from-the-seed-drill-to/' },
       { en: 'Land tenure and rural institutions: who holds the land', hi: 'भूमि काश्तकारी और ग्रामीण संस्थाएँ: ज़मीन किसके पास है', to: '/library/map/agriculture/aff-01-04-land-tenure-and-rural-institutions-who-holds-the/' },
       { en: 'Food security and agricultural trade: feeding a nation and the world', hi: 'खाद्य सुरक्षा और कृषि व्यापार: देश और दुनिया का पेट भरना', to: '/library/map/agriculture/aff-01-03-food-security-and-agricultural-trade-feeding-a/' },
       { en: 'Farm management: running a farm as a business', hi: 'कृषि प्रबंधन: खेत को व्यवसाय की तरह चलाना', to: '/library/map/agriculture/aff-01-02-farm-management-running-a-farm-as-a-business/' },
-      { en: 'Agricultural markets and prices: from the mandi to the trading floor', hi: 'कृषि बाज़ार और क़ीमतें: मंडी से वायदा बाज़ार तक', to: '/library/map/agriculture/aff-01-01-agricultural-markets-and-prices-from-the-village/' },
-      { en: 'Waste management and recovery: from dumps to resources', hi: 'कचरा प्रबंधन और पुनर्प्राप्ति: कूड़े के ढेर से संसाधन तक', to: '/library/map/environment/ess-07-04-waste-management-and-recovery-from-rubbish-dumps/' },
     ],
   },
   {
