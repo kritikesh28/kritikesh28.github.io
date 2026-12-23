@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Agriculture done, Architecture next', hi: 'पेड़ पर ताज़ा: खेती पूरी, अब वास्तुकला',
     lines: [
+      { en: 'Quality, safety and site management', hi: 'गुणवत्ता, सुरक्षा और साइट प्रबंधन', to: '/library/map/architecture/alb-04-05-quality-safety-and-site-management-how-buildings/' },
       { en: 'Project planning and controls: how construction projects are scheduled and kept on track', hi: 'परियोजना योजना और नियंत्रण: निर्माण परियोजनाओं की समय-सारणी कैसे बनती और उन्हें पटरी पर कैसे रखा जाता है', to: '/library/map/architecture/alb-04-04-project-planning-and-controls-how-construction/' },
       { en: 'Construction economics: how the cost of buildings is estimated, controlled and kept good value', hi: 'निर्माण अर्थशास्त्र: इमारतों की लागत का अनुमान, नियंत्रण और उसका अच्छा मूल्य कैसे सुनिश्चित होता है', to: '/library/map/architecture/alb-04-03-construction-economics-how-the-cost-of-buildings/' },
       { en: 'Construction contracts and procurement: how clients choose builders and share the risks', hi: 'निर्माण अनुबंध और ख़रीद: ग्राहक बिल्डर कैसे चुनते और जोखिम कैसे बाँटते हैं', to: '/library/map/architecture/alb-04-02-construction-contracts-and-procurement-how/' },
       { en: 'Building information modelling: how digital models help design, build and run buildings', hi: 'बिल्डिंग इन्फ़ॉर्मेशन मॉडलिंग: डिजिटल मॉडल इमारतों को डिज़ाइन करने, बनाने और चलाने में कैसे मदद करते हैं', to: '/library/map/architecture/alb-04-01-building-information-modelling-how-digital/' },
-      { en: 'Thermal comfort: what makes people feel neither too hot nor too cold indoors', hi: 'तापीय आराम: लोगों को भीतर न ज़्यादा गर्मी न ज़्यादा ठंड किससे महसूस होती है', to: '/library/map/architecture/alb-03-06-thermal-comfort-what-makes-people-feel-neither/' },
     ],
   },
   {
