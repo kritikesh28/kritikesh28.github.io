@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Behavioural Sciences done, Philosophy, Ethics & Logic next', hi: 'पेड़ पर ताज़ा: व्यवहार विज्ञान पूरा, अब दर्शन, नीति और तर्क',
     lines: [
+      { en: 'Classical logic: Chrysippus, the first truth table, the Tortoise and Achilles and the horse head', hi: 'शास्त्रीय तर्कशास्त्र: क्रिसिपस, पहली सत्य-सारणी, कछुआ और अकिलीज़ और घोड़े का सिर', to: '/library/map/philosophy/pel-04-01-classical-logic-how-propositional-logic-and/' },
       { en: 'Normative ethics: the drowning child, the trolley problem, the Gita and the Good Samaritan', hi: 'मानकीय नीतिशास्त्र: डूबता बच्चा, ट्रॉली समस्या, गीता और अच्छा सामरी', to: '/library/map/philosophy/pel-03-03-normative-ethics-whether-right-actions-are-those/' },
       { en: 'Metaethics: Moore, Mackie, Ayer, Darius and the Mimamsa view of duty', hi: 'अधिनीतिशास्त्र: मूर, मैकी, एयर, दारा और कर्तव्य पर मीमांसा का मत', to: '/library/map/philosophy/pel-03-02-metaethics-whether-there-are-moral-facts-what-we/' },
       { en: 'Applied ethics: the God Committee, rivers as persons, Citicorp Center and fair algorithms', hi: 'व्यावहारिक नीतिशास्त्र: गॉड कमेटी, व्यक्ति बनी नदियाँ, सिटीकॉर्प सेंटर और निष्पक्ष एल्गोरिद्म', to: '/library/map/philosophy/pel-03-01-applied-ethics-how-ethicists-weigh-new-powers/' },
       { en: 'Testimony: Reid and Hume, echo chambers and epistemic injustice', hi: 'गवाही: रीड और ह्यूम, इको चैंबर और ज्ञानमीमांसीय अन्याय', to: '/library/map/philosophy/pel-02-04-testimony-and-social-epistemology-when-it-is/' },
-      { en: 'Skepticism: Pyrrho, Jayarashi, the brain in a vat and a proof by two hands', hi: 'संशयवाद: पिर्हो, जयराशि, बर्तन में मस्तिष्क और मूर के दो हाथ', to: '/library/map/philosophy/pel-02-03-skepticism-how-ancient-greek-and-indian-sceptics/' },
     ],
   },
   {
