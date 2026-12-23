@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Architecture done, Mind & Meaning next', hi: 'पेड़ पर ताज़ा: वास्तुकला पूरी, अब मन और अर्थ',
     lines: [
+      { en: 'Early childhood: why the first years shape a lifetime', hi: 'शुरुआती बचपन: पहले वर्ष पूरे जीवन को कैसे आकार देते हैं', to: '/library/map/psychology/pcs-03-04-early-childhood-why-the-first-years-shape-a/' },
       { en: 'Cognitive development: how children build a mind', hi: 'संज्ञानात्मक विकास: बच्चे अपना मन कैसे गढ़ते हैं', to: '/library/map/psychology/pcs-03-03-cognitive-development-how-children-build-a-mind/' },
       { en: 'Adult development and ageing: how minds change from 20 to 90', hi: 'वयस्क विकास और बुढ़ापा: 20 से 90 तक मन कैसे बदलता है', to: '/library/map/psychology/pcs-03-02-adult-development-and-ageing-how-minds-change/' },
       { en: 'Adolescent development: how the teenage years reshape the mind', hi: 'किशोर विकास: किशोरावस्था मन को कैसे नया रूप देती है', to: '/library/map/psychology/pcs-03-01-adolescent-development-how-the-teenage-years/' },
       { en: 'Problem-solving and reasoning: how we find answers, and why we slip', hi: 'समस्या समाधान और तर्क: हम जवाब कैसे खोजते हैं, और क्यों चूकते हैं', to: '/library/map/psychology/pcs-02-07-problem-solving-and-reasoning-how-we-find/' },
-      { en: 'Perception: how the brain turns signals into a world', hi: 'बोध: मस्तिष्क संकेतों से दुनिया कैसे रचता है', to: '/library/map/psychology/pcs-02-06-perception-how-the-brain-turns-signals-into-a/' },
     ],
   },
   {
