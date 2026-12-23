@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Earth sciences done, Geography next', hi: 'पेड़ पर ताज़ा: पृथ्वी विज्ञान पूरा, अब भूगोल',
     lines: [
+      { en: 'Hydrology: only 2.5 percent of Earth water is fresh, India water per person heads to 1,367 cubic metres, and the Ken-Betwa link begins', hi: 'जल विज्ञान: पृथ्वी का केवल 2.5 प्रतिशत जल मीठा, भारत में प्रति व्यक्ति जल 1,367 घन मीटर की ओर, और केन-बेतवा लिंक की शुरुआत', to: '/library/map/geography/ggp-05-03-hydrology-how-water-moves-across-the-planet-and/' },
+      { en: 'Climatology: Koppen letters, a monsoon that now covers India by 8 July, and 2024 as the warmest year on record', hi: 'जलवायु विज्ञान: कोपेन के अक्षर, अब 8 जुलाई तक पूरे भारत पर छाने वाला मानसून, और 2024 अब तक का सबसे गर्म वर्ष', to: '/library/map/geography/ggp-05-02-climatology-the-patterns-of-weather-and-climate/' },
       { en: 'Biogeography: the Wallace Line between Bali and Lombok, plants climbing 500 metres up Chimborazo since Humboldt, and a Western Ghats frog with Seychelles cousins', hi: 'जैव भूगोल: बाली और लोम्बोक के बीच वॉलेस रेखा, हम्बोल्ट के बाद चिम्बोराज़ो पर 500 मीटर ऊपर चढ़े पौधे, और सेशेल्स से रिश्ता रखने वाला पश्चिमी घाट का मेंढक', to: '/library/map/geography/ggp-05-01-biogeography-why-species-live-where-they-do/' },
       { en: 'Urban and rural geography: central places, 33 megacities in 2025, and thousands of Indian villages that quietly became census towns', hi: 'नगरीय और ग्रामीण भूगोल: केंद्रीय स्थान, 2025 में 33 महानगर, और हज़ारों भारतीय गाँव जो चुपचाप जनगणना नगर बन गए', to: '/library/map/geography/ggp-04-06-urban-and-rural-geography-from-villages-to/' },
       { en: 'Population geography: India overtook China in April 2023 while its fertility fell to 2.0, and the 2011 census counted 45 crore migrants', hi: 'जनसंख्या भूगोल: भारत अप्रैल 2023 में चीन से आगे निकला जबकि उसकी प्रजनन दर 2.0 पर आ गई, और 2011 की जनगणना में 45 करोड़ प्रवासी गिने गए', to: '/library/map/geography/ggp-04-05-population-geography-where-people-live-and-why/' },
-      { en: 'Political geography: Mackinder heartland, a border drawn in five weeks in 1947, 162 enclaves swapped in 2015 and the Lok Sabha seat freeze', hi: 'राजनीतिक भूगोल: मैकिंडर का हृदयस्थल, 1947 में पाँच हफ़्तों में खिंची सीमा, 2015 में 162 एन्क्लेव की अदला-बदली और लोकसभा सीटों पर रोक', to: '/library/map/geography/ggp-04-04-political-geography-borders-territory-and-power/' },
-      { en: 'Von Thünen rings, Krugman and Bengaluru: why wealth and work cluster', hi: 'फ़ॉन थ्यूनेन के वलय, क्रुगमैन और बेंगलुरु: धन और काम कुछ जगहों पर क्यों जुटते हैं', to: '/library/map/geography/ggp-04-02-economic-geography-why-wealth-and-work-cluster/' },
     ],
   },
   {
