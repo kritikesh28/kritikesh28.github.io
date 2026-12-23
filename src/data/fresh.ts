@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Environment done, Agriculture next', hi: 'पेड़ पर ताज़ा: पर्यावरण पूरा, अब खेती',
     lines: [
+      { en: 'Organic agriculture: farming without synthetic chemicals', hi: 'जैविक खेती: कृत्रिम रसायनों के बिना खेती', to: '/library/map/agriculture/aff-03-04-organic-agriculture-farming-without-synthetic/' },
+      { en: 'Integrated pest management: controlling pests with the least harm', hi: 'समेकित कीट प्रबंधन: कम से कम नुक़सान के साथ कीट नियंत्रण', to: '/library/map/agriculture/aff-03-03-integrated-pest-management-controlling-pests/' },
       { en: 'Biodiversity in farming landscapes: the life farms depend on', hi: 'खेती के परिदृश्यों में जैव विविधता: वह जीवन जिस पर खेत टिके हैं', to: '/library/map/agriculture/aff-03-02-biodiversity-in-farming-landscapes-the-wild-and/' },
       { en: 'Agroforestry systems: trees together with crops and livestock', hi: 'कृषि वानिकी प्रणालियाँ: फ़सलों और पशुओं के साथ पेड़', to: '/library/map/agriculture/aff-03-01-agroforestry-systems-growing-trees-together-with/' },
       { en: 'Precision agriculture systems: the right input in the right place', hi: 'सटीक कृषि प्रणालियाँ: सही जगह पर सही आदान', to: '/library/map/agriculture/aff-02-06-precision-agriculture-systems-the-right-input-in/' },
-      { en: 'Post-harvest engineering: keeping crops safe from field to plate', hi: 'कटाई के बाद की इंजीनियरिंग: खेत से थाली तक फ़सल को सुरक्षित रखना', to: '/library/map/agriculture/aff-02-05-post-harvest-engineering-keeping-crops-safe-from/' },
-      { en: 'Irrigation and drainage engineering: water to fields and away', hi: 'सिंचाई और जल निकास इंजीनियरिंग: खेतों तक पानी लाना और निकालना', to: '/library/map/agriculture/aff-02-04-irrigation-and-drainage-engineering-bringing/' },
     ],
   },
   {
