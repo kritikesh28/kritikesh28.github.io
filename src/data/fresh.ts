@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Behavioural Sciences done, Philosophy, Ethics & Logic next', hi: 'पेड़ पर ताज़ा: व्यवहार विज्ञान पूरा, अब दर्शन, नीति और तर्क',
     lines: [
+      { en: 'Philosophy: does time really pass, and is space a thing or a web of relations? McTaggart, presentism, Newton bucket and Einstein hole argument', hi: 'दर्शन: क्या समय सचमुच बहता है, और क्या अंतरिक्ष एक वस्तु है या संबंधों का जाल? मैकटैगार्ट, वर्तमानवाद, न्यूटन की बाल्टी और आइंस्टाइन का छिद्र तर्क', to: '/library/map/philosophy/pel-05-05-time-space-and-existence-whether-time-really/' },
       { en: 'Ontology: Plato’s beard, Nagasena’s chariot, trout-turkeys and the seven padarthas', hi: 'सत्तामीमांसा: प्लेटो की दाढ़ी, नागसेन का रथ, ट्राउट-टर्की और सात पदार्थ', to: '/library/map/philosophy/pel-05-04-ontology-how-we-decide-what-exists-whether-a/' },
       { en: 'Modality and possible worlds: Candide, modal realism, Humphrey and the mathematical cyclist', hi: 'मोडैलिटी और संभव जगत: कांदीद, मोडल यथार्थवाद, हम्फ़्री और गणितज्ञ साइकिल-सवार', to: '/library/map/philosophy/pel-05-03-modality-and-possible-worlds-whether-other/' },
       { en: 'Identity and persistence: the Ship of Theseus, the Ise Grand Shrine, the statue and the clay, and temporal parts', hi: 'पहचान और स्थायित्व: थीसियस का जहाज़, ईसे महामंदिर, मूर्ति और मिट्टी, और कालिक भाग', to: '/library/map/philosophy/pel-05-02-identity-and-persistence-whether-a-ship-with-all/' },
       { en: 'Causation: Hume and the billiard balls, Suzy and Billy, the spotlight and curd in milk', hi: 'कार्य-कारण: ह्यूम और बिलियर्ड गेंदें, सूज़ी और बिली, स्पॉटलाइट और दूध में दही', to: '/library/map/philosophy/pel-05-01-causation-whether-causation-is-just-one-thing/' },
-      { en: 'Proof theory foundations: tonk, normal proofs, the pigeonhole principle and Goodstein sequences', hi: 'प्रमाण सिद्धांत की नींव: टोंक, सामान्य प्रमाण, कबूतरखाना सिद्धांत और गुडस्टीन अनुक्रम', to: '/library/map/philosophy/pel-04-05-proof-theory-foundations-what-gives-the-logical/' },
     ],
   },
   {
