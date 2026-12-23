@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Agriculture done, Architecture next', hi: 'पेड़ पर ताज़ा: खेती पूरी, अब वास्तुकला',
     lines: [
+      { en: 'Vernacular and traditional architecture: building with local hands and materials', hi: 'लोक और पारंपरिक वास्तुकला: स्थानीय हाथों और सामग्री से निर्माण', to: '/library/map/architecture/alb-02-04-vernacular-and-traditional-architecture-building/' },
       { en: 'Modern and contemporary architecture: from the Bauhaus to buildings of today', hi: 'आधुनिक और समकालीन वास्तुकला: बाउहाउस से आज की इमारतों तक', to: '/library/map/architecture/alb-02-03-modern-and-contemporary-architecture-from-the/' },
       { en: 'Architectural historiography: how the history of architecture is written', hi: 'वास्तुकला इतिहास-लेखन: वास्तुकला का इतिहास कैसे लिखा जाता है', to: '/library/map/architecture/alb-02-02-architectural-historiography-how-the-history-of/' },
       { en: 'Architectural criticism: how buildings are judged in words', hi: 'वास्तुकला आलोचना: शब्दों में इमारतों को कैसे परखा जाता है', to: '/library/map/architecture/alb-02-01-architectural-criticism-how-buildings-are-judged/' },
       { en: 'Residential and housing design: homes for families and communities', hi: 'आवासीय और आवास डिज़ाइन: परिवारों और समुदायों के लिए घर', to: '/library/map/architecture/alb-01-05-residential-and-housing-design-designing-homes/' },
-      { en: 'Interior architecture: shaping the spaces inside buildings', hi: 'आंतरिक वास्तुकला: इमारतों के भीतर के स्थानों को गढ़ना', to: '/library/map/architecture/alb-01-04-interior-architecture-shaping-the-spaces-inside/' },
     ],
   },
   {
