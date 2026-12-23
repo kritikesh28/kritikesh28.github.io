@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Architecture done, Mind & Meaning next', hi: 'पेड़ पर ताज़ा: वास्तुकला पूरी, अब मन और अर्थ',
     lines: [
+      { en: 'Experimental design: how psychologists plan a fair test', hi: 'प्रायोगिक डिज़ाइन: मनोवैज्ञानिक एक निष्पक्ष परीक्षण की योजना कैसे बनाते हैं', to: '/library/map/psychology/pcs-05-02-experimental-design-how-psychologists-plan-a/' },
       { en: 'Behavioural experiments: how psychologists test ideas about behaviour', hi: 'व्यवहार संबंधी प्रयोग: मनोवैज्ञानिक व्यवहार के बारे में विचारों को कैसे परखते हैं', to: '/library/map/psychology/pcs-05-01-behavioural-experiments-how-psychologists-test/' },
       { en: 'Self-regulated learning: how learners take charge of their own learning', hi: 'आत्म-नियमित सीखना: शिक्षार्थी अपने सीखने की बागडोर कैसे सँभालते हैं', to: '/library/map/psychology/pcs-04-03-self-regulated-learning-how-learners-take-charge/' },
       { en: 'Learning sciences: what research says about how we learn best', hi: 'सीखने का विज्ञान: शोध बताता है कि हम सबसे अच्छा कैसे सीखते हैं', to: '/library/map/psychology/pcs-04-02-learning-sciences-what-research-says-about-how/' },
       { en: 'Learning motivation: what makes students want to learn', hi: 'सीखने की प्रेरणा: विद्यार्थियों में सीखने की चाह क्या जगाता है', to: '/library/map/psychology/pcs-04-01-learning-motivation-what-makes-students-want-to/' },
-      { en: 'Social and emotional development: how children learn to feel, care and get along', hi: 'सामाजिक और भावनात्मक विकास: बच्चे महसूस करना, परवाह करना और मिलजुलकर रहना कैसे सीखते हैं', to: '/library/map/psychology/pcs-03-05-social-and-emotional-development-how-children/' },
     ],
   },
   {
