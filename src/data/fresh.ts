@@ -10,7 +10,7 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Agriculture done, Architecture next', hi: 'पेड़ पर ताज़ा: खेती पूरी, अब वास्तुकला',
+    en: 'Fresh on the tree: Architecture done, Mind & Meaning next', hi: 'पेड़ पर ताज़ा: वास्तुकला पूरी, अब मन और अर्थ',
     lines: [
       { en: 'Sustainable building materials', hi: 'टिकाऊ भवन सामग्री', to: '/library/map/architecture/alb-07-04-sustainable-building-materials-building-with/' },
       { en: 'Structural systems', hi: 'संरचनात्मक प्रणालियाँ', to: '/library/map/architecture/alb-07-03-structural-systems-how-buildings-carry-their/' },
