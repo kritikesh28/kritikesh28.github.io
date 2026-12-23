@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Earth sciences done, Geography next', hi: 'पेड़ पर ताज़ा: पृथ्वी विज्ञान पूरा, अब भूगोल',
     lines: [
+      { en: 'Population geography: India overtook China in April 2023 while its fertility fell to 2.0, and the 2011 census counted 45 crore migrants', hi: 'जनसंख्या भूगोल: भारत अप्रैल 2023 में चीन से आगे निकला जबकि उसकी प्रजनन दर 2.0 पर आ गई, और 2011 की जनगणना में 45 करोड़ प्रवासी गिने गए', to: '/library/map/geography/ggp-04-05-population-geography-where-people-live-and-why/' },
+      { en: 'Political geography: Mackinder heartland, a border drawn in five weeks in 1947, 162 enclaves swapped in 2015 and the Lok Sabha seat freeze', hi: 'राजनीतिक भूगोल: मैकिंडर का हृदयस्थल, 1947 में पाँच हफ़्तों में खिंची सीमा, 2015 में 162 एन्क्लेव की अदला-बदली और लोकसभा सीटों पर रोक', to: '/library/map/geography/ggp-04-04-political-geography-borders-territory-and-power/' },
       { en: 'Von Thünen rings, Krugman and Bengaluru: why wealth and work cluster', hi: 'फ़ॉन थ्यूनेन के वलय, क्रुगमैन और बेंगलुरु: धन और काम कुछ जगहों पर क्यों जुटते हैं', to: '/library/map/geography/ggp-04-02-economic-geography-why-wealth-and-work-cluster/' },
       { en: 'Malaria maps, kala-azar and dirty air: health geography', hi: 'मलेरिया के नक्शे, काला-अज़ार और ज़हरीली हवा: स्वास्थ्य भूगोल', to: '/library/map/geography/ggp-04-03-health-geography-where-we-live-and-how-long-we/' },
       { en: 'Moran, hotspots and the Texas sharpshooter: spatial statistics', hi: 'मोरान, हॉटस्पॉट और टेक्सास का निशानेबाज़: स्थानिक सांख्यिकी', to: '/library/map/geography/ggp-03-05-spatial-statistics-telling-real-patterns-from/' },
-      { en: 'Sauer, Tuan and 19,500 mother tongues: cultural geography', hi: 'सावर, तुआन और 19,500 मातृभाषाएँ: सांस्कृतिक भूगोल', to: '/library/map/geography/ggp-04-01-cultural-geography-how-people-shape-and-give/' },
-      { en: 'McHarg overlays, a Dijkstra café and kriging: how GIS analysis asks questions of maps', hi: 'मैकहार्ग के ओवरले, डाइक्स्ट्रा का कैफ़े और क्रिगिंग: GIS विश्लेषण नक्शों से सवाल कैसे पूछता है', to: '/library/map/geography/ggp-03-03-gis-analysis-and-modelling-asking-questions-of/' },
     ],
   },
   {
