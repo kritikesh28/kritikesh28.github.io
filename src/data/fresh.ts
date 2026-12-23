@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Behavioural Sciences done, Philosophy, Ethics & Logic next', hi: 'पेड़ पर ताज़ा: व्यवहार विज्ञान पूरा, अब दर्शन, नीति और तर्क',
     lines: [
+      { en: 'Epistemic justification: foundations, a raft at sea and the archer who hits by skill', hi: 'ज्ञानमीमांसीय औचित्य: नींव, समुद्र में नाव और कौशल से निशाना साधता तीरंदाज़', to: '/library/map/philosophy/pel-02-01-epistemic-justification-how-beliefs-can-rest-on/' },
       { en: 'Philosophy of music: Hanslick, the pleasure of sad songs and 4 minutes 33 seconds of silence', hi: 'संगीत का दर्शन: हैंसलिक, उदास गीतों का आनंद और 4 मिनट 33 सेकंड का मौन', to: '/library/map/philosophy/pel-01-03-philosophy-of-music-how-wordless-sounds-can/' },
       { en: 'Art, interpretation and meaning: a urinal, the death of the author and dhvani', hi: 'कला, व्याख्या और अर्थ: एक मूत्रालय, लेखक की मृत्यु और ध्वनि', to: '/library/map/philosophy/pel-01-02-art-interpretation-and-meaning-what-makes/' },
       { en: 'Aesthetic experience: a fog at sea, rasa theory and the brain on beauty', hi: 'सौंदर्यात्मक अनुभव: समुद्र का कोहरा, रस सिद्धांत और सौंदर्य पर मस्तिष्क', to: '/library/map/philosophy/pel-01-01-aesthetic-experience-what-makes-an-experience/' },
       { en: 'Work design', hi: 'कार्य डिज़ाइन', to: '/library/map/behaviour/beh-05-04-work-design-how-scientific-management-split-work/' },
-      { en: 'Safety and human error', hi: 'सुरक्षा और मानवीय त्रुटि', to: '/library/map/behaviour/beh-05-03-safety-and-human-error-why-people-make-mistakes/' },
     ],
   },
   {
