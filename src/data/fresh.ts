@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Architecture done, Mind & Meaning next', hi: 'पेड़ पर ताज़ा: वास्तुकला पूरी, अब मन और अर्थ',
     lines: [
+      { en: 'Intelligence and cognitive abilities: what intelligence is, how it is measured and whether it can change', hi: 'बुद्धि और संज्ञानात्मक क्षमताएँ: बुद्धि क्या है, उसे कैसे मापा जाता है और क्या वह बदल सकती है', to: '/library/map/psychology/pcs-07-01-intelligence-and-cognitive-abilities-what/' },
       { en: 'Neuropsychological assessment: how clinicians measure thinking after brain injury or disease', hi: 'तंत्रिका-मनोवैज्ञानिक आकलन: चिकित्सक मस्तिष्क की चोट या रोग के बाद सोचने की क्षमता कैसे मापते हैं', to: '/library/map/psychology/pcs-06-05-neuropsychological-assessment-how-clinicians/' },
       { en: 'Cognitive neuroscience: how the brain produces thought', hi: 'संज्ञानात्मक तंत्रिका-विज्ञान: मस्तिष्क विचार कैसे पैदा करता है', to: '/library/map/psychology/pcs-06-04-cognitive-neuroscience-how-the-brain-produces/' },
       { en: 'Brain-behaviour relationships: how parts of the brain map onto what we do', hi: 'मस्तिष्क-व्यवहार संबंध: मस्तिष्क के हिस्से हमारे कामों से कैसे जुड़ते हैं', to: '/library/map/psychology/pcs-06-03-brain-behaviour-relationships-how-parts-of-the/' },
       { en: 'Behavioural genetics: how genes and environments shape who we are', hi: 'व्यवहार आनुवंशिकी: जीन और परिवेश हमें कैसे गढ़ते हैं', to: '/library/map/psychology/pcs-06-02-behavioural-genetics-how-genes-and-environments/' },
-      { en: 'Affective neuroscience: how the brain makes our emotions', hi: 'भावात्मक तंत्रिका-विज्ञान: मस्तिष्क हमारी भावनाएँ कैसे रचता है', to: '/library/map/psychology/pcs-06-01-affective-neuroscience-how-the-brain-makes-our/' },
     ],
   },
   {
