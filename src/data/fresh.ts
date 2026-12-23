@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Agriculture done, Architecture next', hi: 'पेड़ पर ताज़ा: खेती पूरी, अब वास्तुकला',
     lines: [
+      { en: 'Building envelope physics: how heat, air and moisture cross walls and roofs', hi: 'भवन आवरण भौतिकी: गर्मी, हवा और नमी दीवारों और छतों को कैसे पार करती हैं', to: '/library/map/architecture/alb-03-03-building-envelope-physics-how-heat-air-and/' },
       { en: 'Building energy performance: measuring and cutting the energy buildings use', hi: 'भवन ऊर्जा प्रदर्शन: इमारतों की ऊर्जा खपत को नापना और घटाना', to: '/library/map/architecture/alb-03-02-building-energy-performance-measuring-and/' },
       { en: 'Acoustics and noise control: designing buildings for sound and quiet', hi: 'ध्वनिकी और शोर नियंत्रण: ध्वनि और शांति के लिए इमारतों का डिज़ाइन', to: '/library/map/architecture/alb-03-01-acoustics-and-noise-control-designing-buildings/' },
       { en: 'Vernacular and traditional architecture: building with local hands and materials', hi: 'लोक और पारंपरिक वास्तुकला: स्थानीय हाथों और सामग्री से निर्माण', to: '/library/map/architecture/alb-02-04-vernacular-and-traditional-architecture-building/' },
       { en: 'Modern and contemporary architecture: from the Bauhaus to buildings of today', hi: 'आधुनिक और समकालीन वास्तुकला: बाउहाउस से आज की इमारतों तक', to: '/library/map/architecture/alb-02-03-modern-and-contemporary-architecture-from-the/' },
-      { en: 'Architectural historiography: how the history of architecture is written', hi: 'वास्तुकला इतिहास-लेखन: वास्तुकला का इतिहास कैसे लिखा जाता है', to: '/library/map/architecture/alb-02-02-architectural-historiography-how-the-history-of/' },
     ],
   },
   {
