@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Geography done, Environment next', hi: 'पेड़ पर ताज़ा: भूगोल पूरा, अब पर्यावरण',
     lines: [
+      { en: 'Marine environments: the oceans that cover most of our planet', hi: 'समुद्री पर्यावरण: हमारे ग्रह के अधिकांश भाग को ढकने वाले महासागर', to: '/library/map/environment/ess-06-03-marine-environments-the-oceans-that-cover-most/' },
+      { en: 'Freshwater environments: rivers, lakes and wetlands', hi: 'मीठे पानी के पर्यावरण: नदियाँ, झीलें और आर्द्रभूमियाँ', to: '/library/map/environment/ess-06-02-freshwater-environments-rivers-lakes-and/' },
       { en: 'Atmospheric environment: the thin shell of air around Earth', hi: 'वायुमंडलीय पर्यावरण: पृथ्वी के चारों ओर हवा का पतला आवरण', to: '/library/map/environment/ess-06-01-atmospheric-environment-the-thin-shell-of-air/' },
       { en: 'Pollution prevention and control: at the source and the pipe', hi: 'प्रदूषण निवारण और नियंत्रण: स्रोत पर और पाइप पर', to: '/library/map/environment/ess-05-04-pollution-prevention-and-control-stopping/' },
       { en: 'Life-cycle assessment: a product footprint from cradle to grave', hi: 'जीवन-चक्र आकलन: पालने से क़ब्र तक उत्पाद का पदचिह्न', to: '/library/map/environment/ess-05-03-life-cycle-assessment-measuring-a-product-s/' },
-      { en: 'Environmental management systems: how firms keep improving', hi: 'पर्यावरण प्रबंधन प्रणालियाँ: संगठन लगातार कैसे सुधरते हैं', to: '/library/map/environment/ess-05-02-environmental-management-systems-how/' },
-      { en: 'Environmental impact assessment: looking before you leap', hi: 'पर्यावरण प्रभाव आकलन: क़दम उठाने से पहले देखना', to: '/library/map/environment/ess-05-01-environmental-impact-assessment-looking-before/' },
     ],
   },
   {
