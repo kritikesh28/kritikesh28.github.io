@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Environment done, Agriculture next', hi: 'पेड़ पर ताज़ा: पर्यावरण पूरा, अब खेती',
     lines: [
+      { en: 'Soil survey and land classification: reading the land before farming it', hi: 'मृदा सर्वेक्षण और भूमि वर्गीकरण: खेती से पहले ज़मीन को पढ़ना', to: '/library/map/agriculture/aff-11-05-soil-survey-and-land-classification-reading-the/' },
       { en: 'Soil salinity and sodicity: when salt and sodium spoil the land', hi: 'मृदा लवणता और सोडियमता: जब नमक और सोडियम ज़मीन बिगाड़ते हैं', to: '/library/map/agriculture/aff-11-04-soil-salinity-and-sodicity-when-salt-and-sodium/' },
       { en: 'Soil physics and hydrology: how soil holds air, water and roots', hi: 'मृदा भौतिकी और जल विज्ञान: मिट्टी हवा, पानी और जड़ों को कैसे थामती है', to: '/library/map/agriculture/aff-11-03-soil-physics-and-hydrology-how-soil-holds-air/' },
       { en: 'Soil microbiology: the invisible workforce beneath the field', hi: 'मृदा सूक्ष्मजीव विज्ञान: खेत के नीचे का अदृश्य कार्यबल', to: '/library/map/agriculture/aff-11-02-soil-microbiology-the-invisible-workforce/' },
       { en: 'Soil fertility and plant nutrition: feeding crops from the ground up', hi: 'मृदा उर्वरता और पादप पोषण: ज़मीन से फ़सलों का पोषण', to: '/library/map/agriculture/aff-11-01-soil-fertility-and-plant-nutrition-feeding-crops/' },
-      { en: 'Variety testing and release: how a new crop variety earns its place in farmers fields', hi: 'किस्म परीक्षण और विमोचन: नई फ़सल किस्म किसानों के खेतों में अपनी जगह कैसे बनाती है', to: '/library/map/agriculture/aff-10-04-variety-testing-and-release-how-a-new-crop/' },
     ],
   },
   {
