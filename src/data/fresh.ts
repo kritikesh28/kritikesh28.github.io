@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Behavioural Sciences done, Philosophy, Ethics & Logic next', hi: 'पेड़ पर ताज़ा: व्यवहार विज्ञान पूरा, अब दर्शन, नीति और तर्क',
     lines: [
+      { en: 'Identity and persistence: the Ship of Theseus, the Ise Grand Shrine, the statue and the clay, and temporal parts', hi: 'पहचान और स्थायित्व: थीसियस का जहाज़, ईसे महामंदिर, मूर्ति और मिट्टी, और कालिक भाग', to: '/library/map/philosophy/pel-05-02-identity-and-persistence-whether-a-ship-with-all/' },
       { en: 'Causation: Hume and the billiard balls, Suzy and Billy, the spotlight and curd in milk', hi: 'कार्य-कारण: ह्यूम और बिलियर्ड गेंदें, सूज़ी और बिली, स्पॉटलाइट और दूध में दही', to: '/library/map/philosophy/pel-05-01-causation-whether-causation-is-just-one-thing/' },
       { en: 'Proof theory foundations: tonk, normal proofs, the pigeonhole principle and Goodstein sequences', hi: 'प्रमाण सिद्धांत की नींव: टोंक, सामान्य प्रमाण, कबूतरखाना सिद्धांत और गुडस्टीन अनुक्रम', to: '/library/map/philosophy/pel-04-05-proof-theory-foundations-what-gives-the-logical/' },
       { en: 'Non-classical logics: three truth values, fuzzy subways, intuitionism and logics that tolerate contradiction', hi: 'गैर-शास्त्रीय तर्कशास्त्र: तीन सत्य-मान, फ़ज़ी मेट्रो, अंतर्ज्ञानवाद और विरोधाभास सहने वाले तर्कशास्त्र', to: '/library/map/philosophy/pel-04-04-non-classical-logics-what-happens-when-a/' },
       { en: 'Modal and temporal logic: possible worlds, the sea battle, model checking and the muddy children', hi: 'मोडल और कालिक तर्कशास्त्र: संभव जगत, समुद्री युद्ध, मॉडल जाँच और कीचड़ से सने बच्चे', to: '/library/map/philosophy/pel-04-03-modal-and-temporal-logic-how-logic-reasons-about/' },
-      { en: 'Informal logic: Toulmin, fallacies, Nyaya debate and lateral reading', hi: 'अनौपचारिक तर्कशास्त्र: टूलमिन, तर्कदोष, न्याय वाद और पार्श्व पठन', to: '/library/map/philosophy/pel-04-02-informal-logic-and-critical-thinking-what-makes/' },
     ],
   },
   {
