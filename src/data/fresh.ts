@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Environment done, Agriculture next', hi: 'पेड़ पर ताज़ा: पर्यावरण पूरा, अब खेती',
     lines: [
+      { en: 'Nematology: the hidden roundworms that attack and protect crops', hi: 'सूत्रकृमि विज्ञान: फ़सलों पर हमला करने और उनकी रक्षा करने वाले छिपे गोलकृमि', to: '/library/map/agriculture/aff-09-03-nematology-the-hidden-roundworms-that-attack-and/' },
       { en: 'Disease diagnostics and plant pathology: finding, forecasting and fighting crop diseases', hi: 'रोग निदान और पादप रोग विज्ञान: फ़सल रोगों की पहचान, पूर्वानुमान और मुक़ाबला', to: '/library/map/agriculture/aff-09-02-disease-diagnostics-and-plant-pathology-finding/' },
       { en: 'Agricultural entomology: the insects that eat, protect and pollinate our crops', hi: 'कृषि कीट विज्ञान: फ़सलें खाने, बचाने और परागित करने वाले कीट', to: '/library/map/agriculture/aff-09-01-agricultural-entomology-the-insects-that-eat/' },
       { en: 'Post-harvest horticulture: keeping fruits and vegetables fresh from farm to plate', hi: 'तुड़ाई उपरांत बागवानी: खेत से थाली तक फल और सब्ज़ियाँ ताज़ा रखना', to: '/library/map/agriculture/aff-08-05-post-harvest-horticulture-keeping-fruits-and/' },
       { en: 'Olericulture and vegetable science: growing the vegetables that feed India', hi: 'सब्ज़ी विज्ञान: भारत का पेट भरने वाली सब्ज़ियाँ उगाना', to: '/library/map/agriculture/aff-08-04-olericulture-and-vegetable-science-growing-the/' },
-      { en: 'Landscape horticulture: designing gardens, parks and green cities', hi: 'भूदृश्य बागवानी: बगीचे, पार्क और हरे शहर रचना', to: '/library/map/agriculture/aff-08-03-landscape-horticulture-designing-gardens-parks/' },
     ],
   },
   {
