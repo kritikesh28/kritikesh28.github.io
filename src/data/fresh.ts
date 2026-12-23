@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Behavioural Sciences done, Philosophy, Ethics & Logic next', hi: 'पेड़ पर ताज़ा: व्यवहार विज्ञान पूरा, अब दर्शन, नीति और तर्क',
     lines: [
+      { en: 'Testimony: Reid and Hume, echo chambers and epistemic injustice', hi: 'गवाही: रीड और ह्यूम, इको चैंबर और ज्ञानमीमांसीय अन्याय', to: '/library/map/philosophy/pel-02-04-testimony-and-social-epistemology-when-it-is/' },
       { en: 'Skepticism: Pyrrho, Jayarashi, the brain in a vat and a proof by two hands', hi: 'संशयवाद: पिर्हो, जयराशि, बर्तन में मस्तिष्क और मूर के दो हाथ', to: '/library/map/philosophy/pel-02-03-skepticism-how-ancient-greek-and-indian-sceptics/' },
       { en: 'Knowledge and belief: Gettier, fake barns and the glass walkway over the Grand Canyon', hi: 'ज्ञान और विश्वास: गेटियर, नक़ली खलिहान और ग्रैंड कैन्यन पर काँच का रास्ता', to: '/library/map/philosophy/pel-02-02-knowledge-and-belief-why-a-justified-true-belief/' },
       { en: 'Epistemic justification: foundations, a raft at sea and the archer who hits by skill', hi: 'ज्ञानमीमांसीय औचित्य: नींव, समुद्र में नाव और कौशल से निशाना साधता तीरंदाज़', to: '/library/map/philosophy/pel-02-01-epistemic-justification-how-beliefs-can-rest-on/' },
       { en: 'Philosophy of music: Hanslick, the pleasure of sad songs and 4 minutes 33 seconds of silence', hi: 'संगीत का दर्शन: हैंसलिक, उदास गीतों का आनंद और 4 मिनट 33 सेकंड का मौन', to: '/library/map/philosophy/pel-01-03-philosophy-of-music-how-wordless-sounds-can/' },
-      { en: 'Art, interpretation and meaning: a urinal, the death of the author and dhvani', hi: 'कला, व्याख्या और अर्थ: एक मूत्रालय, लेखक की मृत्यु और ध्वनि', to: '/library/map/philosophy/pel-01-02-art-interpretation-and-meaning-what-makes/' },
     ],
   },
   {
