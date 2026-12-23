@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Environment done, Agriculture next', hi: 'पेड़ पर ताज़ा: पर्यावरण पूरा, अब खेती',
     lines: [
+      { en: 'Freshwater aquaculture: farming carp, catfish and tilapia', hi: 'मीठे पानी की जलीय कृषि: कार्प, कैटफ़िश और तिलापिया का पालन', to: '/library/map/agriculture/aff-06-04-freshwater-aquaculture-farming-carp-catfish-and/' },
       { en: 'Fisheries economics and governance: who gets to catch the fish', hi: 'मत्स्यिकी अर्थशास्त्र और शासन: मछली पकड़ने का हक़ किसे मिलता है', to: '/library/map/agriculture/aff-06-03-fisheries-economics-and-governance-who-gets-to/' },
       { en: 'Fish biology and stock assessment: counting fish we cannot see', hi: 'मछली जीवविज्ञान और भंडार आकलन: उन मछलियों की गिनती जिन्हें हम देख नहीं सकते', to: '/library/map/agriculture/aff-06-02-fish-biology-and-stock-assessment-counting-fish/' },
       { en: 'Aquaculture engineering: designing ponds, tanks and cages for farming fish', hi: 'जलीय कृषि अभियांत्रिकी: मछली पालन के लिए तालाब, टैंक और पिंजरे बनाना', to: '/library/map/agriculture/aff-06-01-aquaculture-engineering-designing-ponds-tanks/' },
       { en: 'Ruminant production systems: how cattle, buffaloes, sheep and goats are farmed', hi: 'जुगाली करने वाले पशुओं की उत्पादन प्रणालियाँ: गाय, भैंस, भेड़ और बकरी कैसे पाली जाती हैं', to: '/library/map/agriculture/aff-05-06-ruminant-production-systems-how-cattle-buffaloes/' },
-      { en: 'Poultry science: raising chickens for eggs and meat', hi: 'कुक्कुट विज्ञान: अंडों और मांस के लिए मुर्गी पालन', to: '/library/map/agriculture/aff-05-05-poultry-science-raising-chickens-and-other-birds/' },
     ],
   },
   {
