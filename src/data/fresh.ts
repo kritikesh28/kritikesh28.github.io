@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Agriculture done, Architecture next', hi: 'पेड़ पर ताज़ा: खेती पूरी, अब वास्तुकला',
     lines: [
+      { en: 'Architectural historiography: how the history of architecture is written', hi: 'वास्तुकला इतिहास-लेखन: वास्तुकला का इतिहास कैसे लिखा जाता है', to: '/library/map/architecture/alb-02-02-architectural-historiography-how-the-history-of/' },
       { en: 'Architectural criticism: how buildings are judged in words', hi: 'वास्तुकला आलोचना: शब्दों में इमारतों को कैसे परखा जाता है', to: '/library/map/architecture/alb-02-01-architectural-criticism-how-buildings-are-judged/' },
       { en: 'Residential and housing design: homes for families and communities', hi: 'आवासीय और आवास डिज़ाइन: परिवारों और समुदायों के लिए घर', to: '/library/map/architecture/alb-01-05-residential-and-housing-design-designing-homes/' },
       { en: 'Interior architecture: shaping the spaces inside buildings', hi: 'आंतरिक वास्तुकला: इमारतों के भीतर के स्थानों को गढ़ना', to: '/library/map/architecture/alb-01-04-interior-architecture-shaping-the-spaces-inside/' },
       { en: 'Inclusive and universal design: buildings and streets for everyone', hi: 'समावेशी और सार्वभौमिक डिज़ाइन: सबके लिए इमारतें और सड़कें', to: '/library/map/architecture/alb-01-03-inclusive-and-universal-design-buildings-and/' },
-      { en: 'Design studios and critique: how architects learn to design', hi: 'डिज़ाइन स्टूडियो और समीक्षा: वास्तुकार डिज़ाइन करना कैसे सीखते हैं', to: '/library/map/architecture/alb-01-02-design-studios-and-critique-how-architects-learn/' },
     ],
   },
   {
