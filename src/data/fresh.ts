@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Psychology done, Behavioural Sciences next', hi: 'पेड़ पर ताज़ा: मनोविज्ञान पूरा, अब व्यवहार विज्ञान',
     lines: [
+      { en: 'Reinforcement schedules', hi: 'सुदृढ़ीकरण अनुसूचियाँ', to: '/library/map/behaviour/beh-01-04-reinforcement-schedules-how-the-timing-of/' },
       { en: 'Learning principles', hi: 'सीखने के सिद्धांत', to: '/library/map/behaviour/beh-01-03-learning-principles-how-consequences-strengthen/' },
       { en: 'Functional assessment', hi: 'कार्यात्मक आकलन', to: '/library/map/behaviour/beh-01-02-functional-assessment-why-a-behaviour-happens/' },
       { en: 'Applied behaviour analysis', hi: 'व्यावहारिक व्यवहार विश्लेषण', to: '/library/map/behaviour/beh-01-01-applied-behaviour-analysis-how-principles-of/' },
       { en: 'Personnel selection', hi: 'कर्मचारी चयन', to: '/library/map/psychology/pcs-09-04-personnel-selection-which-hiring-methods-predict/' },
-      { en: 'Organisational behaviour', hi: 'संगठनात्मक व्यवहार', to: '/library/map/psychology/pcs-09-03-organisational-behaviour-what-motivates-people/' },
     ],
   },
   {
