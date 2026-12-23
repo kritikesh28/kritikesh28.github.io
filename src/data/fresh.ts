@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Geography done, Environment next', hi: 'पेड़ पर ताज़ा: भूगोल पूरा, अब पर्यावरण',
     lines: [
+      { en: 'Environmental monitoring: keeping watch on air, water and life', hi: 'पर्यावरण निगरानी: हवा, पानी और जीवन पर नज़र', to: '/library/map/environment/ess-03-03-environmental-monitoring-keeping-watch-on-air/' },
+      { en: 'Ecotoxicology: how pollutants harm living things', hi: 'पारिस्थितिक विषविज्ञान: प्रदूषक जीवों को कैसे नुकसान पहुँचाते हैं', to: '/library/map/environment/ess-03-02-ecotoxicology-how-pollutants-harm-living-things/' },
       { en: 'Contaminant fate and transport: where pollutants go', hi: 'प्रदूषकों का भाग्य और परिवहन: प्रदूषक कहाँ जाते हैं', to: '/library/map/environment/ess-03-01-contaminant-fate-and-transport-where-pollutants/' },
       { en: 'Paleoclimatology: reading past climates from ice and caves', hi: 'पुराजलवायु विज्ञान: बर्फ़ और गुफाओं से अतीत की जलवायु पढ़ना', to: '/library/map/environment/ess-02-05-paleoclimatology-reading-earth-s-past-climates/' },
       { en: 'Climate modelling: how computer models project our climate', hi: 'जलवायु मॉडलिंग: कंप्यूटर मॉडल जलवायु का अनुमान कैसे लगाते हैं', to: '/library/map/environment/ess-02-04-climate-modelling-building-a-virtual-earth-to/' },
-      { en: 'Climate mitigation pathways: the routes to limiting warming', hi: 'जलवायु शमन मार्ग: तापन सीमित करने के रास्ते', to: '/library/map/environment/ess-02-03-climate-mitigation-pathways-the-routes-to/' },
-      { en: 'Climate impacts and adaptation: heat action plans, cyclone shelters and the loss and damage fund', hi: 'जलवायु प्रभाव और अनुकूलन: ताप कार्य योजनाएँ, चक्रवात आश्रय और हानि व क्षति कोष', to: '/library/map/environment/ess-02-02-climate-impacts-and-adaptation-living-with-a/' },
     ],
   },
   {
