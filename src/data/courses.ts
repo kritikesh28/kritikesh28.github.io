@@ -10,6 +10,13 @@ type Course = { field?: string; href?: string; growing?: boolean; k: [string, st
 
 export const NEW_COURSES: Course[] = [
   {
+    field: 'ALB',
+    growing: true,
+    k: ['New course · Architecture', 'नया कोर्स · वास्तुकला'],
+    title: ['Architecture, landscape and the built environment, the full story', 'वास्तुकला, भूदृश्य और निर्मित पर्यावरण की पूरी कहानी'],
+    text: ['From a Roman writer who asked every building for durability, convenience and beauty and an Indian temple grid of 64 squares to a six-foot Modulor man and an Indian architect who said form follows climate: how architects shape and arrange buildings so far, more branches coming.', 'हर इमारत से मज़बूती, सुविधा और सुंदरता माँगने वाले एक रोमन लेखक और 64 वर्गों वाले भारतीय मंदिर ग्रिड से छह फ़ुट के मॉड्यूलर मानव और यह कहने वाले भारतीय वास्तुकार तक कि रूप जलवायु का अनुसरण करता है: वास्तुकार इमारतों को कैसे आकार देते और सजाते हैं, और शाखाएँ आ रही हैं।'],
+  },
+  {
     field: 'AFF',
     k: ['New course · Agriculture', 'नया कोर्स · खेती'],
     title: ['Agriculture, forestry and fisheries, the full story', 'खेती, जंगल और मछली पालन की पूरी कहानी'],
