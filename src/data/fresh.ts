@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Psychology done, Behavioural Sciences next', hi: 'पेड़ पर ताज़ा: मनोविज्ञान पूरा, अब व्यवहार विज्ञान',
     lines: [
+      { en: 'Group decision-making', hi: 'समूह निर्णय', to: '/library/map/behaviour/beh-04-02-group-decision-making-when-a-crowd-is-wiser-than/' },
       { en: 'Decision analysis', hi: 'निर्णय विश्लेषण', to: '/library/map/behaviour/beh-04-01-decision-analysis-how-decision-trees-and/' },
       { en: 'Replication and reproducibility', hi: 'पुनरावृत्ति और पुनरुत्पादन', to: '/library/map/behaviour/beh-03-04-replication-and-reproducibility-how-often/' },
       { en: 'Measurement and construct validity', hi: 'मापन और संरचना वैधता', to: '/library/map/behaviour/beh-03-03-measurement-and-construct-validity-how-a-new/' },
       { en: 'Field experiments', hi: 'क्षेत्र प्रयोग', to: '/library/map/behaviour/beh-03-02-field-experiments-how-researchers-run-randomised/' },
-      { en: 'Behavioural experiments', hi: 'व्यवहारिक प्रयोग', to: '/library/map/behaviour/beh-03-01-behavioural-experiments-why-economists-and/' },
     ],
   },
   {
