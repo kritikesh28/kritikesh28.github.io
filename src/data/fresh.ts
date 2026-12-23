@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Behavioural Sciences done, Philosophy, Ethics & Logic next', hi: 'पेड़ पर ताज़ा: व्यवहार विज्ञान पूरा, अब दर्शन, नीति और तर्क',
     lines: [
+      { en: 'Metaethics: Moore, Mackie, Ayer, Darius and the Mimamsa view of duty', hi: 'अधिनीतिशास्त्र: मूर, मैकी, एयर, दारा और कर्तव्य पर मीमांसा का मत', to: '/library/map/philosophy/pel-03-02-metaethics-whether-there-are-moral-facts-what-we/' },
       { en: 'Applied ethics: the God Committee, rivers as persons, Citicorp Center and fair algorithms', hi: 'व्यावहारिक नीतिशास्त्र: गॉड कमेटी, व्यक्ति बनी नदियाँ, सिटीकॉर्प सेंटर और निष्पक्ष एल्गोरिद्म', to: '/library/map/philosophy/pel-03-01-applied-ethics-how-ethicists-weigh-new-powers/' },
       { en: 'Testimony: Reid and Hume, echo chambers and epistemic injustice', hi: 'गवाही: रीड और ह्यूम, इको चैंबर और ज्ञानमीमांसीय अन्याय', to: '/library/map/philosophy/pel-02-04-testimony-and-social-epistemology-when-it-is/' },
       { en: 'Skepticism: Pyrrho, Jayarashi, the brain in a vat and a proof by two hands', hi: 'संशयवाद: पिर्हो, जयराशि, बर्तन में मस्तिष्क और मूर के दो हाथ', to: '/library/map/philosophy/pel-02-03-skepticism-how-ancient-greek-and-indian-sceptics/' },
       { en: 'Knowledge and belief: Gettier, fake barns and the glass walkway over the Grand Canyon', hi: 'ज्ञान और विश्वास: गेटियर, नक़ली खलिहान और ग्रैंड कैन्यन पर काँच का रास्ता', to: '/library/map/philosophy/pel-02-02-knowledge-and-belief-why-a-justified-true-belief/' },
-      { en: 'Epistemic justification: foundations, a raft at sea and the archer who hits by skill', hi: 'ज्ञानमीमांसीय औचित्य: नींव, समुद्र में नाव और कौशल से निशाना साधता तीरंदाज़', to: '/library/map/philosophy/pel-02-01-epistemic-justification-how-beliefs-can-rest-on/' },
     ],
   },
   {
