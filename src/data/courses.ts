@@ -10,6 +10,13 @@ type Course = { field?: string; href?: string; growing?: boolean; k: [string, st
 
 export const NEW_COURSES: Course[] = [
   {
+    field: 'PEL',
+    growing: true,
+    k: ['New course · Philosophy, Ethics and Logic', 'नया कोर्स · दर्शन, नीति और तर्क'],
+    title: ['Philosophy, ethics and logic, the full story', 'दर्शन, नीति और तर्क की पूरी कहानी'],
+    text: ['From a fog at sea to the flavours of a Sanskrit drama: what makes an experience aesthetic, how Indian rasa theory explained why we enjoy weeping at a tragedy and what brain scans reveal about beauty, so far, more branches coming.', 'समुद्र के कोहरे से लेकर संस्कृत नाटक के रसों तक: कोई अनुभव सौंदर्यात्मक क्यों होता है, भारतीय रस सिद्धांत ने बताया कि हम त्रासदी पर रोकर भी आनंद क्यों लेते हैं और मस्तिष्क स्कैन सौंदर्य के बारे में क्या बताते हैं, और शाखाएँ आ रही हैं।'],
+  },
+  {
     field: 'BEH',
     k: ['New course · Behavioural Sciences', 'नया कोर्स · व्यवहार विज्ञान'],
     title: ['Behavioural sciences, the full story', 'व्यवहार विज्ञान की पूरी कहानी'],
