@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Agriculture done, Architecture next', hi: 'पेड़ पर ताज़ा: खेती पूरी, अब वास्तुकला',
     lines: [
+      { en: 'Building information modelling: how digital models help design, build and run buildings', hi: 'बिल्डिंग इन्फ़ॉर्मेशन मॉडलिंग: डिजिटल मॉडल इमारतों को डिज़ाइन करने, बनाने और चलाने में कैसे मदद करते हैं', to: '/library/map/architecture/alb-04-01-building-information-modelling-how-digital/' },
       { en: 'Thermal comfort: what makes people feel neither too hot nor too cold indoors', hi: 'तापीय आराम: लोगों को भीतर न ज़्यादा गर्मी न ज़्यादा ठंड किससे महसूस होती है', to: '/library/map/architecture/alb-03-06-thermal-comfort-what-makes-people-feel-neither/' },
       { en: 'Moisture, ventilation and indoor air quality: how buildings keep indoor air fresh, dry and healthy', hi: 'नमी, वायु-संचार और भीतरी हवा की गुणवत्ता: इमारतें भीतर की हवा को ताज़ा, सूखा और स्वास्थ्यकर कैसे रखती हैं', to: '/library/map/architecture/alb-03-05-moisture-ventilation-and-indoor-air-quality-how/' },
       { en: 'Daylighting and lighting: how buildings bring in daylight and light their rooms', hi: 'दिन की रोशनी और प्रकाश: इमारतें दिन की रोशनी कैसे लाती और अपने कमरों को कैसे रोशन करती हैं', to: '/library/map/architecture/alb-03-04-daylighting-and-lighting-how-buildings-bring-in/' },
       { en: 'Building envelope physics: how heat, air and moisture cross walls and roofs', hi: 'भवन आवरण भौतिकी: गर्मी, हवा और नमी दीवारों और छतों को कैसे पार करती हैं', to: '/library/map/architecture/alb-03-03-building-envelope-physics-how-heat-air-and/' },
-      { en: 'Building energy performance: measuring and cutting the energy buildings use', hi: 'भवन ऊर्जा प्रदर्शन: इमारतों की ऊर्जा खपत को नापना और घटाना', to: '/library/map/architecture/alb-03-02-building-energy-performance-measuring-and/' },
     ],
   },
   {
