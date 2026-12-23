@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Architecture done, Mind & Meaning next', hi: 'पेड़ पर ताज़ा: वास्तुकला पूरी, अब मन और अर्थ',
     lines: [
+      { en: 'Learning motivation: what makes students want to learn', hi: 'सीखने की प्रेरणा: विद्यार्थियों में सीखने की चाह क्या जगाता है', to: '/library/map/psychology/pcs-04-01-learning-motivation-what-makes-students-want-to/' },
       { en: 'Social and emotional development: how children learn to feel, care and get along', hi: 'सामाजिक और भावनात्मक विकास: बच्चे महसूस करना, परवाह करना और मिलजुलकर रहना कैसे सीखते हैं', to: '/library/map/psychology/pcs-03-05-social-and-emotional-development-how-children/' },
       { en: 'Early childhood: why the first years shape a lifetime', hi: 'शुरुआती बचपन: पहले वर्ष पूरे जीवन को कैसे आकार देते हैं', to: '/library/map/psychology/pcs-03-04-early-childhood-why-the-first-years-shape-a/' },
       { en: 'Cognitive development: how children build a mind', hi: 'संज्ञानात्मक विकास: बच्चे अपना मन कैसे गढ़ते हैं', to: '/library/map/psychology/pcs-03-03-cognitive-development-how-children-build-a-mind/' },
       { en: 'Adult development and ageing: how minds change from 20 to 90', hi: 'वयस्क विकास और बुढ़ापा: 20 से 90 तक मन कैसे बदलता है', to: '/library/map/psychology/pcs-03-02-adult-development-and-ageing-how-minds-change/' },
-      { en: 'Adolescent development: how the teenage years reshape the mind', hi: 'किशोर विकास: किशोरावस्था मन को कैसे नया रूप देती है', to: '/library/map/psychology/pcs-03-01-adolescent-development-how-the-teenage-years/' },
     ],
   },
   {
