@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Environment done, Agriculture next', hi: 'पेड़ पर ताज़ा: पर्यावरण पूरा, अब खेती',
     lines: [
+      { en: 'Biodiversity in farming landscapes: the life farms depend on', hi: 'खेती के परिदृश्यों में जैव विविधता: वह जीवन जिस पर खेत टिके हैं', to: '/library/map/agriculture/aff-03-02-biodiversity-in-farming-landscapes-the-wild-and/' },
+      { en: 'Agroforestry systems: trees together with crops and livestock', hi: 'कृषि वानिकी प्रणालियाँ: फ़सलों और पशुओं के साथ पेड़', to: '/library/map/agriculture/aff-03-01-agroforestry-systems-growing-trees-together-with/' },
       { en: 'Precision agriculture systems: the right input in the right place', hi: 'सटीक कृषि प्रणालियाँ: सही जगह पर सही आदान', to: '/library/map/agriculture/aff-02-06-precision-agriculture-systems-the-right-input-in/' },
       { en: 'Post-harvest engineering: keeping crops safe from field to plate', hi: 'कटाई के बाद की इंजीनियरिंग: खेत से थाली तक फ़सल को सुरक्षित रखना', to: '/library/map/agriculture/aff-02-05-post-harvest-engineering-keeping-crops-safe-from/' },
       { en: 'Irrigation and drainage engineering: water to fields and away', hi: 'सिंचाई और जल निकास इंजीनियरिंग: खेतों तक पानी लाना और निकालना', to: '/library/map/agriculture/aff-02-04-irrigation-and-drainage-engineering-bringing/' },
-      { en: 'Farm power and mechanisation: from bullocks to the sun', hi: 'कृषि शक्ति और मशीनीकरण: बैलों से सूरज तक', to: '/library/map/agriculture/aff-02-03-farm-power-and-mechanisation-from-bullocks-to/' },
-      { en: 'Controlled-environment agriculture: farming under glass, plastic and LEDs', hi: 'नियंत्रित-पर्यावरण कृषि: काँच, प्लास्टिक और LED के नीचे खेती', to: '/library/map/agriculture/aff-02-02-controlled-environment-agriculture-farming-under/' },
     ],
   },
   {
