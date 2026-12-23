@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Architecture done, Mind & Meaning next', hi: 'पेड़ पर ताज़ा: वास्तुकला पूरी, अब मन और अर्थ',
     lines: [
+      { en: 'Attitudes and persuasion: how opinions form, guide behaviour and change', hi: 'अभिवृत्ति और अनुनय: राय कैसे बनती है, व्यवहार को दिशा देती है और बदलती है', to: '/library/map/psychology/pcs-08-01-attitudes-and-persuasion-how-opinions-form-guide/' },
       { en: 'Temperament and traits: how inborn tendencies grow into adult personality', hi: 'स्वभाव और गुण: जन्मजात प्रवृत्तियाँ बड़ी होकर वयस्क व्यक्तित्व कैसे बनती हैं', to: '/library/map/psychology/pcs-07-04-temperament-and-traits-how-inborn-tendencies/' },
       { en: 'Psychological measurement: how psychologists build, trust and challenge tests of personality', hi: 'मनोवैज्ञानिक मापन: मनोवैज्ञानिक व्यक्तित्व परीक्षण कैसे बनाते, परखते और चुनौती देते हैं', to: '/library/map/psychology/pcs-07-03-psychological-measurement-how-psychologists/' },
       { en: 'Personality models: how psychologists describe the ways people differ', hi: 'व्यक्तित्व मॉडल: मनोवैज्ञानिक लोगों के अलग-अलग स्वभाव का वर्णन कैसे करते हैं', to: '/library/map/psychology/pcs-07-02-personality-models-how-psychologists-describe/' },
       { en: 'Intelligence and cognitive abilities: what intelligence is, how it is measured and whether it can change', hi: 'बुद्धि और संज्ञानात्मक क्षमताएँ: बुद्धि क्या है, उसे कैसे मापा जाता है और क्या वह बदल सकती है', to: '/library/map/psychology/pcs-07-01-intelligence-and-cognitive-abilities-what/' },
-      { en: 'Neuropsychological assessment: how clinicians measure thinking after brain injury or disease', hi: 'तंत्रिका-मनोवैज्ञानिक आकलन: चिकित्सक मस्तिष्क की चोट या रोग के बाद सोचने की क्षमता कैसे मापते हैं', to: '/library/map/psychology/pcs-06-05-neuropsychological-assessment-how-clinicians/' },
     ],
   },
   {
