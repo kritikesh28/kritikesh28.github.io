@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Psychology done, Behavioural Sciences next', hi: 'पेड़ पर ताज़ा: मनोविज्ञान पूरा, अब व्यवहार विज्ञान',
     lines: [
+      { en: 'Experimental economics', hi: 'प्रायोगिक अर्थशास्त्र', to: '/library/map/behaviour/beh-02-03-experimental-economics-how-economists-brought/' },
       { en: 'Choice architecture and nudging', hi: 'विकल्प संरचना और नज', to: '/library/map/behaviour/beh-02-02-choice-architecture-and-nudging-how-the-design/' },
       { en: 'Bounded rationality', hi: 'सीमित तर्कसंगतता', to: '/library/map/behaviour/beh-02-01-bounded-rationality-why-real-people-satisfice/' },
       { en: 'Reinforcement schedules', hi: 'सुदृढ़ीकरण अनुसूचियाँ', to: '/library/map/behaviour/beh-01-04-reinforcement-schedules-how-the-timing-of/' },
       { en: 'Learning principles', hi: 'सीखने के सिद्धांत', to: '/library/map/behaviour/beh-01-03-learning-principles-how-consequences-strengthen/' },
-      { en: 'Functional assessment', hi: 'कार्यात्मक आकलन', to: '/library/map/behaviour/beh-01-02-functional-assessment-why-a-behaviour-happens/' },
     ],
   },
   {
