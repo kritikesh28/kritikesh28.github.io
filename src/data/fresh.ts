@@ -10,7 +10,7 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Environment done, Agriculture next', hi: 'पेड़ पर ताज़ा: पर्यावरण पूरा, अब खेती',
+    en: 'Fresh on the tree: Agriculture done, Architecture next', hi: 'पेड़ पर ताज़ा: खेती पूरी, अब वास्तुकला',
     lines: [
       { en: 'Soil survey and land classification: reading the land before farming it', hi: 'मृदा सर्वेक्षण और भूमि वर्गीकरण: खेती से पहले ज़मीन को पढ़ना', to: '/library/map/agriculture/aff-11-05-soil-survey-and-land-classification-reading-the/' },
       { en: 'Soil salinity and sodicity: when salt and sodium spoil the land', hi: 'मृदा लवणता और सोडियमता: जब नमक और सोडियम ज़मीन बिगाड़ते हैं', to: '/library/map/agriculture/aff-11-04-soil-salinity-and-sodicity-when-salt-and-sodium/' },
