@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Agriculture done, Architecture next', hi: 'पेड़ पर ताज़ा: खेती पूरी, अब वास्तुकला',
     lines: [
+      { en: 'Design studios and critique: how architects learn to design', hi: 'डिज़ाइन स्टूडियो और समीक्षा: वास्तुकार डिज़ाइन करना कैसे सीखते हैं', to: '/library/map/architecture/alb-01-02-design-studios-and-critique-how-architects-learn/' },
       { en: 'Building form and composition: how architects shape and arrange a building', hi: 'भवन का रूप और संयोजन: वास्तुकार इमारत को कैसे आकार देते और सजाते हैं', to: '/library/map/architecture/alb-01-01-building-form-and-composition-how-architects/' },
       { en: 'Soil survey and land classification: reading the land before farming it', hi: 'मृदा सर्वेक्षण और भूमि वर्गीकरण: खेती से पहले ज़मीन को पढ़ना', to: '/library/map/agriculture/aff-11-05-soil-survey-and-land-classification-reading-the/' },
       { en: 'Soil salinity and sodicity: when salt and sodium spoil the land', hi: 'मृदा लवणता और सोडियमता: जब नमक और सोडियम ज़मीन बिगाड़ते हैं', to: '/library/map/agriculture/aff-11-04-soil-salinity-and-sodicity-when-salt-and-sodium/' },
       { en: 'Soil physics and hydrology: how soil holds air, water and roots', hi: 'मृदा भौतिकी और जल विज्ञान: मिट्टी हवा, पानी और जड़ों को कैसे थामती है', to: '/library/map/agriculture/aff-11-03-soil-physics-and-hydrology-how-soil-holds-air/' },
-      { en: 'Soil microbiology: the invisible workforce beneath the field', hi: 'मृदा सूक्ष्मजीव विज्ञान: खेत के नीचे का अदृश्य कार्यबल', to: '/library/map/agriculture/aff-11-02-soil-microbiology-the-invisible-workforce/' },
     ],
   },
   {
