@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Architecture done, Mind & Meaning next', hi: 'पेड़ पर ताज़ा: वास्तुकला पूरी, अब मन और अर्थ',
     lines: [
+      { en: 'Adult development and ageing: how minds change from 20 to 90', hi: 'वयस्क विकास और बुढ़ापा: 20 से 90 तक मन कैसे बदलता है', to: '/library/map/psychology/pcs-03-02-adult-development-and-ageing-how-minds-change/' },
       { en: 'Adolescent development: how the teenage years reshape the mind', hi: 'किशोर विकास: किशोरावस्था मन को कैसे नया रूप देती है', to: '/library/map/psychology/pcs-03-01-adolescent-development-how-the-teenage-years/' },
       { en: 'Problem-solving and reasoning: how we find answers, and why we slip', hi: 'समस्या समाधान और तर्क: हम जवाब कैसे खोजते हैं, और क्यों चूकते हैं', to: '/library/map/psychology/pcs-02-07-problem-solving-and-reasoning-how-we-find/' },
       { en: 'Perception: how the brain turns signals into a world', hi: 'बोध: मस्तिष्क संकेतों से दुनिया कैसे रचता है', to: '/library/map/psychology/pcs-02-06-perception-how-the-brain-turns-signals-into-a/' },
       { en: 'Memory: how we store experience, and why we forget', hi: 'स्मृति: हम अनुभव कैसे सँजोते हैं, और क्यों भूलते हैं', to: '/library/map/psychology/pcs-02-05-memory-how-we-store-experience-and-why-we-forget/' },
-      { en: 'Learning: how experience changes what we do', hi: 'सीखना: अनुभव हमारे व्यवहार को कैसे बदलता है', to: '/library/map/psychology/pcs-02-04-learning-how-experience-changes-what-we-do/' },
     ],
   },
   {
