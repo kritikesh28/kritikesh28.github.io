@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Architecture done, Mind & Meaning next', hi: 'पेड़ पर ताज़ा: वास्तुकला पूरी, अब मन और अर्थ',
     lines: [
+      { en: 'Assessment and diagnosis in psychology', hi: 'मनोविज्ञान में आकलन और निदान', to: '/library/map/psychology/pcs-01-01-assessment-and-diagnosis-understanding-what-is/' },
       { en: 'Sustainable building materials', hi: 'टिकाऊ भवन सामग्री', to: '/library/map/architecture/alb-07-04-sustainable-building-materials-building-with/' },
       { en: 'Structural systems', hi: 'संरचनात्मक प्रणालियाँ', to: '/library/map/architecture/alb-07-03-structural-systems-how-buildings-carry-their/' },
       { en: 'Façade engineering', hi: 'अग्रभाग अभियांत्रिकी', to: '/library/map/architecture/alb-07-02-fa-ade-engineering-designing-the-skin-of-a/' },
       { en: 'Building services engineering', hi: 'भवन सेवा अभियांत्रिकी', to: '/library/map/architecture/alb-07-01-building-services-engineering-the-systems-that/' },
-      { en: 'Urban morphology', hi: 'नगरीय आकृति विज्ञान', to: '/library/map/architecture/alb-06-05-urban-morphology-reading-the-form-of-cities/' },
     ],
   },
   {

@@ -10,6 +10,13 @@ type Course = { field?: string; href?: string; growing?: boolean; k: [string, st
 
 export const NEW_COURSES: Course[] = [
   {
+    field: 'PCS',
+    growing: true,
+    k: ['New course · Psychology', 'नया कोर्स · मनोविज्ञान'],
+    title: ['Psychology and the mind, the full story', 'मनोविज्ञान और मन की पूरी कहानी'],
+    text: ['From thirty tasks set for Paris schoolchildren in 1905 to a nine-question depression checklist: how psychologists assess people and diagnose mental disorders so far, more branches coming.', 'पेरिस के स्कूली बच्चों के लिए 1905 में बनाए गए तीस कार्यों से नौ सवालों वाली अवसाद जाँच सूची तक: मनोवैज्ञानिक लोगों का आकलन और मानसिक विकारों का निदान कैसे करते हैं, और शाखाएँ आ रही हैं।'],
+  },
+  {
     field: 'ALB',
     k: ['New course · Architecture', 'नया कोर्स · वास्तुकला'],
     title: ['Architecture, landscape and the built environment, the full story', 'वास्तुकला, भूदृश्य और निर्मित पर्यावरण की पूरी कहानी'],
