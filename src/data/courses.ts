@@ -14,7 +14,7 @@ export const NEW_COURSES: Course[] = [
     growing: true,
     k: ['New course · Behavioural Sciences', 'नया कोर्स · व्यवहार विज्ञान'],
     title: ['Behavioural sciences, the full story', 'व्यवहार विज्ञान की पूरी कहानी'],
-    text: ['From hospital tokens to a classroom game that kept boys away from drugs: how applied behaviour analysis changes real behaviour and how analysts find out why a behaviour happens so far, more branches coming.', 'अस्पताल के टोकन से लेकर एक कक्षा खेल तक जिसने लड़कों को नशे से दूर रखा: व्यावहारिक व्यवहार विश्लेषण असली व्यवहार को कैसे बदलता है और विश्लेषक कैसे पता लगाते हैं कि कोई व्यवहार क्यों होता है, और शाखाएँ आ रही हैं।'],
+    text: ['From hospital tokens to a classroom game that kept boys away from drugs: how applied behaviour analysis changes real behaviour, how analysts find out why a behaviour happens and how rewards, punishment and situations shape what we do so far, more branches coming.', 'अस्पताल के टोकन से लेकर एक कक्षा खेल तक जिसने लड़कों को नशे से दूर रखा: व्यावहारिक व्यवहार विश्लेषण असली व्यवहार को कैसे बदलता है, विश्लेषक कैसे पता लगाते हैं कि कोई व्यवहार क्यों होता है और पुरस्कार, सज़ा और परिस्थितियाँ हमारे व्यवहार को कैसे आकार देती हैं, और शाखाएँ आ रही हैं।'],
   },
   {
     field: 'PCS',
