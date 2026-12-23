@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Environment done, Agriculture next', hi: 'पेड़ पर ताज़ा: पर्यावरण पूरा, अब खेती',
     lines: [
+      { en: 'Variety testing and release: how a new crop variety earns its place in farmers fields', hi: 'किस्म परीक्षण और विमोचन: नई फ़सल किस्म किसानों के खेतों में अपनी जगह कैसे बनाती है', to: '/library/map/agriculture/aff-10-04-variety-testing-and-release-how-a-new-crop/' },
       { en: 'Seed physiology and storage: how seeds rest, wake and stay alive', hi: 'बीज शरीरक्रिया और भंडारण: बीज कैसे विश्राम करते, जागते और जीवित रहते हैं', to: '/library/map/agriculture/aff-10-03-seed-physiology-and-storage-how-seeds-rest-wake/' },
       { en: 'Molecular breeding: using DNA to build better crops faster', hi: 'आणविक प्रजनन: डीएनए की मदद से बेहतर फ़सलें तेज़ी से बनाना', to: '/library/map/agriculture/aff-10-02-molecular-breeding-using-dna-to-build-better/' },
       { en: 'Crop genetic resources: saving the seeds that feed the future', hi: 'फ़सल आनुवंशिक संसाधन: भविष्य का पेट भरने वाले बीजों को बचाना', to: '/library/map/agriculture/aff-10-01-crop-genetic-resources-saving-the-seeds-that/' },
       { en: 'Weed biology and management: the plants that compete with our crops', hi: 'खरपतवार जीव विज्ञान और प्रबंधन: हमारी फ़सलों से होड़ करने वाले पौधे', to: '/library/map/agriculture/aff-09-05-weed-biology-and-management-the-plants-that/' },
-      { en: 'Pesticide science and resistance management: using crop chemicals safely and keeping them working', hi: 'कीटनाशक विज्ञान और प्रतिरोध प्रबंधन: फ़सल रसायनों का सुरक्षित उपयोग और उन्हें असरदार बनाए रखना', to: '/library/map/agriculture/aff-09-04-pesticide-science-and-resistance-management/' },
     ],
   },
   {
