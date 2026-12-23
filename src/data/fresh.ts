@@ -10,7 +10,7 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Architecture done, Mind & Meaning next', hi: 'पेड़ पर ताज़ा: वास्तुकला पूरी, अब मन और अर्थ',
+    en: 'Fresh on the tree: Psychology done, Behavioural Sciences next', hi: 'पेड़ पर ताज़ा: मनोविज्ञान पूरा, अब व्यवहार विज्ञान',
     lines: [
       { en: 'Personnel selection', hi: 'कर्मचारी चयन', to: '/library/map/psychology/pcs-09-04-personnel-selection-which-hiring-methods-predict/' },
       { en: 'Organisational behaviour', hi: 'संगठनात्मक व्यवहार', to: '/library/map/psychology/pcs-09-03-organisational-behaviour-what-motivates-people/' },
