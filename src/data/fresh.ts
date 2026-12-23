@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Geography done, Environment next', hi: 'पेड़ पर ताज़ा: भूगोल पूरा, अब पर्यावरण',
     lines: [
+      { en: 'Atmospheric environment: the thin shell of air around Earth', hi: 'वायुमंडलीय पर्यावरण: पृथ्वी के चारों ओर हवा का पतला आवरण', to: '/library/map/environment/ess-06-01-atmospheric-environment-the-thin-shell-of-air/' },
+      { en: 'Pollution prevention and control: at the source and the pipe', hi: 'प्रदूषण निवारण और नियंत्रण: स्रोत पर और पाइप पर', to: '/library/map/environment/ess-05-04-pollution-prevention-and-control-stopping/' },
       { en: 'Life-cycle assessment: a product footprint from cradle to grave', hi: 'जीवन-चक्र आकलन: पालने से क़ब्र तक उत्पाद का पदचिह्न', to: '/library/map/environment/ess-05-03-life-cycle-assessment-measuring-a-product-s/' },
       { en: 'Environmental management systems: how firms keep improving', hi: 'पर्यावरण प्रबंधन प्रणालियाँ: संगठन लगातार कैसे सुधरते हैं', to: '/library/map/environment/ess-05-02-environmental-management-systems-how/' },
       { en: 'Environmental impact assessment: looking before you leap', hi: 'पर्यावरण प्रभाव आकलन: क़दम उठाने से पहले देखना', to: '/library/map/environment/ess-05-01-environmental-impact-assessment-looking-before/' },
-      { en: 'Sustainability transitions: how societies change course', hi: 'सततता संक्रमण: समाज अपनी दिशा कैसे बदलते हैं', to: '/library/map/environment/ess-04-04-sustainability-transitions-how-whole-societies/' },
-      { en: 'Natural capital accounting: nature on the balance sheet', hi: 'प्राकृतिक पूँजी लेखांकन: प्रकृति राष्ट्रीय बहीखाते में', to: '/library/map/environment/ess-04-03-natural-capital-accounting-putting-nature-on-the/' },
     ],
   },
   {
