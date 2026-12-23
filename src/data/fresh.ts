@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Psychology done, Behavioural Sciences next', hi: 'पेड़ पर ताज़ा: मनोविज्ञान पूरा, अब व्यवहार विज्ञान',
     lines: [
+      { en: 'Cognitive ergonomics', hi: 'संज्ञानात्मक श्रम-दक्षता', to: '/library/map/behaviour/beh-05-01-cognitive-ergonomics-how-work-is-fitted-to-the/' },
       { en: 'Multi-criteria decision analysis', hi: 'बहु-मानदंड निर्णय विश्लेषण', to: '/library/map/behaviour/beh-04-04-multi-criteria-decision-analysis-how-to-weigh/' },
       { en: 'Judgement under uncertainty', hi: 'अनिश्चितता में आकलन', to: '/library/map/behaviour/beh-04-03-judgement-under-uncertainty-how-well-experts-and/' },
       { en: 'Group decision-making', hi: 'समूह निर्णय', to: '/library/map/behaviour/beh-04-02-group-decision-making-when-a-crowd-is-wiser-than/' },
       { en: 'Decision analysis', hi: 'निर्णय विश्लेषण', to: '/library/map/behaviour/beh-04-01-decision-analysis-how-decision-trees-and/' },
-      { en: 'Replication and reproducibility', hi: 'पुनरावृत्ति और पुनरुत्पादन', to: '/library/map/behaviour/beh-03-04-replication-and-reproducibility-how-often/' },
     ],
   },
   {
