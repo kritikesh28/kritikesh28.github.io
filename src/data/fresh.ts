@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Earth sciences done, Geography next', hi: 'पेड़ पर ताज़ा: पृथ्वी विज्ञान पूरा, अब भूगोल',
     lines: [
+      { en: 'Lidar and radar: lost cities under the jungle, NISAR and a sinking Joshimath', hi: 'लाइडार और रडार: जंगल के नीचे खोए शहर, निसार और धँसता जोशीमठ', to: '/library/map/geography/ggp-07-02-lidar-and-radar-remote-sensing-seeing-through/' },
+      { en: 'Image classification: how computers turn satellite images into land-cover maps', hi: 'छवि वर्गीकरण: कंप्यूटर उपग्रह छवियों को भूमि आवरण के नक्शों में कैसे बदलते हैं', to: '/library/map/geography/ggp-07-01-image-classification-how-computers-turn/' },
       { en: 'Urban and regional planning: from garden cities and Chandigarh to Delhi master plans', hi: 'नगरीय और प्रादेशिक नियोजन: गार्डन सिटी और चंडीगढ़ से दिल्ली के मास्टर प्लान तक', to: '/library/map/geography/ggp-06-04-urban-and-regional-planning-how-cities-and/' },
       { en: 'Spatial interaction models: how gravity models predict flows of people and trade', hi: 'स्थानिक अंतःक्रिया मॉडल: गुरुत्व मॉडल लोगों और व्यापार के प्रवाह का पूर्वानुमान कैसे लगाते हैं', to: '/library/map/geography/ggp-06-03-spatial-interaction-models-how-geographers/' },
       { en: 'Regional development: Myrdal and cumulative causation, southern states at 30 percent of GDP, and 112 aspirational districts', hi: 'प्रादेशिक विकास: मिर्डल और संचयी कार्य-कारण, GDP में दक्षिणी राज्यों का 30 प्रतिशत, और 112 आकांक्षी ज़िले', to: '/library/map/geography/ggp-06-02-regional-development-why-some-regions-prosper/' },
-      { en: 'Land use and transport: the one-hour travel budget, roads that fill up one for one, Curitiba buses, and 1,000 km of Indian metro', hi: 'भूमि उपयोग और परिवहन: एक घंटे का यात्रा बजट, एक के बदले एक भरती सड़कें, कूरितिबा की बसें, और 1,000 किमी भारतीय मेट्रो', to: '/library/map/geography/ggp-06-01-land-use-and-transport-interaction-how-roads-and/' },
-      { en: 'Soil geography: soil belts from tundra to steppe, a world soil map in eleven volumes, SoilGrids at 250 metres, and Kerala laterite', hi: 'मृदा भूगोल: टुंड्रा से स्टेपी तक मिट्टी की पट्टियाँ, ग्यारह खंडों का विश्व मृदा मानचित्र, 250 मीटर पर सॉइलग्रिड्स, और केरल का लैटेराइट', to: '/library/map/geography/ggp-05-05-soil-geography-mapping-the-living-skin-of-the/' },
     ],
   },
   {
