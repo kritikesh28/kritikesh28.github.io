@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Geography done, Environment next', hi: 'पेड़ पर ताज़ा: भूगोल पूरा, अब पर्यावरण',
     lines: [
+      { en: 'Natural capital accounting: nature on the balance sheet', hi: 'प्राकृतिक पूँजी लेखांकन: प्रकृति राष्ट्रीय बहीखाते में', to: '/library/map/environment/ess-04-03-natural-capital-accounting-putting-nature-on-the/' },
+      { en: 'Environmental law and policy: rules that protect nature', hi: 'पर्यावरण क़ानून और नीति: प्रकृति की रक्षा करने वाले नियम', to: '/library/map/environment/ess-04-02-environmental-law-and-policy-the-rules-that/' },
       { en: 'Environmental justice: who bears the burden of pollution', hi: 'पर्यावरणीय न्याय: प्रदूषण का बोझ कौन उठाता है', to: '/library/map/environment/ess-04-01-environmental-justice-who-bears-the-burden-of/' },
       { en: 'Environmental risk assessment: how dangerous is pollution?', hi: 'पर्यावरणीय जोखिम आकलन: प्रदूषण कितना ख़तरनाक है?', to: '/library/map/environment/ess-03-04-environmental-risk-assessment-judging-how/' },
       { en: 'Environmental monitoring: keeping watch on air, water and life', hi: 'पर्यावरण निगरानी: हवा, पानी और जीवन पर नज़र', to: '/library/map/environment/ess-03-03-environmental-monitoring-keeping-watch-on-air/' },
-      { en: 'Ecotoxicology: how pollutants harm living things', hi: 'पारिस्थितिक विषविज्ञान: प्रदूषक जीवों को कैसे नुकसान पहुँचाते हैं', to: '/library/map/environment/ess-03-02-ecotoxicology-how-pollutants-harm-living-things/' },
-      { en: 'Contaminant fate and transport: where pollutants go', hi: 'प्रदूषकों का भाग्य और परिवहन: प्रदूषक कहाँ जाते हैं', to: '/library/map/environment/ess-03-01-contaminant-fate-and-transport-where-pollutants/' },
     ],
   },
   {
