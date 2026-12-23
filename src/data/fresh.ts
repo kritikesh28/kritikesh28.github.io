@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Environment done, Agriculture next', hi: 'पेड़ पर ताज़ा: पर्यावरण पूरा, अब खेती',
     lines: [
+      { en: 'Forest restoration: bringing back forests to degraded land', hi: 'वन पुनर्स्थापना: क्षरित ज़मीन पर वनों को लौटाना', to: '/library/map/agriculture/aff-07-04-forest-restoration-bringing-back-forests-to/' },
       { en: 'Forest policy and economics: who owns forests and what they are worth', hi: 'वन नीति और अर्थशास्त्र: वनों का मालिक कौन है और उनकी क़ीमत क्या है', to: '/library/map/agriculture/aff-07-03-forest-policy-and-economics-who-owns-forests-who/' },
       { en: 'Forest mensuration and inventory: counting and measuring the trees', hi: 'वन मापन और गणना: पेड़ों को गिनना और मापना', to: '/library/map/agriculture/aff-07-02-forest-mensuration-and-inventory-counting-and/' },
       { en: 'Forest ecology: how forests live, breathe and renew themselves', hi: 'वन पारिस्थितिकी: वन कैसे जीते, साँस लेते और ख़ुद को नया करते हैं', to: '/library/map/agriculture/aff-07-01-forest-ecology-how-forests-live-breathe-and/' },
       { en: 'Sustainable fisheries management: catching fish today, keeping fish for tomorrow', hi: 'टिकाऊ मत्स्य प्रबंधन: आज मछली पकड़ना, कल के लिए मछली बचाना', to: '/library/map/agriculture/aff-06-06-sustainable-fisheries-management-catching-fish/' },
-      { en: 'Marine aquaculture: farming salmon, shellfish and seaweed in the sea', hi: 'समुद्री जलीय कृषि: समुद्र में सैल्मन, शंख-सीपी और समुद्री शैवाल की खेती', to: '/library/map/agriculture/aff-06-05-marine-aquaculture-farming-salmon-shellfish-and/' },
     ],
   },
   {
