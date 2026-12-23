@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Geography done, Environment next', hi: 'पेड़ पर ताज़ा: भूगोल पूरा, अब पर्यावरण',
     lines: [
+      { en: 'Life-cycle assessment: a product footprint from cradle to grave', hi: 'जीवन-चक्र आकलन: पालने से क़ब्र तक उत्पाद का पदचिह्न', to: '/library/map/environment/ess-05-03-life-cycle-assessment-measuring-a-product-s/' },
+      { en: 'Environmental management systems: how firms keep improving', hi: 'पर्यावरण प्रबंधन प्रणालियाँ: संगठन लगातार कैसे सुधरते हैं', to: '/library/map/environment/ess-05-02-environmental-management-systems-how/' },
       { en: 'Environmental impact assessment: looking before you leap', hi: 'पर्यावरण प्रभाव आकलन: क़दम उठाने से पहले देखना', to: '/library/map/environment/ess-05-01-environmental-impact-assessment-looking-before/' },
       { en: 'Sustainability transitions: how societies change course', hi: 'सततता संक्रमण: समाज अपनी दिशा कैसे बदलते हैं', to: '/library/map/environment/ess-04-04-sustainability-transitions-how-whole-societies/' },
       { en: 'Natural capital accounting: nature on the balance sheet', hi: 'प्राकृतिक पूँजी लेखांकन: प्रकृति राष्ट्रीय बहीखाते में', to: '/library/map/environment/ess-04-03-natural-capital-accounting-putting-nature-on-the/' },
-      { en: 'Environmental law and policy: rules that protect nature', hi: 'पर्यावरण क़ानून और नीति: प्रकृति की रक्षा करने वाले नियम', to: '/library/map/environment/ess-04-02-environmental-law-and-policy-the-rules-that/' },
-      { en: 'Environmental justice: who bears the burden of pollution', hi: 'पर्यावरणीय न्याय: प्रदूषण का बोझ कौन उठाता है', to: '/library/map/environment/ess-04-01-environmental-justice-who-bears-the-burden-of/' },
     ],
   },
   {
