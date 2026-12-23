@@ -14,7 +14,7 @@ export const NEW_COURSES: Course[] = [
     growing: true,
     k: ['New course · Psychology', 'नया कोर्स · मनोविज्ञान'],
     title: ['Psychology and the mind, the full story', 'मनोविज्ञान और मन की पूरी कहानी'],
-    text: ['From thirty tasks set for Paris schoolchildren in 1905 to a nine-question depression checklist: how psychologists assess people and diagnose mental disorders so far, more branches coming.', 'पेरिस के स्कूली बच्चों के लिए 1905 में बनाए गए तीस कार्यों से नौ सवालों वाली अवसाद जाँच सूची तक: मनोवैज्ञानिक लोगों का आकलन और मानसिक विकारों का निदान कैसे करते हैं, और शाखाएँ आ रही हैं।'],
+    text: ['From thirty tasks set for Paris schoolchildren in 1905 to a nine-question depression checklist: how psychologists assess people and diagnose mental disorders and how cognitive behavioural therapy changes thoughts and actions so far, more branches coming.', 'पेरिस के स्कूली बच्चों के लिए 1905 में बनाए गए तीस कार्यों से नौ सवालों वाली अवसाद जाँच सूची तक: मनोवैज्ञानिक लोगों का आकलन और मानसिक विकारों का निदान कैसे करते हैं और संज्ञानात्मक व्यवहार थेरेपी सोच और व्यवहार को कैसे बदलती है, और शाखाएँ आ रही हैं।'],
   },
   {
     field: 'ALB',
