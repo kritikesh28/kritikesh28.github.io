@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Architecture done, Mind & Meaning next', hi: 'पेड़ पर ताज़ा: वास्तुकला पूरी, अब मन और अर्थ',
     lines: [
+      { en: 'Perception: how the brain turns signals into a world', hi: 'बोध: मस्तिष्क संकेतों से दुनिया कैसे रचता है', to: '/library/map/psychology/pcs-02-06-perception-how-the-brain-turns-signals-into-a/' },
       { en: 'Memory: how we store experience, and why we forget', hi: 'स्मृति: हम अनुभव कैसे सँजोते हैं, और क्यों भूलते हैं', to: '/library/map/psychology/pcs-02-05-memory-how-we-store-experience-and-why-we-forget/' },
       { en: 'Learning: how experience changes what we do', hi: 'सीखना: अनुभव हमारे व्यवहार को कैसे बदलता है', to: '/library/map/psychology/pcs-02-04-learning-how-experience-changes-what-we-do/' },
       { en: 'Language and thought: does the language we speak shape how we think?', hi: 'भाषा और विचार: क्या हमारी भाषा हमारे सोचने का ढंग बदलती है?', to: '/library/map/psychology/pcs-02-03-language-and-thought-does-the-language-we-speak/' },
       { en: 'Decision-making: how people choose, and why they sometimes choose badly', hi: 'निर्णय लेना: लोग कैसे चुनते हैं, और कभी-कभी ग़लत क्यों चुनते हैं', to: '/library/map/psychology/pcs-02-02-decision-making-how-people-choose-and-why-they/' },
-      { en: 'Attention: how the mind chooses what to notice', hi: 'ध्यान: मन कैसे चुनता है कि क्या देखें', to: '/library/map/psychology/pcs-02-01-attention-how-the-mind-chooses-what-to-notice/' },
     ],
   },
   {
