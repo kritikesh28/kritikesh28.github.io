@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Behavioural Sciences done, Philosophy, Ethics & Logic next', hi: 'पेड़ पर ताज़ा: व्यवहार विज्ञान पूरा, अब दर्शन, नीति और तर्क',
     lines: [
+      { en: 'PEL.08.02 Intentionality', hi: 'PEL.08.02 आशयिकता', to: '/library/map/philosophy/pel-08-02-intentionality-what-it-means-for-a-mind-to-be/' },
       { en: 'Philosophy: what is the hard problem of consciousness? Nagel bat, Chalmers zombies, Mary room, the 2025 adversarial test and Samkhya witness', hi: 'दर्शन: चेतना की कठिन समस्या क्या है? नागेल का चमगादड़, चामर्स के ज़ॉम्बी, मैरी का कमरा, 2025 की प्रतिद्वंद्वी जाँच और सांख्य का साक्षी', to: '/library/map/philosophy/pel-08-01-consciousness-what-the-hard-problem-is-whether/' },
       { en: 'Philosophy: do numbers exist? Benacerraf challenge, indispensability and cicadas, structuralism and the Vaisheshika twoness of two jugs', hi: 'दर्शन: क्या संख्याएँ मौजूद हैं? बेनासेराफ़ की चुनौती, अपरिहार्यता और सिकाडा, संरचनावाद और दो घड़ों का वैशेषिक द्वित्व', to: '/library/map/philosophy/pel-07-03-mathematical-objects-and-truth-whether-numbers/' },
       { en: 'Philosophy: is mathematics logic or a game with symbols? Frege and Hume principle, the war of the frogs and the mice, Lakatos and Indian upapatti', hi: 'दर्शन: क्या गणित तर्कशास्त्र है या प्रतीकों का खेल? फ़्रेगे और ह्यूम सिद्धांत, मेंढकों और चूहों का युद्ध, लकातोश और भारतीय उपपत्ति', to: '/library/map/philosophy/pel-07-02-foundations-of-mathematics-whether-mathematics/' },
       { en: 'Philosophy: can a rock compute, and is information physical? Putnam, Searle wall, Shannon, Bar-Hillel-Carnap paradox and Landauer', hi: 'दर्शन: क्या एक चट्टान संगणना कर सकती है, और क्या सूचना भौतिक है? पुटनम, सर्ल की दीवार, शैनन, बार-हिलेल-कार्नाप विरोधाभास और लैंडाउअर', to: '/library/map/philosophy/pel-07-01-computation-and-information-what-it-is-for/' },
-      { en: 'Philosophy: how do we do things with words? Austin performatives, Searle five speech acts and the Mimamsa shyena paradox', hi: 'दर्शन: हम शब्दों से काम कैसे करते हैं? ऑस्टिन के कृत्यात्मक कथन, सर्ल के पाँच वाक्-कर्म और मीमांसा का श्येन विरोधाभास', to: '/library/map/philosophy/pel-06-03-speech-acts-how-we-do-things-with-words-how-many/' },
     ],
   },
   {
