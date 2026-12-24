@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Education & Learning done, Sociology next', hi: 'पेड़ पर ताज़ा: शिक्षा और सीखना पूरा, अब समाजशास्त्र',
     lines: [
+      { en: 'SSS.04.02 Education and knowledge sociology', hi: 'SSS.04.02 शिक्षा और ज्ञान का समाजशास्त्र', to: '/library/map/sociology/sss-04-02-education-and-knowledge-sociology-why-the-same/' },
       { en: 'SSS.04.01 Economic sociology', hi: 'SSS.04.01 आर्थिक समाजशास्त्र', to: '/library/map/sociology/sss-04-01-economic-sociology-why-the-shopkeeper-writes/' },
       { en: 'SSS.03.04 Social stratification and inequality', hi: 'SSS.03.04 सामाजिक स्तरीकरण और असमानता', to: '/library/map/sociology/sss-03-04-social-stratification-and-inequality-why-time/' },
       { en: 'SSS.03.03 Critical and feminist theory', hi: 'SSS.03.03 आलोचनात्मक और नारीवादी सिद्धांत', to: '/library/map/sociology/sss-03-03-critical-and-feminist-theory-why-a-grain/' },
       { en: 'SSS.03.02 Contemporary social theory', hi: 'SSS.03.02 समकालीन सामाजिक सिद्धांत', to: '/library/map/sociology/sss-03-02-contemporary-social-theory-what-a-dishwasher-on/' },
-      { en: 'SSS.03.01 Classical social theory', hi: 'SSS.03.01 शास्त्रीय सामाजिक सिद्धांत', to: '/library/map/sociology/sss-03-01-classical-social-theory-why-marx-read-the/' },
     ],
   },
   {
