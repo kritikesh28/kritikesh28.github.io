@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Religion & Traditions done, Education & Learning next', hi: 'पेड़ पर ताज़ा: धर्म और परंपराएँ पूरा, अब शिक्षा और सीखना',
     lines: [
+      { en: 'ELS.06.04 Professional learning', hi: 'ELS.06.04 पेशे में सीखना', to: '/library/map/education/els-06-04-professional-learning-why-thirty-years-of/' },
       { en: 'ELS.06.03 Higher education governance', hi: 'ELS.06.03 उच्च शिक्षा का शासन', to: '/library/map/education/els-06-03-higher-education-governance-when-students-fined/' },
       { en: 'ELS.06.02 Continuing education', hi: 'ELS.06.02 सतत शिक्षा', to: '/library/map/education/els-06-02-continuing-education-how-workmen-in-a-crowded/' },
       { en: 'ELS.06.01 Andragogy and adult learning', hi: 'ELS.06.01 बड़ों का सीखना', to: '/library/map/education/els-06-01-andragogy-and-adult-learning-why-an-old-word/' },
       { en: 'ELS.05.04 Technology-enhanced assessment', hi: 'ELS.05.04 तकनीक से परखना', to: '/library/map/education/els-05-04-technology-enhanced-assessment-how-a-pencil-mark/' },
-      { en: 'ELS.05.03 Online and blended learning', hi: 'ELS.05.03 ऑनलाइन और मिश्रित शिक्षा', to: '/library/map/education/els-05-03-online-and-blended-learning-how-nelson-mandela/' },
     ],
   },
   {
