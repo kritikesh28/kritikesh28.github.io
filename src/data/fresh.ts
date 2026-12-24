@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Philosophy, Ethics & Logic done, Religion & Traditions next', hi: 'पेड़ पर ताज़ा: दर्शन, नीति और तर्क पूरा, अब धर्म और परंपराएँ',
     lines: [
+      { en: 'RTC.02.01 Biblical studies', hi: 'RTC.02.01 बाइबिल अध्ययन', to: '/library/map/religion/rtc-02-01-biblical-studies-what-the-bible-is-and-how-its/' },
       { en: 'RTC.01.04 Meditation and practice traditions', hi: 'RTC.01.04 ध्यान और साधना की परंपराएँ', to: '/library/map/religion/rtc-01-04-meditation-and-practice-traditions-what-buddhist/' },
       { en: 'RTC.01.03 History of Buddhist traditions', hi: 'RTC.01.03 बौद्ध परंपराओं का इतिहास', to: '/library/map/religion/rtc-01-03-history-of-buddhist-traditions-how-buddhism/' },
       { en: 'RTC.01.02 Buddhist texts and canons', hi: 'RTC.01.02 बौद्ध ग्रंथ और संग्रह', to: '/library/map/religion/rtc-01-02-buddhist-texts-and-canons-how-the-buddha-s/' },
       { en: 'RTC.01.01 Buddhist philosophy', hi: 'RTC.01.01 बौद्ध दर्शन', to: '/library/map/religion/rtc-01-01-buddhist-philosophy-what-the-buddha-taught-about/' },
-      { en: 'PEL.10.04 Social contract traditions', hi: 'PEL.10.04 सामाजिक अनुबंध की परंपराएँ', to: '/library/map/philosophy/pel-10-04-social-contract-traditions-why-people-might/' },
     ],
   },
   {
