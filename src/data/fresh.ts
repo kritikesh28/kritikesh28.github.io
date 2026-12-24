@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Religion & Traditions done, Education & Learning next', hi: 'पेड़ पर ताज़ा: धर्म और परंपराएँ पूरा, अब शिक्षा और सीखना',
     lines: [
+      { en: 'ELS.04.03 Metacognition', hi: 'ELS.04.03 परासंज्ञान', to: '/library/map/education/els-04-03-metacognition-why-we-think-we-understand-a-zip/' },
       { en: 'ELS.04.02 Learning and memory', hi: 'ELS.04.02 सीखना और याददाश्त', to: '/library/map/education/els-04-02-learning-and-memory-why-the-easier-way-to-study/' },
       { en: 'ELS.04.01 Learner development', hi: 'ELS.04.01 सीखने वाले का विकास', to: '/library/map/education/els-04-01-learner-development-why-a-birthday-can-decide-a/' },
       { en: 'ELS.03.04 Sociology of education', hi: 'ELS.03.04 शिक्षा का समाजशास्त्र', to: '/library/map/education/els-03-04-sociology-of-education-why-3-700-people-with/' },
       { en: 'ELS.03.03 Educational philosophy', hi: 'ELS.03.03 शिक्षा-दर्शन', to: '/library/map/education/els-03-03-educational-philosophy-whether-school-should/' },
-      { en: 'ELS.03.02 Educational history', hi: 'ELS.03.02 शिक्षा का इतिहास', to: '/library/map/education/els-03-02-educational-history-what-a-sumerian-schoolboy/' },
     ],
   },
   {
