@@ -10,6 +10,13 @@ type Course = { field?: string; href?: string; growing?: boolean; k: [string, st
 
 export const NEW_COURSES: Course[] = [
   {
+    field: 'ELS',
+    growing: true,
+    k: ['New course · Education and Learning', 'नया कोर्स · शिक्षा और सीखना'],
+    title: ['Education and learning, the full story', 'शिक्षा और सीखने की पूरी कहानी'],
+    text: ['From a plan for a course to what stays in the mind of a child: why good courses are planned from the end and what Yash Pal found in the Indian schoolbag, so far, more branches coming.', 'एक कोर्स की योजना से बच्चे के मन में बची बात तक: अच्छे कोर्स अंत से क्यों शुरू होते हैं और यशपाल को भारतीय बस्ते में क्या मिला, और शाखाएँ आ रही हैं।'],
+  },
+  {
     field: 'RTC',
     k: ['New course · Religion and Traditions', 'नया कोर्स · धर्म और परंपराएँ'],
     title: ['Religion and traditions, the full story', 'धर्म और परंपराओं की पूरी कहानी'],
