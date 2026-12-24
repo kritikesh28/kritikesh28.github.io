@@ -10,7 +10,7 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Religion & Traditions done, Education & Learning next', hi: 'पेड़ पर ताज़ा: धर्म और परंपराएँ पूरा, अब शिक्षा और सीखना',
+    en: 'Fresh on the tree: Education & Learning done, Sociology next', hi: 'पेड़ पर ताज़ा: शिक्षा और सीखना पूरा, अब समाजशास्त्र',
     lines: [
       { en: 'ELS.09.04 Inclusive classroom practice', hi: 'ELS.09.04 सबको साथ लेकर चलने वाली कक्षा', to: '/library/map/education/els-09-04-inclusive-classroom-practice-a-country-that-did/' },
       { en: 'ELS.09.03 Gifted education', hi: 'ELS.09.03 प्रतिभाशाली बच्चों की शिक्षा', to: '/library/map/education/els-09-03-gifted-education-a-test-that-two-later-nobel/' },
