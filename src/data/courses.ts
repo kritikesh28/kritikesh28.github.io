@@ -10,6 +10,13 @@ type Course = { field?: string; href?: string; growing?: boolean; k: [string, st
 
 export const NEW_COURSES: Course[] = [
   {
+    field: 'PIR',
+    growing: true,
+    k: ['New course · Political Science', 'नया कोर्स · राजनीति विज्ञान'],
+    title: ['Political Science, the full story', 'राजनीति विज्ञान की पूरी कहानी'],
+    text: ['From the village vegetable seller to the summit of nations: how old a constitution gets and why a king stopped being king for 36 hours, so far, more branches coming.', 'क़स्बे के सब्ज़ी वाले से देशों के शिखर सम्मेलन तक: संविधान कितना जीता है और एक राजा 36 घंटे राजा क्यों नहीं रहा, और शाखाएँ आ रही हैं।'],
+  },
+  {
     field: 'ANT',
     k: ['New course · Anthropology', 'नया कोर्स · मानव विज्ञान'],
     title: ['Anthropology, the full story', 'मानव विज्ञान की पूरी कहानी'],
