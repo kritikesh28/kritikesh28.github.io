@@ -10,7 +10,7 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Behavioural Sciences done, Philosophy, Ethics & Logic next', hi: 'पेड़ पर ताज़ा: व्यवहार विज्ञान पूरा, अब दर्शन, नीति और तर्क',
+    en: 'Fresh on the tree: Philosophy, Ethics & Logic done, Religion & Traditions next', hi: 'पेड़ पर ताज़ा: दर्शन, नीति और तर्क पूरा, अब धर्म और परंपराएँ',
     lines: [
       { en: 'PEL.10.04 Social contract traditions', hi: 'PEL.10.04 सामाजिक अनुबंध की परंपराएँ', to: '/library/map/philosophy/pel-10-04-social-contract-traditions-why-people-might/' },
       { en: 'PEL.10.03 Rights and duties', hi: 'PEL.10.03 अधिकार और कर्तव्य', to: '/library/map/philosophy/pel-10-03-rights-and-duties-what-it-means-to-have-a-right/' },
