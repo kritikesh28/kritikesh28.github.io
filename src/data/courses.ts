@@ -14,7 +14,7 @@ export const NEW_COURSES: Course[] = [
     growing: true,
     k: ['New course · Sociology', 'नया कोर्स · समाजशास्त्र'],
     title: ['Sociology, the full story', 'समाजशास्त्र की पूरी कहानी'],
-    text: ['From the number of cradles to the rules nobody wrote down: how a soap opera made families smaller, why the big family of the old days hardly existed, what a bus ticket did against hunger and who gave us forty more years of life, so far, more branches coming.', 'पालनों की गिनती से उन नियमों तक जो किसी ने लिखे नहीं: एक धारावाहिक ने परिवार छोटे कैसे किए, पुराने ज़माने का बड़ा परिवार लगभग था ही क्यों नहीं, एक बस टिकट ने भूख के ख़िलाफ़ क्या किया और हमें ज़िंदगी के चालीस साल ज़्यादा किसने दिए, और शाखाएँ आ रही हैं।'],
+    text: ['From the number of cradles to the rules nobody wrote down: how a soap opera made families smaller, why the big family of the old days hardly existed, what a bus ticket did against hunger, who gave us forty more years of life and why the great famine of the seventies never came, so far, more branches coming.', 'पालनों की गिनती से उन नियमों तक जो किसी ने लिखे नहीं: एक धारावाहिक ने परिवार छोटे कैसे किए, पुराने ज़माने का बड़ा परिवार लगभग था ही क्यों नहीं, एक बस टिकट ने भूख के ख़िलाफ़ क्या किया, हमें ज़िंदगी के चालीस साल ज़्यादा किसने दिए और सत्तर के दशक का बड़ा अकाल आया क्यों नहीं, और शाखाएँ आ रही हैं।'],
   },
   {
     field: 'ELS',
