@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Education & Learning done, Sociology next', hi: 'पेड़ पर ताज़ा: शिक्षा और सीखना पूरा, अब समाजशास्त्र',
     lines: [
+      { en: 'SSS.02.03 Neighbourhood studies', hi: 'SSS.02.03 मोहल्लों का अध्ययन', to: '/library/map/sociology/sss-02-03-neighbourhood-studies-the-professor-who-smashed/' },
       { en: 'SSS.02.02 Environment-society relationships', hi: 'SSS.02.02 पर्यावरण और समाज का रिश्ता', to: '/library/map/sociology/sss-02-02-environment-society-relationships-the-housewives/' },
       { en: 'SSS.02.01 Community change', hi: 'SSS.02.01 समुदाय में बदलाव', to: '/library/map/sociology/sss-02-01-community-change-the-village-where-the-men/' },
       { en: 'SSS.01.04 Population projections', hi: 'SSS.01.04 आबादी के अनुमान', to: '/library/map/sociology/sss-01-04-population-projections-how-to-work-out-the/' },
       { en: 'SSS.01.03 Mortality and health transition', hi: 'SSS.01.03 मृत्यु दर और सेहत का बदलाव', to: '/library/map/sociology/sss-01-03-mortality-and-health-transition-who-gave-us-the/' },
-      { en: 'SSS.01.02 Migration and population mobility', hi: 'SSS.01.02 प्रवास और लोगों का आना-जाना', to: '/library/map/sociology/sss-01-02-migration-and-population-mobility-the-largest/' },
     ],
   },
   {
