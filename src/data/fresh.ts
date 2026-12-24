@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Education & Learning done, Sociology next', hi: 'पेड़ पर ताज़ा: शिक्षा और सीखना पूरा, अब समाजशास्त्र',
     lines: [
+      { en: 'SSS.05.04 Sampling and survey error', hi: 'SSS.05.04 प्रतिचयन और सर्वेक्षण की त्रुटि', to: '/library/map/sociology/sss-05-04-sampling-and-survey-error-why-250-000-answers/' },
       { en: 'SSS.05.03 Quantitative analysis', hi: 'SSS.05.03 मात्रात्मक विश्लेषण', to: '/library/map/sociology/sss-05-03-quantitative-analysis-whether-alms-make-people/' },
       { en: 'SSS.05.02 Qualitative analysis', hi: 'SSS.05.02 गुणात्मक विश्लेषण', to: '/library/map/sociology/sss-05-02-qualitative-analysis-how-forty-hours-of-talk/' },
       { en: 'SSS.05.01 Interview and questionnaire design', hi: 'SSS.05.01 साक्षात्कार और प्रश्नावली बनाना', to: '/library/map/sociology/sss-05-01-interview-and-questionnaire-design-how-one-word/' },
       { en: 'SSS.04.09 Urban sociology', hi: 'SSS.04.09 शहरी समाजशास्त्र', to: '/library/map/sociology/sss-04-09-urban-sociology-whether-big-cities-make-people/' },
-      { en: 'SSS.04.08 Sociology of religion', hi: 'SSS.04.08 धर्म का समाजशास्त्र', to: '/library/map/sociology/sss-04-08-sociology-of-religion-how-often-people-really/' },
     ],
   },
   {
