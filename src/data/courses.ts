@@ -10,6 +10,13 @@ type Course = { field?: string; href?: string; growing?: boolean; k: [string, st
 
 export const NEW_COURSES: Course[] = [
   {
+    field: 'RTC',
+    growing: true,
+    k: ['New course · Religion and Traditions', 'नया कोर्स · धर्म और परंपराएँ'],
+    title: ['Religion and traditions, the full story', 'धर्म और परंपराओं की पूरी कहानी'],
+    text: ['From a first sermon near Varanasi to a debate at Tibets first monastery: what the Buddha taught about suffering and its end, how there can be rebirth without a self and what Nagarjuna meant by emptiness, so far, more branches coming.', 'वाराणसी के पास पहले उपदेश से तिब्बत के पहले मठ में हुए एक वाद-विवाद तक: बुद्ध ने दुख और उसके अंत के बारे में क्या सिखाया, आत्मा के बिना पुनर्जन्म कैसे हो सकता है और नागार्जुन का शून्यता से क्या अर्थ था, और शाखाएँ आ रही हैं।'],
+  },
+  {
     field: 'PEL',
     k: ['New course · Philosophy, Ethics and Logic', 'नया कोर्स · दर्शन, नीति और तर्क'],
     title: ['Philosophy, ethics and logic, the full story', 'दर्शन, नीति और तर्क की पूरी कहानी'],
