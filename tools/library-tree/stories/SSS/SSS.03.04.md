@@ -1,0 +1,80 @@
+# SSS.03.04 Social stratification and inequality: why time decided on the Titanic, what stands at the crossing of two roads, and why Florence still has the same families at the top
+> A ship that sank slowly enough for manners and another that did not, five women who had been wronged twice and lost in court because each half of it was allowed, a tax list of 1427 in which one can look up the rich of today, and Americans who believed they were living in Sweden: every society has **layers**. How are they made, and how thick is the top one? What happens to people on whom two disadvantages fall at once? And how much of your place did you inherit, before you had done anything at all?
+
+## Why do societies have an upstairs and a downstairs?
+
+**Short answer:** Because three things are unequally distributed that easily get tangled up: **money, respect and power**. Max Weber separated them from each other. A drug dealer has money without respect, a village priest respect without money. Usually, however, they stick together, and whoever is above decides over the doors through which others would have to come up. Inequality is not a law of nature that is equally large everywhere. In **India** the share of the richest one per cent fell for decades after independence, and since the eighties it has climbed to a height not seen for a hundred years. Hardly anybody notices how far the ends lie apart, for almost everyone believes that he is somewhere in the middle.
+
+### In what does class show itself?
+
+- **In years**: whoever does heavy work for little money dies earlier, in almost every country where it has been counted.
+- **In calm**: a broken scooter is an annoyance for the one and the end of the job for the other.
+- **In small things**: who waits and who is waited for, who sits and who asks if he may.
+
+### What do two sinking ships teach us?
+
+In April 1912 the **Titanic** struck an iceberg. In May 1915 the **Lusitania** was hit by a torpedo. The ships were similar: too few places in the boats that could be used, similar passengers, and both times only about one in three was saved. The economists **Bruno Frey**, **David Savage** and **Benno Torgler** compared the lists. On the Titanic it was a great advantage to be a woman or a child, and also to be travelling in the **first class**. On the Lusitania it was of no use, first-class passengers even came off worse than the third. Why? The Titanic took 2 hours and 40 minutes to go down, the Lusitania **18 minutes**. In eighteen minutes everybody runs. In two hours and forty minutes a society comes back: people hold the door open for ladies, the gentleman with a name gets an answer when he asks, and the boat deck happens to lie near the expensive cabins, while far below people are still looking for the stairs. No one needs to be wicked for this. That is the uncomfortable thing about it. The same calm that made people polite also put them back **in order**. The researchers themselves warn that two ships are not a proof. But one does not forget the comparison.
+
+### How thick is the top layer?
+
+In India a group around **Nitin Kumar Bharti** and **Thomas Piketty** has joined together a hundred years of tax lists and surveys. Under British rule in the 1930s the richest one per cent took about a fifth of all income. By 1982 it had sunk to **6 per cent**. Since then it has risen, and in 2022-23 it stood at **22.6 per cent**; of all wealth the same one per cent own a good two fifths. The poorer half of the people together get 15 per cent of the income. One should know that the data have holes, since only few pay income tax and the rich do not like to fill in questionnaires. Some economists consider the figures too high, and life has become better for the poor in these years as well, only much more slowly than for those above. What people believe is another matter. In 2011 **Michael Norton** and **Dan Ariely** asked Americans how wealth was divided in their country. The richest fifth, they guessed, owned 59 per cent. In fact it was more than **84**. When they were asked how it ought to be, they said 32. Rich and poor, right and left were not very far apart in this. So people do not quarrel only about what is fair. They quarrel about a country that none of them has seen correctly.
+
+**Did you know?** In 1991 India had one dollar billionaire. In 2024 a well-known list counted 271.
+
+**Sources:** [Interaction of Natural Survival Instincts and Internalized Social Norms (Frey, Savage and Torgler, PNAS)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2841937) · [Max Weber and Stratification (EBSCO Research Starters)](https://www.ebsco.com/research-starters/social-sciences-and-humanities/max-weber-and-stratification) · [Is Today's India More Unequal than Under British Rule? (Al Jazeera)](https://www.aljazeera.com/economy/2024/4/29/is-modis-india-more-unequal-than-under-british-rule) · [Income and Wealth Inequality in India, 1922-2023 (World Inequality Lab, People's Archive of Rural India)](https://ruralindiaonline.org/pa/library/resource/income-and-wealth-inequality-in-india-1922-2023-the-rise-of-the-billionaire-raj/) · [Economic Inequality: It's Far Worse Than You Think (Scientific American)](https://www.scientificamerican.com/article/economic-inequality-it-s-far-worse-than-you-think/)
+
+**Next:** Rich and poor is one ladder. But on the Titanic it also counted whether somebody was a woman, and in India it counts into which house one was born. What if somebody stands on the lowest rung of several ladders at the same time?
+
+?? Why did first class help on the Titanic but not on the Lusitania? || The Lusitania had no first class || *The Titanic sank slowly, so that manners and rank had time to work || On the Lusitania everybody was saved || Two hours and forty minutes against eighteen.
+
+## What happens where two disadvantages meet?
+
+**Short answer:** Something that is more than their sum, and which one therefore easily overlooks. The American lawyer **Kimberlé Crenshaw** gave it a name in 1989: **intersectionality**, like the crossing of two roads. Whoever stands in the middle can be hit from both sides, and each driver says that it was the other one. Race, caste and gender are not facts of biology that make people unequal; they are **systems** that sort people from birth and assign work, places and marriage partners to them. But systems that have been made can be moved. When villages in Bengal had to be led by women by drawing lots, something changed even in the dreams of the girls.
+
+### How do the three systems work?
+
+- **Race** claims to see on the skin what a person is worth; the genes know nothing of it.
+- **Caste** is inherited like a surname, sticks to marriage and work, and is visible to those concerned even where others swear it no longer exists.
+- **Gender** makes one half of every family the other half's helper, right across all the layers.
+
+### Why did five women lose in court?
+
+In the seventies **Emma DeGraffenreid** and four other black women sued the car maker **General Motors**. The company had hired no black women before 1964, and when jobs were cut, whoever had come last had to go first. The court examined the complaint in two halves. Racism? No, for black men were working in the factory. Discrimination against women? No, for there were women in the office. That the men in the factory were black and the women in the office were **white** the judge saw as well. But a special right for black women, a combination of the two, he did not want to open. Case dismissed. **Kimberlé Crenshaw** read the judgment years later and drew a crossing. If an accident happens in the middle of it, the ambulance must not first ask on which road it took place. Since then the word has made a career, and has worn a little thin; some use it like a list on which everybody ticks off his disadvantages. Its first meaning was much more sober. It was a tool for finding a **hole** into which people fall because the law always looks along one road only.
+
+### Does the crossing exist in India too?
+
+**B. R. Ambedkar** described caste not as two camps but as a staircase, on which almost everybody has somebody below him. That is why it stands so firmly: whoever revolts against those above might lose those beneath. If gender is added, it becomes visible in numbers. According to a report by **UN Women**, Dalit women died on average 14.6 years younger than women of higher castes. One must read such figures with care, because an average age at death is also low where there are many children in a group. But the direction fits what one knows about water, toilets and doctors in the poorer parts of a village. And yet the staircase can be moved. Since 1993 a third of the villages has had to have a **woman** as head, and in West Bengal the lot decided which. Researchers around **Lori Beaman** and **Esther Duflo** asked thousands of parents and young people in 495 villages what they wished for. Where there had never been a woman, parents had bigger plans for their sons than for their daughters. Where a woman had been the head twice, this gap had shrunk by a quarter, and among the young people themselves by about a third. The girls stayed at school longer and did less housework. The woman had not built a girls' school. She had just **sat there**, on the chair, where everybody could see her.
+
+**Did you know?** Crenshaw's essay of 1989 had one of the longest titles for one of the shortest thoughts. It began with the word "Demarginalizing". It was about nothing else than fetching those from the edge into the middle, and starting to count from there.
+
+**Sources:** [Intersectionality (Jennifer Ounjian, The Sociology of Race and Ethnicity, Pressbooks)](https://pressbooks.pub/ethnicstudies2/chapter/3-3-intersectionality/) · [Demarginalizing the Intersection of Race and Sex (Kimberlé Crenshaw, SUNY New Paltz copy)](https://hawksites.newpaltz.edu/wom220/files/2020/02/Crenshaw-Demarginalizing-The-Intersection-of-Race-and-Sex.pdf) · [Dalit Women Die 14.6 Years Younger than Women from Higher Castes, Says UN Report (Scroll.in)](https://scroll.in/latest/868967/dalit-women-on-an-average-die-14-6-years-younger-than-women-from-higher-castes-says-un-report) · [How Stats Mask Realities (The News Minute)](https://www.thenewsminute.com/news/how-stats-mask-realities-dalit-women-live-146-years-lesser-issue-deeper-76604) · [Female Leadership Raises Aspirations and Educational Attainment for Girls: A Policy Experiment in India (Beaman and others, PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3394179)
+
+**Next:** The girls had bigger dreams. But do dreams help against surnames? In an Italian town somebody laid two tax lists next to each other, between which nearly six hundred years had passed, and found old acquaintances.
+
+?? With what argument did the court dismiss the case against General Motors? || There were no black people there || *Black men and white women had been hired, so it saw no discrimination by race or by sex || The women had come too late || The crossing of the two was not to be a case of its own.
+
+## How much of our place do we inherit?
+
+**Short answer:** More than those above like to believe, and it varies greatly by country. **Mobility** is the name for how freely children move up or down compared with their parents. In Denmark or Norway less than a fifth of the parents' advantage in income passes to the children, in the United States or Italy about **half**. Where the rungs are far apart, children also climb less often from one to the next. Some traces can be followed through centuries by surnames. This is not fate, for the same studies also show that schools, laws and even whom one may marry change something. But anybody who has made it should know how much tailwind he had.
+
+### What is inherited besides money?
+
+- **Time**: whoever does not have to earn at sixteen can fail once and try again.
+- **Knowing how it is done**: which form, which subject, which word at the interview.
+- **A soft fall**: the parents' flat is a net one only notices when one falls into it.
+
+### What do the taxpayers of Florence know?
+
+In 1427 the city of **Florence** needed money for a war and had every household write down what it owned and what it lived on. The list has been preserved. The Italian economists **Guglielmo Barone** and **Sauro Mocetti** laid beside it the tax data for **2011** and looked for the same surnames. One might expect that in nearly six hundred years, with plague, Napoleon, Mussolini and two world wars, everything would have been shaken up. But people whose namesakes had been near the top in 1427 still earned about **5 per cent** more than those whose namesakes had been near the bottom, and in wealth the lead was over ten per cent. That is not very much. It is astonishing that there is anything left at all. If in every generation the cards were shuffled as thoroughly as we think, after a hundred years nothing would be visible any more. The names of lawyers, goldsmiths and bankers in particular still turn up suspiciously often in the same professions. Of course a surname is only a rough trace, and one town is not the world. The authors say so themselves.
+
+### And in Bengal?
+
+The economic historian **Gregory Clark** counted names in the lists of doctors since 1860. **Kulin Brahmins**, whose names one recognises at once in Kolkata, were almost six times as frequent among doctors in the late 19th century as in the population. A hundred years later, after independence, elections and reservation, it was still a good **four times**. Clark's explanation is not talent, and not only money. It is marriage: whoever marries only within his own circle keeps the advantages, and the disadvantages, together for a long time. He also found that reservation really did bring families from the Scheduled Castes forward, and that Muslims in Bengal had fallen further behind. His method has critics. Names say something about whole groups, and an individual may move much more freely than his group. That is an important consolation: the Bengali average knows nothing of you. In 2012 the American economist **Alan Krueger** gave the connection between inequality and heredity a pretty name, the **Great Gatsby Curve**, after the man in the novel who had everything except the right parents. It shows that unequal countries are also those in which children stay where they were born. It does not prove why. Some say that it is because of the schools, others because of the families. But hardly anyone claims any longer that it is because of the children.
+
+**Did you know?** The Florentine rich of 1427 seem to have an insurance against falling too. The researchers speak of a glass floor: one sees those below through it, and does not fall through.
+
+**Sources:** [What's Your (Sur)name? Intergenerational Mobility over Six Centuries (VoxEU, CEPR)](https://cepr.org/voxeu/columns/whats-your-surname-intergenerational-mobility-over-six-centuries) · [Caste versus Class: Social Mobility in India, 1860-2012 (Clark and Landes, UC Davis)](https://faculty.econ.ucdavis.edu/faculty/gclark/The%20Son%20Also%20Rises/India2013.pdf) · [The Great Gatsby Curve: Inequality and the End of Upward Mobility in America (Miles Corak, PBS NewsHour)](https://www.pbs.org/newshour/economy/the-great-gatsby-curve-inequality-and-the-end-of-upward-mobility-in-america-1) · [Income Inequality, Equality of Opportunity, and Intergenerational Mobility (Miles Corak, IZA)](https://docs.iza.org/dp7520.pdf) · [Great Gatsby Curve (Wikipedia)](https://en.wikipedia.org/wiki/Great_Gatsby_curve)
+
+**Next:** Among friends, one gives presents and never mentions the price. In the market one names the price and gives nothing away. Yet in the back room of a small shop, both seem to be the same thing. What has trust to do with money?
+
+?? What did Clark find in the lists of Bengali doctors? || All names were equally frequent || Kulin Brahmins had disappeared || *Kulin Brahmins were still about four times as frequent as in the population || He explains it above all by marriage within the same circle.
