@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Philosophy, Ethics & Logic done, Religion & Traditions next', hi: 'पेड़ पर ताज़ा: दर्शन, नीति और तर्क पूरा, अब धर्म और परंपराएँ',
     lines: [
+      { en: 'RTC.06.01 Hadith studies', hi: 'RTC.06.01 हदीस अध्ययन', to: '/library/map/religion/rtc-06-01-hadith-studies-what-the-hadith-are-and-how-they/' },
       { en: 'RTC.05.04 Ritual specialists and community practices', hi: 'RTC.05.04 अनुष्ठान विशेषज्ञ और सामुदायिक प्रथाएँ', to: '/library/map/religion/rtc-05-04-ritual-specialists-and-community-practices-who/' },
       { en: 'RTC.05.03 Oral sacred histories', hi: 'RTC.05.03 मौखिक पवित्र इतिहास', to: '/library/map/religion/rtc-05-03-oral-sacred-histories-how-sacred-stories-are/' },
       { en: 'RTC.05.02 Land-based and place-based traditions', hi: 'RTC.05.02 भूमि और स्थान से जुड़ी परंपराएँ', to: '/library/map/religion/rtc-05-02-land-based-and-place-based-traditions-why/' },
       { en: 'RTC.05.01 Ancestor traditions', hi: 'RTC.05.01 पूर्वज परंपराएँ', to: '/library/map/religion/rtc-05-01-ancestor-traditions-why-the-dead-remain-part-of/' },
-      { en: 'RTC.04.06 Yoga traditions and philosophy', hi: 'RTC.04.06 योग परंपराएँ और दर्शन', to: '/library/map/religion/rtc-04-06-yoga-traditions-and-philosophy-what-classical/' },
     ],
   },
   {
