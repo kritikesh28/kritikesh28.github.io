@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Philosophy, Ethics & Logic done, Religion & Traditions next', hi: 'पेड़ पर ताज़ा: दर्शन, नीति और तर्क पूरा, अब धर्म और परंपराएँ',
     lines: [
+      { en: 'RTC.03.05 Study of ritual and sacred space', hi: 'RTC.03.05 अनुष्ठान और पवित्र स्थान का अध्ययन', to: '/library/map/religion/rtc-03-05-study-of-ritual-and-sacred-space-how-rites-of/' },
       { en: 'RTC.03.04 Sociology of religion', hi: 'RTC.03.04 धर्म का समाजशास्त्र', to: '/library/map/religion/rtc-03-04-sociology-of-religion-how-religion-binds/' },
       { en: 'RTC.03.03 Psychology of religion', hi: 'RTC.03.03 धर्म का मनोविज्ञान', to: '/library/map/religion/rtc-03-03-psychology-of-religion-how-psychologists-first/' },
       { en: 'RTC.03.02 History of religions', hi: 'RTC.03.02 धर्मों का इतिहास', to: '/library/map/religion/rtc-03-02-history-of-religions-how-the-comparative-study/' },
       { en: 'RTC.03.01 Anthropology of religion', hi: 'RTC.03.01 धर्म का मानवविज्ञान', to: '/library/map/religion/rtc-03-01-anthropology-of-religion-how-anthropologists/' },
-      { en: 'RTC.02.04 Systematic theology', hi: 'RTC.02.04 व्यवस्थित धर्मशास्त्र', to: '/library/map/religion/rtc-02-04-systematic-theology-what-theology-is-and-how/' },
     ],
   },
   {
