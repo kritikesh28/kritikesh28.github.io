@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Behavioural Sciences done, Philosophy, Ethics & Logic next', hi: 'पेड़ पर ताज़ा: व्यवहार विज्ञान पूरा, अब दर्शन, नीति और तर्क',
     lines: [
+      { en: 'PEL.09.01 Explanation and scientific models', hi: 'PEL.09.01 व्याख्या और वैज्ञानिक मॉडल', to: '/library/map/philosophy/pel-09-01-explanation-and-scientific-models-what-it-means/' },
       { en: 'PEL.08.04 Personal identity', hi: 'PEL.08.04 व्यक्तिगत अस्मिता', to: '/library/map/philosophy/pel-08-04-personal-identity-what-makes-you-the-same-person/' },
       { en: 'PEL.08.03 Mental causation', hi: 'PEL.08.03 मानसिक कार्य-कारणता', to: '/library/map/philosophy/pel-08-03-mental-causation-how-a-mind-could-move-a-body/' },
       { en: 'PEL.08.02 Intentionality', hi: 'PEL.08.02 आशयिकता', to: '/library/map/philosophy/pel-08-02-intentionality-what-it-means-for-a-mind-to-be/' },
       { en: 'Philosophy: what is the hard problem of consciousness? Nagel bat, Chalmers zombies, Mary room, the 2025 adversarial test and Samkhya witness', hi: 'दर्शन: चेतना की कठिन समस्या क्या है? नागेल का चमगादड़, चामर्स के ज़ॉम्बी, मैरी का कमरा, 2025 की प्रतिद्वंद्वी जाँच और सांख्य का साक्षी', to: '/library/map/philosophy/pel-08-01-consciousness-what-the-hard-problem-is-whether/' },
-      { en: 'Philosophy: do numbers exist? Benacerraf challenge, indispensability and cicadas, structuralism and the Vaisheshika twoness of two jugs', hi: 'दर्शन: क्या संख्याएँ मौजूद हैं? बेनासेराफ़ की चुनौती, अपरिहार्यता और सिकाडा, संरचनावाद और दो घड़ों का वैशेषिक द्वित्व', to: '/library/map/philosophy/pel-07-03-mathematical-objects-and-truth-whether-numbers/' },
     ],
   },
   {
