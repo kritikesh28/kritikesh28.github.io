@@ -14,7 +14,7 @@ export const NEW_COURSES: Course[] = [
     growing: true,
     k: ['New course · Political Science', 'नया कोर्स · राजनीति विज्ञान'],
     title: ['Political Science, the full story', 'राजनीति विज्ञान की पूरी कहानी'],
-    text: ['From the village vegetable seller to the summit of nations: how old a constitution gets and why a king stopped being king for 36 hours, what a judge cost in Peru, whether sharks can vote a president out, how one wins with fewer votes, and why seven people do the work of one, so far, more branches coming.', 'क़स्बे के सब्ज़ी वाले से देशों के शिखर सम्मेलन तक: संविधान कितना जीता है और एक राजा 36 घंटे राजा क्यों नहीं रहा, पेरू में एक जज कितने का था, क्या शार्क राष्ट्रपति को हरा सकती है, कम वोट लेकर कैसे जीतते हैं, और एक आदमी का काम सात क्यों करते हैं, और शाखाएँ आ रही हैं।'],
+    text: ['From the village vegetable seller to the summit of nations: how old a constitution gets and why a king stopped being king for 36 hours, what a judge cost in Peru, whether sharks can vote a president out, how one wins with fewer votes, why seven people do the work of one, and what happened when a computer accused a postmistress, so far, more branches coming.', 'क़स्बे के सब्ज़ी वाले से देशों के शिखर सम्मेलन तक: संविधान कितना जीता है और एक राजा 36 घंटे राजा क्यों नहीं रहा, पेरू में एक जज कितने का था, क्या शार्क राष्ट्रपति को हरा सकती है, कम वोट लेकर कैसे जीतते हैं, एक आदमी का काम सात क्यों करते हैं, और कंप्यूटर ने डाकघर वाली पर इल्ज़ाम लगाया तो क्या हुआ, और शाखाएँ आ रही हैं।'],
   },
   {
     field: 'ANT',
