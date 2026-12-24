@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Religion & Traditions done, Education & Learning next', hi: 'पेड़ पर ताज़ा: धर्म और परंपराएँ पूरा, अब शिक्षा और सीखना',
     lines: [
+      { en: 'ELS.03.03 Educational philosophy', hi: 'ELS.03.03 शिक्षा-दर्शन', to: '/library/map/education/els-03-03-educational-philosophy-whether-school-should/' },
       { en: 'ELS.03.02 Educational history', hi: 'ELS.03.02 शिक्षा का इतिहास', to: '/library/map/education/els-03-02-educational-history-what-a-sumerian-schoolboy/' },
       { en: 'ELS.03.01 Comparative education', hi: 'ELS.03.01 तुलनात्मक शिक्षा', to: '/library/map/education/els-03-01-comparative-education-why-a-frenchman-of-1817/' },
       { en: 'ELS.02.04 Psychometrics in education', hi: 'ELS.02.04 शिक्षा में मनोमिति', to: '/library/map/education/els-02-04-psychometrics-in-education-how-two-different/' },
       { en: 'ELS.02.03 Formative and summative evaluation', hi: 'ELS.02.03 रचनात्मक और योगात्मक मूल्यांकन', to: '/library/map/education/els-02-03-formative-and-summative-evaluation-why-a-test/' },
-      { en: 'ELS.02.02 Educational measurement', hi: 'ELS.02.02 शैक्षिक मापन', to: '/library/map/education/els-02-02-educational-measurement-how-far-a-mark-can-be/' },
     ],
   },
   {
