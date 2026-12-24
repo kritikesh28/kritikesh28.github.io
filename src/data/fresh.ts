@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Sociology done, Anthropology next', hi: 'पेड़ पर ताज़ा: समाजशास्त्र पूरा, अब मानव विज्ञान',
     lines: [
+      { en: 'ANT.04.02 Language socialisation', hi: 'ANT.04.02 भाषा के ज़रिए समाजीकरण', to: '/library/map/anthropology/ant-04-02-language-socialisation-whether-one-has-to-talk/' },
       { en: 'ANT.04.01 Language ideologies', hi: 'ANT.04.01 भाषा की विचारधाराएँ', to: '/library/map/anthropology/ant-04-01-language-ideologies-why-a-flat-is-gone-after-one/' },
       { en: 'ANT.03.06 Transnationalism and migration', hi: 'ANT.03.06 पारराष्ट्रीयता और प्रवासन', to: '/library/map/anthropology/ant-03-06-transnationalism-and-migration-how-to-be-a/' },
       { en: 'ANT.03.05 Ritual and symbolic systems', hi: 'ANT.03.05 अनुष्ठान और प्रतीक व्यवस्थाएँ', to: '/library/map/anthropology/ant-03-05-ritual-and-symbolic-systems-why-children-copy/' },
       { en: 'ANT.03.04 Political anthropology', hi: 'ANT.03.04 राजनीतिक मानव विज्ञान', to: '/library/map/anthropology/ant-03-04-political-anthropology-how-people-keep-the-peace/' },
-      { en: 'ANT.03.03 Medical anthropology', hi: 'ANT.03.03 चिकित्सा मानव विज्ञान', to: '/library/map/anthropology/ant-03-03-medical-anthropology-when-doctor-and-parents-see/' },
     ],
   },
   {
