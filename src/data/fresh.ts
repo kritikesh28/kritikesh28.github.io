@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Anthropology done, Political Science next', hi: 'पेड़ पर ताज़ा: मानव विज्ञान पूरा, अब राजनीति विज्ञान',
     lines: [
+      { en: 'PIR.03.03 International political economy', hi: 'PIR.03.03 अंतरराष्ट्रीय राजनीतिक अर्थव्यवस्था', to: '/library/map/politics/pir-03-03-international-political-economy-what-a-duty-on/' },
       { en: 'PIR.03.02 International organisations', hi: 'PIR.03.02 अंतरराष्ट्रीय संगठन', to: '/library/map/politics/pir-03-02-international-organisations-how-a-letter-gets/' },
       { en: 'PIR.03.01 Diplomatic history and practice', hi: 'PIR.03.01 कूटनीति का इतिहास और अभ्यास', to: '/library/map/politics/pir-03-01-diplomatic-history-and-practice-why-a-pharaoh/' },
       { en: 'PIR.02.04 Regulatory governance', hi: 'PIR.02.04 नियामक शासन', to: '/library/map/politics/pir-02-04-regulatory-governance-who-checks-an-aeroplane/' },
       { en: 'PIR.02.03 Public management', hi: 'PIR.02.03 सार्वजनिक प्रबंधन', to: '/library/map/politics/pir-02-03-public-management-whether-a-hospital-can-be-run/' },
-      { en: 'PIR.02.02 Digital government', hi: 'PIR.02.02 डिजिटल सरकार', to: '/library/map/politics/pir-02-02-digital-government-how-one-gets-divorced-by/' },
     ],
   },
   {
