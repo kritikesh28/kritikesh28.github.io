@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Behavioural Sciences done, Philosophy, Ethics & Logic next', hi: 'पेड़ पर ताज़ा: व्यवहार विज्ञान पूरा, अब दर्शन, नीति और तर्क',
     lines: [
+      { en: 'Philosophy: how do we do things with words? Austin performatives, Searle five speech acts and the Mimamsa shyena paradox', hi: 'दर्शन: हम शब्दों से काम कैसे करते हैं? ऑस्टिन के कृत्यात्मक कथन, सर्ल के पाँच वाक्-कर्म और मीमांसा का श्येन विरोधाभास', to: '/library/map/philosophy/pel-06-03-speech-acts-how-we-do-things-with-words-how-many/' },
       { en: 'Philosophy: how do we mean more than we say? Grice implicature, Kaplan indexicals, relevance theory and the saindhava example', hi: 'दर्शन: हम जितना कहते हैं उससे अधिक अर्थ कैसे देते हैं? ग्राइस का निहितार्थ, कैप्लन के सूचक शब्द, प्रासंगिकता सिद्धांत और सैंधव का उदाहरण', to: '/library/map/philosophy/pel-06-02-pragmatics-and-context-how-we-mean-more-than-we/' },
       { en: 'Philosophy: how can two names for one thing differ in meaning? Frege, Russell, Kripke, Twin Earth, Bhartrhari and apoha', hi: 'दर्शन: एक ही चीज़ के दो नामों के अर्थ अलग कैसे हो सकते हैं? फ़्रेगे, रसेल, क्रिपके, ट्विन अर्थ, भर्तृहरि और अपोह', to: '/library/map/philosophy/pel-06-01-meaning-and-reference-how-two-names-for-one/' },
       { en: 'Philosophy: does time really pass, and is space a thing or a web of relations? McTaggart, presentism, Newton bucket and Einstein hole argument', hi: 'दर्शन: क्या समय सचमुच बहता है, और क्या अंतरिक्ष एक वस्तु है या संबंधों का जाल? मैकटैगार्ट, वर्तमानवाद, न्यूटन की बाल्टी और आइंस्टाइन का छिद्र तर्क', to: '/library/map/philosophy/pel-05-05-time-space-and-existence-whether-time-really/' },
       { en: 'Ontology: Plato’s beard, Nagasena’s chariot, trout-turkeys and the seven padarthas', hi: 'सत्तामीमांसा: प्लेटो की दाढ़ी, नागसेन का रथ, ट्राउट-टर्की और सात पदार्थ', to: '/library/map/philosophy/pel-05-04-ontology-how-we-decide-what-exists-whether-a/' },
-      { en: 'Modality and possible worlds: Candide, modal realism, Humphrey and the mathematical cyclist', hi: 'मोडैलिटी और संभव जगत: कांदीद, मोडल यथार्थवाद, हम्फ़्री और गणितज्ञ साइकिल-सवार', to: '/library/map/philosophy/pel-05-03-modality-and-possible-worlds-whether-other/' },
     ],
   },
   {
