@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Education & Learning done, Sociology next', hi: 'पेड़ पर ताज़ा: शिक्षा और सीखना पूरा, अब समाजशास्त्र',
     lines: [
+      { en: 'SSS.03.02 Contemporary social theory', hi: 'SSS.03.02 समकालीन सामाजिक सिद्धांत', to: '/library/map/sociology/sss-03-02-contemporary-social-theory-what-a-dishwasher-on/' },
       { en: 'SSS.03.01 Classical social theory', hi: 'SSS.03.01 शास्त्रीय सामाजिक सिद्धांत', to: '/library/map/sociology/sss-03-01-classical-social-theory-why-marx-read-the/' },
       { en: 'SSS.02.03 Neighbourhood studies', hi: 'SSS.02.03 मोहल्लों का अध्ययन', to: '/library/map/sociology/sss-02-03-neighbourhood-studies-the-professor-who-smashed/' },
       { en: 'SSS.02.02 Environment-society relationships', hi: 'SSS.02.02 पर्यावरण और समाज का रिश्ता', to: '/library/map/sociology/sss-02-02-environment-society-relationships-the-housewives/' },
       { en: 'SSS.02.01 Community change', hi: 'SSS.02.01 समुदाय में बदलाव', to: '/library/map/sociology/sss-02-01-community-change-the-village-where-the-men/' },
-      { en: 'SSS.01.04 Population projections', hi: 'SSS.01.04 आबादी के अनुमान', to: '/library/map/sociology/sss-01-04-population-projections-how-to-work-out-the/' },
     ],
   },
   {
