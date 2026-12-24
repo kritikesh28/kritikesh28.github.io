@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Religion & Traditions done, Education & Learning next', hi: 'पेड़ पर ताज़ा: धर्म और परंपराएँ पूरा, अब शिक्षा और सीखना',
     lines: [
+      { en: 'ELS.02.03 Formative and summative evaluation', hi: 'ELS.02.03 रचनात्मक और योगात्मक मूल्यांकन', to: '/library/map/education/els-02-03-formative-and-summative-evaluation-why-a-test/' },
       { en: 'ELS.02.02 Educational measurement', hi: 'ELS.02.02 शैक्षिक मापन', to: '/library/map/education/els-02-02-educational-measurement-how-far-a-mark-can-be/' },
       { en: 'ELS.02.01 Classroom assessment', hi: 'ELS.02.01 कक्षा में मूल्यांकन', to: '/library/map/education/els-02-01-classroom-assessment-how-a-teacher-finds-out/' },
       { en: 'ELS.01.04 Knowledge selection and sequencing', hi: 'ELS.01.04 ज्ञान का चुनाव और क्रम', to: '/library/map/education/els-01-04-knowledge-selection-and-sequencing-who-decides/' },
       { en: 'ELS.01.03 Hidden curriculum', hi: 'ELS.01.03 छिपा हुआ पाठ्यक्रम', to: '/library/map/education/els-01-03-hidden-curriculum-the-lessons-in-waiting-obeying/' },
-      { en: 'ELS.01.02 Curriculum evaluation', hi: 'ELS.01.02 पाठ्यक्रम का मूल्यांकन', to: '/library/map/education/els-01-02-curriculum-evaluation-what-it-means-to-judge-a/' },
     ],
   },
   {
