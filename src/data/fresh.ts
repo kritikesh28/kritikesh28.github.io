@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Sociology done, Anthropology next', hi: 'पेड़ पर ताज़ा: समाजशास्त्र पूरा, अब मानव विज्ञान',
     lines: [
+      { en: 'ANT.01.02 Ethnographic fieldwork', hi: 'ANT.01.02 नृवंशविज्ञान का क्षेत्रकार्य', to: '/library/map/anthropology/ant-01-02-ethnographic-fieldwork-how-a-stranger-gets-into/' },
       { en: 'ANT.01.01 Comparative ethnography', hi: 'ANT.01.01 तुलनात्मक नृवंशविज्ञान', to: '/library/map/anthropology/ant-01-01-comparative-ethnography-whether-anything-is-the/' },
       { en: 'SSS.05.05 Social network analysis', hi: 'SSS.05.05 सामाजिक नेटवर्क विश्लेषण', to: '/library/map/sociology/sss-05-05-social-network-analysis-why-your-friends-have/' },
       { en: 'SSS.05.04 Sampling and survey error', hi: 'SSS.05.04 प्रतिचयन और सर्वेक्षण की त्रुटि', to: '/library/map/sociology/sss-05-04-sampling-and-survey-error-why-250-000-answers/' },
       { en: 'SSS.05.03 Quantitative analysis', hi: 'SSS.05.03 मात्रात्मक विश्लेषण', to: '/library/map/sociology/sss-05-03-quantitative-analysis-whether-alms-make-people/' },
-      { en: 'SSS.05.02 Qualitative analysis', hi: 'SSS.05.02 गुणात्मक विश्लेषण', to: '/library/map/sociology/sss-05-02-qualitative-analysis-how-forty-hours-of-talk/' },
     ],
   },
   {

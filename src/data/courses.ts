@@ -14,7 +14,7 @@ export const NEW_COURSES: Course[] = [
     growing: true,
     k: ['New course · Anthropology', 'नया कोर्स · मानव विज्ञान'],
     title: ['Anthropology, the full story', 'मानव विज्ञान की पूरी कहानी'],
-    text: ['From the oldest bones to the queue at the ration shop: how empty boxes became a history of the gods and what the Nacirema do in the bathroom, so far, more branches coming.', 'सबसे पुरानी हड्डियों से राशन की दुकान की क़तार तक: ख़ाली ख़ानों से देवताओं का इतिहास कैसे बना और नैसीरेमा लोग ग़ुसलख़ाने में क्या करते हैं, और शाखाएँ आ रही हैं।'],
+    text: ['From the oldest bones to the queue at the ration shop: how empty boxes became a history of the gods and what the Nacirema do in the bathroom, and why a tribe at the Grand Canyon threw a university out, so far, more branches coming.', 'सबसे पुरानी हड्डियों से राशन की दुकान की क़तार तक: ख़ाली ख़ानों से देवताओं का इतिहास कैसे बना और नैसीरेमा लोग ग़ुसलख़ाने में क्या करते हैं, और ग्रैंड कैन्यन के एक समुदाय ने विश्वविद्यालय को बाहर क्यों निकाला, और शाखाएँ आ रही हैं।'],
   },
   {
     field: 'SSS',
