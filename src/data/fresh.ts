@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Philosophy, Ethics & Logic done, Religion & Traditions next', hi: 'पेड़ पर ताज़ा: दर्शन, नीति और तर्क पूरा, अब धर्म और परंपराएँ',
     lines: [
+      { en: 'RTC.04.03 Itihasa, Purana and epic traditions', hi: 'RTC.04.03 इतिहास, पुराण और महाकाव्य परंपराएँ', to: '/library/map/religion/rtc-04-03-itihasa-purana-and-epic-traditions-what-the/' },
       { en: 'RTC.04.02 Hindu philosophies and darshanas', hi: 'RTC.04.02 हिंदू दर्शन और षड्दर्शन', to: '/library/map/religion/rtc-04-02-hindu-philosophies-and-darshanas-what-the/' },
       { en: 'RTC.04.01 Bhakti traditions', hi: 'RTC.04.01 भक्ति परंपराएँ', to: '/library/map/religion/rtc-04-01-bhakti-traditions-what-bhakti-means-and-how-it/' },
       { en: 'RTC.03.05 Study of ritual and sacred space', hi: 'RTC.03.05 अनुष्ठान और पवित्र स्थान का अध्ययन', to: '/library/map/religion/rtc-03-05-study-of-ritual-and-sacred-space-how-rites-of/' },
       { en: 'RTC.03.04 Sociology of religion', hi: 'RTC.03.04 धर्म का समाजशास्त्र', to: '/library/map/religion/rtc-03-04-sociology-of-religion-how-religion-binds/' },
-      { en: 'RTC.03.03 Psychology of religion', hi: 'RTC.03.03 धर्म का मनोविज्ञान', to: '/library/map/religion/rtc-03-03-psychology-of-religion-how-psychologists-first/' },
     ],
   },
   {
