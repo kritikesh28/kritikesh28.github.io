@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Sociology done, Anthropology next', hi: 'पेड़ पर ताज़ा: समाजशास्त्र पूरा, अब मानव विज्ञान',
     lines: [
+      { en: 'ANT.03.01 Anthropology of art and material culture', hi: 'ANT.03.01 कला और भौतिक संस्कृति का मानव विज्ञान', to: '/library/map/anthropology/ant-03-01-anthropology-of-art-and-material-culture-when-a/' },
       { en: 'ANT.02.04 Paleoanthropology', hi: 'ANT.02.04 पुरामानव विज्ञान', to: '/library/map/anthropology/ant-02-04-paleoanthropology-why-the-learned-gentlemen-fell/' },
       { en: 'ANT.02.03 Human osteology', hi: 'ANT.02.03 मानव अस्थि विज्ञान', to: '/library/map/anthropology/ant-02-03-human-osteology-what-gives-a-skeleton-away-how/' },
       { en: 'ANT.02.02 Human evolution', hi: 'ANT.02.02 मानव विकास', to: '/library/map/anthropology/ant-02-02-human-evolution-what-the-langurs-of-mount-abu/' },
       { en: 'ANT.02.01 Human adaptation and variation', hi: 'ANT.02.01 मानव अनुकूलन और विविधता', to: '/library/map/anthropology/ant-02-01-human-adaptation-and-variation-why-some/' },
-      { en: 'ANT.01.04 Reflexivity and research ethics', hi: 'ANT.01.04 आत्मचिंतन और शोध की नैतिकता', to: '/library/map/anthropology/ant-01-04-reflexivity-and-research-ethics-what-the-great/' },
     ],
   },
   {
