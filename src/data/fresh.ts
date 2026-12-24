@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Education & Learning done, Sociology next', hi: 'पेड़ पर ताज़ा: शिक्षा और सीखना पूरा, अब समाजशास्त्र',
     lines: [
+      { en: 'SSS.01.04 Population projections', hi: 'SSS.01.04 आबादी के अनुमान', to: '/library/map/sociology/sss-01-04-population-projections-how-to-work-out-the/' },
       { en: 'SSS.01.03 Mortality and health transition', hi: 'SSS.01.03 मृत्यु दर और सेहत का बदलाव', to: '/library/map/sociology/sss-01-03-mortality-and-health-transition-who-gave-us-the/' },
       { en: 'SSS.01.02 Migration and population mobility', hi: 'SSS.01.02 प्रवास और लोगों का आना-जाना', to: '/library/map/sociology/sss-01-02-migration-and-population-mobility-the-largest/' },
       { en: 'SSS.01.01 Fertility and family change', hi: 'SSS.01.01 प्रजनन दर और बदलता परिवार', to: '/library/map/sociology/sss-01-01-fertility-and-family-change-why-a-soap-opera/' },
       { en: 'ELS.09.04 Inclusive classroom practice', hi: 'ELS.09.04 सबको साथ लेकर चलने वाली कक्षा', to: '/library/map/education/els-09-04-inclusive-classroom-practice-a-country-that-did/' },
-      { en: 'ELS.09.03 Gifted education', hi: 'ELS.09.03 प्रतिभाशाली बच्चों की शिक्षा', to: '/library/map/education/els-09-03-gifted-education-a-test-that-two-later-nobel/' },
     ],
   },
   {
