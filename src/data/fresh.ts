@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Philosophy, Ethics & Logic done, Religion & Traditions next', hi: 'पेड़ पर ताज़ा: दर्शन, नीति और तर्क पूरा, अब धर्म और परंपराएँ',
     lines: [
+      { en: 'RTC.01.02 Buddhist texts and canons', hi: 'RTC.01.02 बौद्ध ग्रंथ और संग्रह', to: '/library/map/religion/rtc-01-02-buddhist-texts-and-canons-how-the-buddha-s/' },
       { en: 'RTC.01.01 Buddhist philosophy', hi: 'RTC.01.01 बौद्ध दर्शन', to: '/library/map/religion/rtc-01-01-buddhist-philosophy-what-the-buddha-taught-about/' },
       { en: 'PEL.10.04 Social contract traditions', hi: 'PEL.10.04 सामाजिक अनुबंध की परंपराएँ', to: '/library/map/philosophy/pel-10-04-social-contract-traditions-why-people-might/' },
       { en: 'PEL.10.03 Rights and duties', hi: 'PEL.10.03 अधिकार और कर्तव्य', to: '/library/map/philosophy/pel-10-03-rights-and-duties-what-it-means-to-have-a-right/' },
       { en: 'PEL.10.02 Justice and equality', hi: 'PEL.10.02 न्याय और समानता', to: '/library/map/philosophy/pel-10-02-justice-and-equality-what-makes-a-distribution/' },
-      { en: 'PEL.10.01 Freedom and authority', hi: 'PEL.10.01 स्वतंत्रता और सत्ता', to: '/library/map/philosophy/pel-10-01-freedom-and-authority-what-freedom-is-what-gives/' },
     ],
   },
   {
