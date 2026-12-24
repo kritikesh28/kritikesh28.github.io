@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Philosophy, Ethics & Logic done, Religion & Traditions next', hi: 'पेड़ पर ताज़ा: दर्शन, नीति और तर्क पूरा, अब धर्म और परंपराएँ',
     lines: [
+      { en: "RTC.06.04 Qur'anic studies", hi: 'RTC.06.04 क़ुरआनी अध्ययन', to: '/library/map/religion/rtc-06-04-qur-anic-studies-how-the-qur-an-was-revealed/' },
       { en: 'RTC.06.03 Islamic philosophy and theology', hi: 'RTC.06.03 इस्लामी दर्शन और धर्मशास्त्र', to: '/library/map/religion/rtc-06-03-islamic-philosophy-and-theology-how-muslim/' },
       { en: 'RTC.06.02 Islamic law and jurisprudence', hi: 'RTC.06.02 इस्लामी विधि और न्यायशास्त्र', to: '/library/map/religion/rtc-06-02-islamic-law-and-jurisprudence-where-islamic-law/' },
       { en: 'RTC.06.01 Hadith studies', hi: 'RTC.06.01 हदीस अध्ययन', to: '/library/map/religion/rtc-06-01-hadith-studies-what-the-hadith-are-and-how-they/' },
       { en: 'RTC.05.04 Ritual specialists and community practices', hi: 'RTC.05.04 अनुष्ठान विशेषज्ञ और सामुदायिक प्रथाएँ', to: '/library/map/religion/rtc-05-04-ritual-specialists-and-community-practices-who/' },
-      { en: 'RTC.05.03 Oral sacred histories', hi: 'RTC.05.03 मौखिक पवित्र इतिहास', to: '/library/map/religion/rtc-05-03-oral-sacred-histories-how-sacred-stories-are/' },
     ],
   },
   {
