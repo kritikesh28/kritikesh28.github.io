@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Anthropology done, Political Science next', hi: 'पेड़ पर ताज़ा: मानव विज्ञान पूरा, अब राजनीति विज्ञान',
     lines: [
+      { en: 'PIR.01.04 Political parties and elections', hi: 'PIR.01.04 राजनीतिक दल और चुनाव', to: '/library/map/politics/pir-01-04-political-parties-and-elections-why-a-man/' },
       { en: 'PIR.01.03 Political behaviour', hi: 'PIR.01.03 राजनीतिक व्यवहार', to: '/library/map/politics/pir-01-03-political-behaviour-why-one-missing-vote-changed/' },
       { en: 'PIR.01.02 Democratisation and authoritarianism', hi: 'PIR.01.02 लोकतंत्रीकरण और अधिनायकवाद', to: '/library/map/politics/pir-01-02-democratisation-and-authoritarianism-why/' },
       { en: 'PIR.01.01 Constitutions and institutions', hi: 'PIR.01.01 संविधान और संस्थाएँ', to: '/library/map/politics/pir-01-01-constitutions-and-institutions-how-old-a/' },
       { en: 'ANT.05.05 Urban anthropology', hi: 'ANT.05.05 शहरी मानवविज्ञान', to: '/library/map/anthropology/ant-05-05-urban-anthropology-why-workers-danced-in/' },
-      { en: 'ANT.05.04 Legal anthropology', hi: 'ANT.05.04 विधिक मानवविज्ञान', to: '/library/map/anthropology/ant-05-04-legal-anthropology-how-to-win-a-quarrel-by/' },
     ],
   },
   {
