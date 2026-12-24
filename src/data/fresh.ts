@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Philosophy, Ethics & Logic done, Religion & Traditions next', hi: 'पेड़ पर ताज़ा: दर्शन, नीति और तर्क पूरा, अब धर्म और परंपराएँ',
     lines: [
+      { en: 'RTC.08.05 Theology and hermeneutics', hi: 'RTC.08.05 धर्मशास्त्र और व्याख्याशास्त्र', to: '/library/map/religion/rtc-08-05-theology-and-hermeneutics-how-early-and-medieval/' },
       { en: 'RTC.08.04 Philosophy of religion', hi: 'RTC.08.04 धर्म-दर्शन', to: '/library/map/religion/rtc-08-04-philosophy-of-religion-whether-the-existence-of/' },
       { en: 'RTC.08.03 Ethics and theodicy', hi: 'RTC.08.03 नीति और ईश्वरीय न्याय-विचार', to: '/library/map/religion/rtc-08-03-ethics-and-theodicy-why-the-suffering-of-the/' },
       { en: 'RTC.08.02 Comparative theology', hi: 'RTC.08.02 तुलनात्मक धर्मशास्त्र', to: '/library/map/religion/rtc-08-02-comparative-theology-how-theologians-learn-from/' },
       { en: 'RTC.08.01 Apologetics and critique', hi: 'RTC.08.01 धर्म-समर्थन और आलोचना', to: '/library/map/religion/rtc-08-01-apologetics-and-critique-how-believers-have/' },
-      { en: 'RTC.07.03 Jewish philosophy', hi: 'RTC.07.03 यहूदी दर्शन', to: '/library/map/religion/rtc-07-03-jewish-philosophy-how-ancient-and-medieval/' },
     ],
   },
   {
