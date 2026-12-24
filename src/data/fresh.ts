@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Religion & Traditions done, Education & Learning next', hi: 'पेड़ पर ताज़ा: धर्म और परंपराएँ पूरा, अब शिक्षा और सीखना',
     lines: [
+      { en: 'ELS.08.03 Inquiry-based learning', hi: 'ELS.08.03 पूछकर सीखना', to: '/library/map/education/els-08-03-inquiry-based-learning-a-student-who-had-to-look/' },
       { en: 'ELS.08.02 Differentiated instruction', hi: 'ELS.08.02 हर बच्चे के हिसाब से पढ़ाना', to: '/library/map/education/els-08-02-differentiated-instruction-the-boy-of-fifteen/' },
       { en: 'ELS.08.01 Classroom management', hi: 'ELS.08.01 कक्षा सँभालना', to: '/library/map/education/els-08-01-classroom-management-how-a-newspaper-in-the-back/' },
       { en: 'ELS.07.04 Universal design for learning', hi: 'ELS.07.04 सबके लिए सीखने की रचना', to: '/library/map/education/els-07-04-universal-design-for-learning-how-a-machine-for/' },
       { en: 'ELS.07.03 Scenario-based learning', hi: 'ELS.07.03 हालात बनाकर सीखना', to: '/library/map/education/els-07-03-scenario-based-learning-a-war-game-that-a/' },
-      { en: 'ELS.07.02 Multimedia learning design', hi: 'ELS.07.02 मल्टीमीडिया से सीखने की रचना', to: '/library/map/education/els-07-02-multimedia-learning-design-why-the-funniest/' },
     ],
   },
   {
