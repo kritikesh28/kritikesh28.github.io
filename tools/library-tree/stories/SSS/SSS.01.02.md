@@ -23,7 +23,7 @@ The census asks only every ten years. So in 2017 the authors of the **Economic S
 
 **Sources:** [Women and Migration in India (Census of India)](https://censusindia.gov.in/census.website/data/stories/women-and-migration-in-india) · [India on the Move and Churning: New Evidence (Economic Survey 2016-17, Ministry of Finance)](https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf) · [A Year After Covid-19 Lockdown, India Still Doesn't Have Reliable Data or Policy on Migrant Workers (IndiaSpend, Scroll.in)](https://scroll.in/article/990527/a-year-after-covid-19-lockdown-india-still-doesnt-have-reliable-data-or-policy-on-migrant-workers) · [Govt Says 10 Million Migrants Returned Home from March to June, Including Those Who Walked (The Wire)](https://thewire.in/labour/govt-says-10-million-migrants-returned-home-from-march-to-june-including-those-who-walked) · [India on the Move and Churning: New Evidence (Migration Data Portal, International Organization for Migration)](https://migrationdataportal.org/de/resource/india-move-and-churning-new-evidence)
 
-**Next:** In the city one earns more, often twice as much. The bus leaves every morning. Really the question is not why so many go. It is why so many do **not** go.
+**Next:** In the city one can usually earn more. The bus leaves every morning. Really the question is not why so many go. It is why so many do **not** go.
 
 ?? What did the railway tickets show that the census had not? || That nobody travels for work || *That more people move for work each year than had been thought || That language keeps people from moving || The unreserved coaches carried about ninety lakh a year from state to state.
 

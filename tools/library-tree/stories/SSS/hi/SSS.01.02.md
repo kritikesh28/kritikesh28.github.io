@@ -23,7 +23,7 @@
 
 **स्रोत:** [Women and Migration in India (Census of India)](https://censusindia.gov.in/census.website/data/stories/women-and-migration-in-india) · [India on the Move and Churning: New Evidence (Economic Survey 2016-17, Ministry of Finance)](https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf) · [A Year After Covid-19 Lockdown, India Still Doesn't Have Reliable Data or Policy on Migrant Workers (IndiaSpend, Scroll.in)](https://scroll.in/article/990527/a-year-after-covid-19-lockdown-india-still-doesnt-have-reliable-data-or-policy-on-migrant-workers) · [Govt Says 10 Million Migrants Returned Home from March to June, Including Those Who Walked (The Wire)](https://thewire.in/labour/govt-says-10-million-migrants-returned-home-from-march-to-june-including-those-who-walked) · [India on the Move and Churning: New Evidence (Migration Data Portal, International Organization for Migration)](https://migrationdataportal.org/de/resource/india-move-and-churning-new-evidence)
 
-**अगला:** शहर में कमाई ज़्यादा है, अक्सर दोगुनी। बस हर सुबह जाती है। असल सवाल यह नहीं कि इतने लोग क्यों जाते हैं। सवाल यह है कि इतने लोग क्यों **नहीं** जाते।
+**अगला:** शहर में अक्सर कमाई ज़्यादा होती है। बस हर सुबह जाती है। असल सवाल यह नहीं कि इतने लोग क्यों जाते हैं। सवाल यह है कि इतने लोग क्यों **नहीं** जाते।
 
 ?? रेल के टिकटों से क्या दिखा जो जनगणना से नहीं दिखा था? || कि काम के लिए कोई नहीं जाता || *कि हर साल काम के लिए जाने वाले अंदाज़े से ज़्यादा हैं || कि भाषा लोगों को जाने से रोकती है || अनारक्षित डिब्बे साल में क़रीब नब्बे लाख लोगों को एक राज्य से दूसरे में ले जाते थे।
 
