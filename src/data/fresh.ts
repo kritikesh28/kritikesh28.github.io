@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Sociology done, Anthropology next', hi: 'पेड़ पर ताज़ा: समाजशास्त्र पूरा, अब मानव विज्ञान',
     lines: [
+      { en: 'ANT.05.04 Legal anthropology', hi: 'ANT.05.04 विधिक मानवविज्ञान', to: '/library/map/anthropology/ant-05-04-legal-anthropology-how-to-win-a-quarrel-by/' },
       { en: 'ANT.05.03 Ethnographic methods', hi: 'ANT.05.03 नृवंशविज्ञान की विधियाँ', to: '/library/map/anthropology/ant-05-03-ethnographic-methods-how-a-woman-became-a/' },
       { en: 'ANT.05.02 Economic anthropology', hi: 'ANT.05.02 आर्थिक मानवविज्ञान', to: '/library/map/anthropology/ant-05-02-economic-anthropology-why-a-chief-grows-great-by/' },
       { en: 'ANT.05.01 Applied anthropology', hi: 'ANT.05.01 अनुप्रयुक्त मानवविज्ञान', to: '/library/map/anthropology/ant-05-01-applied-anthropology-what-a-photocopier-taught/' },
       { en: 'ANT.04.03 Speech communities and interaction', hi: 'ANT.04.03 भाषा समुदाय और बातचीत', to: '/library/map/anthropology/ant-04-03-speech-communities-and-interaction-what-the/' },
-      { en: 'ANT.04.02 Language socialisation', hi: 'ANT.04.02 भाषा के ज़रिए समाजीकरण', to: '/library/map/anthropology/ant-04-02-language-socialisation-whether-one-has-to-talk/' },
     ],
   },
   {
