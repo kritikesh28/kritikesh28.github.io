@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Behavioural Sciences done, Philosophy, Ethics & Logic next', hi: 'पेड़ पर ताज़ा: व्यवहार विज्ञान पूरा, अब दर्शन, नीति और तर्क',
     lines: [
+      { en: 'PEL.10.03 Rights and duties', hi: 'PEL.10.03 अधिकार और कर्तव्य', to: '/library/map/philosophy/pel-10-03-rights-and-duties-what-it-means-to-have-a-right/' },
       { en: 'PEL.10.02 Justice and equality', hi: 'PEL.10.02 न्याय और समानता', to: '/library/map/philosophy/pel-10-02-justice-and-equality-what-makes-a-distribution/' },
       { en: 'PEL.10.01 Freedom and authority', hi: 'PEL.10.01 स्वतंत्रता और सत्ता', to: '/library/map/philosophy/pel-10-01-freedom-and-authority-what-freedom-is-what-gives/' },
       { en: 'PEL.09.04 Scientific realism and anti-realism', hi: 'PEL.09.04 वैज्ञानिक यथार्थवाद और प्रति-यथार्थवाद', to: '/library/map/philosophy/pel-09-04-scientific-realism-and-anti-realism-whether-we/' },
       { en: 'PEL.09.03 Scientific methods and values', hi: 'PEL.09.03 वैज्ञानिक विधियाँ और मूल्य', to: '/library/map/philosophy/pel-09-03-scientific-methods-and-values-whether-there-is/' },
-      { en: 'PEL.09.02 Induction and confirmation', hi: 'PEL.09.02 आगमन और पुष्टि', to: '/library/map/philosophy/pel-09-02-induction-and-confirmation-why-past-experience/' },
     ],
   },
   {
