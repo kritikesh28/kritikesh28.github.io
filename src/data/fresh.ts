@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Education & Learning done, Sociology next', hi: 'पेड़ पर ताज़ा: शिक्षा और सीखना पूरा, अब समाजशास्त्र',
     lines: [
+      { en: 'SSS.04.06 Sociology of culture', hi: 'SSS.04.06 संस्कृति का समाजशास्त्र', to: '/library/map/sociology/sss-04-06-sociology-of-culture-why-a-hit-is-a-hit-what/' },
       { en: 'SSS.04.05 Rural sociology', hi: 'SSS.04.05 ग्रामीण समाजशास्त्र', to: '/library/map/sociology/sss-04-05-rural-sociology-who-owns-the-water-in-the/' },
       { en: 'SSS.04.04 Political sociology', hi: 'SSS.04.04 राजनीतिक समाजशास्त्र', to: '/library/map/sociology/sss-04-04-political-sociology-who-stands-with-us-in-the/' },
       { en: 'SSS.04.03 Family sociology', hi: 'SSS.04.03 परिवार का समाजशास्त्र', to: '/library/map/sociology/sss-04-03-family-sociology-why-a-father-in-kerala-went/' },
       { en: 'SSS.04.02 Education and knowledge sociology', hi: 'SSS.04.02 शिक्षा और ज्ञान का समाजशास्त्र', to: '/library/map/sociology/sss-04-02-education-and-knowledge-sociology-why-the-same/' },
-      { en: 'SSS.04.01 Economic sociology', hi: 'SSS.04.01 आर्थिक समाजशास्त्र', to: '/library/map/sociology/sss-04-01-economic-sociology-why-the-shopkeeper-writes/' },
     ],
   },
   {
