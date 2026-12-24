@@ -10,7 +10,7 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Education & Learning done, Sociology next', hi: 'पेड़ पर ताज़ा: शिक्षा और सीखना पूरा, अब समाजशास्त्र',
+    en: 'Fresh on the tree: Sociology done, Anthropology next', hi: 'पेड़ पर ताज़ा: समाजशास्त्र पूरा, अब मानव विज्ञान',
     lines: [
       { en: 'SSS.05.05 Social network analysis', hi: 'SSS.05.05 सामाजिक नेटवर्क विश्लेषण', to: '/library/map/sociology/sss-05-05-social-network-analysis-why-your-friends-have/' },
       { en: 'SSS.05.04 Sampling and survey error', hi: 'SSS.05.04 प्रतिचयन और सर्वेक्षण की त्रुटि', to: '/library/map/sociology/sss-05-04-sampling-and-survey-error-why-250-000-answers/' },
