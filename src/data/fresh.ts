@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Religion & Traditions done, Education & Learning next', hi: 'पेड़ पर ताज़ा: धर्म और परंपराएँ पूरा, अब शिक्षा और सीखना',
     lines: [
+      { en: 'ELS.01.04 Knowledge selection and sequencing', hi: 'ELS.01.04 ज्ञान का चुनाव और क्रम', to: '/library/map/education/els-01-04-knowledge-selection-and-sequencing-who-decides/' },
       { en: 'ELS.01.03 Hidden curriculum', hi: 'ELS.01.03 छिपा हुआ पाठ्यक्रम', to: '/library/map/education/els-01-03-hidden-curriculum-the-lessons-in-waiting-obeying/' },
       { en: 'ELS.01.02 Curriculum evaluation', hi: 'ELS.01.02 पाठ्यक्रम का मूल्यांकन', to: '/library/map/education/els-01-02-curriculum-evaluation-what-it-means-to-judge-a/' },
       { en: 'ELS.01.01 Curriculum design and alignment', hi: 'ELS.01.01 पाठ्यक्रम की रचना और तालमेल', to: '/library/map/education/els-01-01-curriculum-design-and-alignment-how-educators/' },
       { en: 'RTC.08.05 Theology and hermeneutics', hi: 'RTC.08.05 धर्मशास्त्र और व्याख्याशास्त्र', to: '/library/map/religion/rtc-08-05-theology-and-hermeneutics-how-early-and-medieval/' },
-      { en: 'RTC.08.04 Philosophy of religion', hi: 'RTC.08.04 धर्म-दर्शन', to: '/library/map/religion/rtc-08-04-philosophy-of-religion-whether-the-existence-of/' },
     ],
   },
   {
