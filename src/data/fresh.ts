@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Philosophy, Ethics & Logic done, Religion & Traditions next', hi: 'पेड़ पर ताज़ा: दर्शन, नीति और तर्क पूरा, अब धर्म और परंपराएँ',
     lines: [
+      { en: 'RTC.03.02 History of religions', hi: 'RTC.03.02 धर्मों का इतिहास', to: '/library/map/religion/rtc-03-02-history-of-religions-how-the-comparative-study/' },
       { en: 'RTC.03.01 Anthropology of religion', hi: 'RTC.03.01 धर्म का मानवविज्ञान', to: '/library/map/religion/rtc-03-01-anthropology-of-religion-how-anthropologists/' },
       { en: 'RTC.02.04 Systematic theology', hi: 'RTC.02.04 व्यवस्थित धर्मशास्त्र', to: '/library/map/religion/rtc-02-04-systematic-theology-what-theology-is-and-how/' },
       { en: 'RTC.02.03 Church history', hi: 'RTC.02.03 चर्च का इतिहास', to: '/library/map/religion/rtc-02-03-church-history-how-the-early-church-grew-from-a/' },
       { en: 'RTC.02.02 Christian ethics', hi: 'RTC.02.02 ईसाई नीतिशास्त्र', to: '/library/map/religion/rtc-02-02-christian-ethics-what-christianity-teaches-about/' },
-      { en: 'RTC.02.01 Biblical studies', hi: 'RTC.02.01 बाइबिल अध्ययन', to: '/library/map/religion/rtc-02-01-biblical-studies-what-the-bible-is-and-how-its/' },
     ],
   },
   {
