@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Religion & Traditions done, Education & Learning next', hi: 'पेड़ पर ताज़ा: धर्म और परंपराएँ पूरा, अब शिक्षा और सीखना',
     lines: [
+      { en: 'ELS.09.03 Gifted education', hi: 'ELS.09.03 प्रतिभाशाली बच्चों की शिक्षा', to: '/library/map/education/els-09-03-gifted-education-a-test-that-two-later-nobel/' },
       { en: 'ELS.09.02 Disability studies in education', hi: 'ELS.09.02 शिक्षा में विकलांगता अध्ययन', to: '/library/map/education/els-09-02-disability-studies-in-education-an-island-where/' },
       { en: 'ELS.09.01 Accessibility and accommodations', hi: 'ELS.09.01 पहुँच और सुविधाएँ', to: '/library/map/education/els-09-01-accessibility-and-accommodations-a-candidate/' },
       { en: 'ELS.08.04 Lesson planning and instructional strategies', hi: 'ELS.08.04 पाठ की योजना और पढ़ाने के तरीक़े', to: '/library/map/education/els-08-04-lesson-planning-and-instructional-strategies-why/' },
       { en: 'ELS.08.03 Inquiry-based learning', hi: 'ELS.08.03 पूछकर सीखना', to: '/library/map/education/els-08-03-inquiry-based-learning-a-student-who-had-to-look/' },
-      { en: 'ELS.08.02 Differentiated instruction', hi: 'ELS.08.02 हर बच्चे के हिसाब से पढ़ाना', to: '/library/map/education/els-08-02-differentiated-instruction-the-boy-of-fifteen/' },
     ],
   },
   {
