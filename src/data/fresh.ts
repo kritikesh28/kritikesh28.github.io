@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Sociology done, Anthropology next', hi: 'पेड़ पर ताज़ा: समाजशास्त्र पूरा, अब मानव विज्ञान',
     lines: [
+      { en: 'ANT.03.03 Medical anthropology', hi: 'ANT.03.03 चिकित्सा मानव विज्ञान', to: '/library/map/anthropology/ant-03-03-medical-anthropology-when-doctor-and-parents-see/' },
       { en: 'ANT.03.02 Kinship, marriage and family', hi: 'ANT.03.02 रिश्तेदारी, विवाह और परिवार', to: '/library/map/anthropology/ant-03-02-kinship-marriage-and-family-how-one-becomes/' },
       { en: 'ANT.03.01 Anthropology of art and material culture', hi: 'ANT.03.01 कला और भौतिक संस्कृति का मानव विज्ञान', to: '/library/map/anthropology/ant-03-01-anthropology-of-art-and-material-culture-when-a/' },
       { en: 'ANT.02.04 Paleoanthropology', hi: 'ANT.02.04 पुरामानव विज्ञान', to: '/library/map/anthropology/ant-02-04-paleoanthropology-why-the-learned-gentlemen-fell/' },
       { en: 'ANT.02.03 Human osteology', hi: 'ANT.02.03 मानव अस्थि विज्ञान', to: '/library/map/anthropology/ant-02-03-human-osteology-what-gives-a-skeleton-away-how/' },
-      { en: 'ANT.02.02 Human evolution', hi: 'ANT.02.02 मानव विकास', to: '/library/map/anthropology/ant-02-02-human-evolution-what-the-langurs-of-mount-abu/' },
     ],
   },
   {
