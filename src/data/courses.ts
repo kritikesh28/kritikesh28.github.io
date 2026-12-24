@@ -10,6 +10,13 @@ type Course = { field?: string; href?: string; growing?: boolean; k: [string, st
 
 export const NEW_COURSES: Course[] = [
   {
+    field: 'SSS',
+    growing: true,
+    k: ['New course · Sociology', 'नया कोर्स · समाजशास्त्र'],
+    title: ['Sociology, the full story', 'समाजशास्त्र की पूरी कहानी'],
+    text: ['From the number of cradles to the rules nobody wrote down: how a soap opera made families smaller and why the big family of the old days hardly existed, so far, more branches coming.', 'पालनों की गिनती से उन नियमों तक जो किसी ने लिखे नहीं: एक धारावाहिक ने परिवार छोटे कैसे किए और पुराने ज़माने का बड़ा परिवार लगभग था ही क्यों नहीं, और शाखाएँ आ रही हैं।'],
+  },
+  {
     field: 'ELS',
     k: ['New course · Education and Learning', 'नया कोर्स · शिक्षा और सीखना'],
     title: ['Education and learning, the full story', 'शिक्षा और सीखने की पूरी कहानी'],
