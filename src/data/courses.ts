@@ -14,7 +14,7 @@ export const NEW_COURSES: Course[] = [
     growing: true,
     k: ['New course · Education and Learning', 'नया कोर्स · शिक्षा और सीखना'],
     title: ['Education and learning, the full story', 'शिक्षा और सीखने की पूरी कहानी'],
-    text: ['From a plan for a course to what stays in the mind of a child: why good courses are planned from the end, what Yash Pal found in the Indian schoolbag, why 698 studies could not name the best mathematics course and what schools teach without saying so, so far, more branches coming.', 'एक कोर्स की योजना से बच्चे के मन में बची बात तक: अच्छे कोर्स अंत से क्यों शुरू होते हैं, यशपाल को भारतीय बस्ते में क्या मिला, 698 अध्ययन गणित का सबसे अच्छा कोर्स क्यों नहीं बता सके और स्कूल बिना कहे क्या सिखा देते हैं, और शाखाएँ आ रही हैं।'],
+    text: ['From a plan for a course to what stays in the mind of a child: why good courses are planned from the end, what Yash Pal found in the Indian schoolbag, why 698 studies could not name the best mathematics course, what schools teach without saying so and how the periodic table left a Class 10 book, so far, more branches coming.', 'एक कोर्स की योजना से बच्चे के मन में बची बात तक: अच्छे कोर्स अंत से क्यों शुरू होते हैं, यशपाल को भारतीय बस्ते में क्या मिला, 698 अध्ययन गणित का सबसे अच्छा कोर्स क्यों नहीं बता सके, स्कूल बिना कहे क्या सिखा देते हैं और आवर्त सारणी कक्षा 10 की किताब से कैसे निकली, और शाखाएँ आ रही हैं।'],
   },
   {
     field: 'RTC',
