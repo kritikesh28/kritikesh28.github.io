@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Philosophy, Ethics & Logic done, Religion & Traditions next', hi: 'पेड़ पर ताज़ा: दर्शन, नीति और तर्क पूरा, अब धर्म और परंपराएँ',
     lines: [
+      { en: 'RTC.08.01 Apologetics and critique', hi: 'RTC.08.01 धर्म-समर्थन और आलोचना', to: '/library/map/religion/rtc-08-01-apologetics-and-critique-how-believers-have/' },
       { en: 'RTC.07.03 Jewish philosophy', hi: 'RTC.07.03 यहूदी दर्शन', to: '/library/map/religion/rtc-07-03-jewish-philosophy-how-ancient-and-medieval/' },
       { en: 'RTC.07.02 Jewish history and communities', hi: 'RTC.07.02 यहूदी इतिहास और समुदाय', to: '/library/map/religion/rtc-07-02-jewish-history-and-communities-how-exile-and/' },
       { en: 'RTC.07.01 Hebrew Bible and rabbinic literature', hi: 'RTC.07.01 हिब्रू बाइबिल और रब्बीनी साहित्य', to: '/library/map/religion/rtc-07-01-hebrew-bible-and-rabbinic-literature-what-the/' },
       { en: "RTC.06.04 Qur'anic studies", hi: 'RTC.06.04 क़ुरआनी अध्ययन', to: '/library/map/religion/rtc-06-04-qur-anic-studies-how-the-qur-an-was-revealed/' },
-      { en: 'RTC.06.03 Islamic philosophy and theology', hi: 'RTC.06.03 इस्लामी दर्शन और धर्मशास्त्र', to: '/library/map/religion/rtc-06-03-islamic-philosophy-and-theology-how-muslim/' },
     ],
   },
   {
