@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Behavioural Sciences done, Philosophy, Ethics & Logic next', hi: 'पेड़ पर ताज़ा: व्यवहार विज्ञान पूरा, अब दर्शन, नीति और तर्क',
     lines: [
+      { en: 'PEL.09.04 Scientific realism and anti-realism', hi: 'PEL.09.04 वैज्ञानिक यथार्थवाद और प्रति-यथार्थवाद', to: '/library/map/philosophy/pel-09-04-scientific-realism-and-anti-realism-whether-we/' },
       { en: 'PEL.09.03 Scientific methods and values', hi: 'PEL.09.03 वैज्ञानिक विधियाँ और मूल्य', to: '/library/map/philosophy/pel-09-03-scientific-methods-and-values-whether-there-is/' },
       { en: 'PEL.09.02 Induction and confirmation', hi: 'PEL.09.02 आगमन और पुष्टि', to: '/library/map/philosophy/pel-09-02-induction-and-confirmation-why-past-experience/' },
       { en: 'PEL.09.01 Explanation and scientific models', hi: 'PEL.09.01 व्याख्या और वैज्ञानिक मॉडल', to: '/library/map/philosophy/pel-09-01-explanation-and-scientific-models-what-it-means/' },
       { en: 'PEL.08.04 Personal identity', hi: 'PEL.08.04 व्यक्तिगत अस्मिता', to: '/library/map/philosophy/pel-08-04-personal-identity-what-makes-you-the-same-person/' },
-      { en: 'PEL.08.03 Mental causation', hi: 'PEL.08.03 मानसिक कार्य-कारणता', to: '/library/map/philosophy/pel-08-03-mental-causation-how-a-mind-could-move-a-body/' },
     ],
   },
   {
