@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Anthropology done, Political Science next', hi: 'पेड़ पर ताज़ा: मानव विज्ञान पूरा, अब राजनीति विज्ञान',
     lines: [
+      { en: 'PIR.02.04 Regulatory governance', hi: 'PIR.02.04 नियामक शासन', to: '/library/map/politics/pir-02-04-regulatory-governance-who-checks-an-aeroplane/' },
       { en: 'PIR.02.03 Public management', hi: 'PIR.02.03 सार्वजनिक प्रबंधन', to: '/library/map/politics/pir-02-03-public-management-whether-a-hospital-can-be-run/' },
       { en: 'PIR.02.02 Digital government', hi: 'PIR.02.02 डिजिटल सरकार', to: '/library/map/politics/pir-02-02-digital-government-how-one-gets-divorced-by/' },
       { en: 'PIR.02.01 Bureaucracy and administrative systems', hi: 'PIR.02.01 नौकरशाही और प्रशासनिक व्यवस्थाएँ', to: '/library/map/politics/pir-02-01-bureaucracy-and-administrative-systems-nine-days/' },
       { en: 'PIR.01.04 Political parties and elections', hi: 'PIR.01.04 राजनीतिक दल और चुनाव', to: '/library/map/politics/pir-01-04-political-parties-and-elections-why-a-man/' },
-      { en: 'PIR.01.03 Political behaviour', hi: 'PIR.01.03 राजनीतिक व्यवहार', to: '/library/map/politics/pir-01-03-political-behaviour-why-one-missing-vote-changed/' },
     ],
   },
   {
