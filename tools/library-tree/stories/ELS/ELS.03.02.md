@@ -1,0 +1,80 @@
+# ELS.03.02 Educational history: what a Sumerian schoolboy copied four thousand years ago, why kings and parliaments began to force children into school, and how India went from village teachers under a tree to a right written in its Constitution
+> Hundreds of broken clay tablets under the floor of a small house in ancient Iraq, a scholar at the gate of Nalanda who sent most applicants away, a Prussian king who fined parents, a Scotsman in Madras who saw children writing in the sand and carried the idea to Britain, an Indian couple who opened a school for the girls and castes that no school would take, and a bill to make schooling compulsory that was thrown out in Calcutta in 1912 and became law ninety-seven years later: the **history of education** asks who was taught, by whom and for whose benefit. What did the first schools look like, when did school become something for everybody, and how did India arrive at a right to education?
+
+## What did the first schools look like?
+
+**Short answer:** Among the oldest schools that we know in detail are those of ancient **Mesopotamia**, where boys learned to write **Sumerian** on clay about four thousand years ago. Their exercise tablets survive in such numbers that historians can rebuild the **curriculum** step by step. These schools were tiny and usually sat in private houses. Great centres of higher learning came much later, and **Nalanda** in Bihar was among the greatest of them, with thousands of monks and a hard oral test at the gate. For most of history, though, school was for the few.
+
+### What do historians use to study old schools?
+
+- **Exercises**: the work of pupils, with its mistakes, shows what was really taught.
+- **Stories and letters**: they tell us how school felt, though they often exaggerate.
+- **Buildings**: the size of a room says how many could have learned in it.
+
+### What did a boy learn in a Sumerian school?
+
+In the winter of 1951 to 1952 archaeologists digging at **Nippur**, in the south of Iraq, uncovered a modest house that they labelled **House F**. In one room, only about three metres by five, they found some 1,400 tablets and fragments, most of them school exercises. Old tablets had been thrown under the floor as filling, and others had been built into a bench. From these scraps scholars have worked out the order of the lessons. Beginners pressed wedges into the clay and copied simple signs. Then came long lists of words for trees, animals and tools, then numbers, weights and measures, and after that whole sentences, model contracts and proverbs. Only the advanced pupils copied literature. Sumerian was by then a language that hardly anyone spoke at home, so these boys were learning a dead language in order to enter a profession, rather as Europeans once learned Latin. Stories about school were copied there too. In one of them a pupil recites his tablet, is late, talks when he should not, and is beaten again and again in a single day. It was probably meant as a joke, and it can only have been funny because every reader knew what it was about.
+
+### What was Nalanda, and was it a university?
+
+**Nalanda** stood on the plain of what is now Bihar. It grew from the 5th century, under the Gupta kings, and it lasted for about eight hundred years. The Chinese pilgrim **Xuanzang**, who studied there in the 7th century, described a place where people discussed "from morning till night" and where many lectures were held at the same time. A learned gatekeeper questioned those who wished to enter, and by his account only two or three out of ten got in. Another pilgrim, **Yijing**, counted more than three thousand residents. Was it a university? It had teachers, advanced study, debate and students from far away. It was also a monastery, which gave no degrees in our sense, and most of those who lived there were monks. The word helps us to see how large its ambitions were, but it hides what made the place different. Learning there was a part of a religious life, and there is little sign of women or of ordinary villagers among those who debated. The question of who was missing is one that a historian should ask about every famous school.
+
+**Did you know?** Archaeologists have found so many school tablets because clay was cheap and pupils' work was worthless once it had been checked. What the teachers threw away has told us more about their schools than anything that they meant to keep.
+
+**Sources:** [In Search of the é.dub.ba.a: The Ancient Mesopotamian School in Literature and Reality (A.R. George)](https://core.ac.uk/download/2784969.pdf) · [Back to School in Babylonia (Susanne Paulus, editor, University of Chicago)](https://isac.uchicago.edu/node/4731) · [Eduba (Wikipedia)](https://en.wikipedia.org/wiki/Eduba) · [Nalanda Had a Scholar at the Gate to Screen Students (Abhay K, ThePrint)](https://theprint.in/pageturner/excerpt/nalanda-had-a-scholar-at-the-gate-to-screen-students-only-three-out-of-10-were-admitted/2482002) · [What the Ruins of the Original Nalanda University Tell Us (Namit Arora, Scroll)](https://scroll.in/article/985565/what-the-ruins-of-the-original-nalanda-university-tell-us-about-an-old-civilisation-of-india)
+
+**Next:** For thousands of years most people never saw the inside of a school. Then, within about a century, governments decided that every child must go. What had changed?
+
+?? How do historians know what was taught at Nippur? || From a printed syllabus found in the king's library || From the memories of teachers in modern Iraq || *From the exercise tablets that pupils made and that were later reused as building material || The tablets found in House F show each stage, from single signs to literature.
+
+## When did school become something for every child?
+
+**Short answer:** Compulsory schooling was made law in **Prussia** in **1763**, when **Frederick the Great** ordered that children should attend from the age of five to about thirteen. **England** set up school boards in **1870** and made attendance compulsory in **1880**. In **1820** only about one person in ten in the world could read and write, and today only about one in ten cannot. Historians disagree about the motives of governments. Some stress faith, work and the needs of industry, and others the wish for **obedience** after times of revolt.
+
+### What did states hope to gain from schools?
+
+- **Souls**: children who could read the Bible or the catechism for themselves.
+- **Subjects**: people who shared a language, a loyalty and habits of order.
+- **Skills**: workers, clerks and soldiers who could follow written instructions.
+
+### What did the Prussian law of 1763 demand?
+
+The regulation that Frederick signed in August 1763 reads like a very strict timetable. Boys and girls had to start by the age of five and stay until they were about thirteen or fourteen, and they could leave only when they knew the basic teachings of Christianity and could read and write. In winter there was school six days a week, in the mornings and on most afternoons, and there were no holidays, not even at harvest. Parents paid a few pence a week, which rose as the child learned more, and the poor could ask for help. Those who kept their children at home could be fined. On paper it was the most ambitious school system in the world. In practice many villages had no proper school and no trained teacher, and it took generations before the law described reality. The political scientist **Agustina Paglayan** has asked why rulers went to such trouble. She points out that the law came after peasant revolts, and that governments in many countries turned to mass schooling after times of unrest. The aim, she argues, was above all to form obedient people. A reviewer called her evidence "novel and powerful" but thought that she might go a little too far in applying it to classrooms of today.
+
+### How did poor countries of the time teach so many so cheaply?
+
+Teachers cost money, and the most famous answer to this problem came from Madras. The Scottish clergyman **Andrew Bell** took charge of an asylum for the orphaned sons of soldiers there in **1787**. He saw Indian children learning their letters by writing in sand, which cost nothing, and he copied the method. When his teachers resisted, he put a boy named **Johnnie Frisken** in charge of the beginners. It worked, and Bell built a whole system on older pupils who taught younger ones. Back in Britain he published it as the **Madras system**, and his rival **Joseph Lancaster** promoted a similar one. For some decades a single master with a group of **monitors** could run a school of several hundred children. It was cheap and noisy, and it taught little beyond the basics, but it showed that schooling for masses of children was possible. England's Parliament acted much later. An act of 1870 created elected boards that could build schools where they were lacking, another in 1880 made attendance compulsory between the ages of five and ten, and in 1891 a change in the law put an end to most fees. By then the question was no longer whether all children should go to school. It was what they should find when they got there.
+
+**Did you know?** The old town of St Andrews in Scotland has a school called Madras College. Bell left a fortune for it, and it opened in 1833, named after the city whose sand had given him his idea.
+
+**Sources:** [General Regulations of Elementary Schools and Teachers, 1763 (Frederick II, German History in Documents and Images)](https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/ghdi%3Adocument-5369) · [Review of Raised to Obey by Agustina Paglayan (Neal McCluskey, Cato Institute)](https://www.cato.org/commentary/book-review-education-social-control) · [Recalling the Madras System (Madras Musings)](https://madrasmusings.com/Vol%2023%20No%2014/recalling-the-madras-system.html) · [The 1870 Education Act (UK Parliament)](https://webtest.parliament.uk/about/living-heritage/transformingsociety/livinglearning/school/overview/1870educationact) · [Literacy (Max Roser and Esteban Ortiz-Ospina, Our World in Data)](https://ourworldindata.org/literacy)
+
+**Next:** Bell learned from Indian children how to teach Britain's poor. What did India's own schools look like at that time, and what became of them?
+
+?? Where did Andrew Bell find the idea of writing in sand? || *Among Indian children in Madras || In the schools of Prussia || In a Sumerian tablet || Bell was in charge of an orphan asylum in Madras and later took the method to Britain.
+
+## How did India move from village schools to a right to education?
+
+**Short answer:** In the **1830s** **William Adam** found thousands of small village schools in Bengal and Bihar, taught in local languages and attended by boys of many castes, though hardly ever by girls. In **1835** **Macaulay** argued for higher education in **English** for a small class. **Jotirao** and **Savitribai Phule** opened schools for girls and for the oppressed castes from **1848**. **Gokhale** proposed compulsory schooling and lost in **1912**. The Constitution of 1950 named it as a goal, and the **Right to Education Act** of **2009** made it a legal duty of the state for children from 6 to 14.
+
+### What changed in two hundred years?
+
+- **The purpose**: from accounts and scripture to certificates and citizenship.
+- **The payer**: from parents and local patrons to the state.
+- **The claim**: from a favour that was granted to a right that can be taken to court.
+
+### What did William Adam see?
+
+**William Adam**, a missionary who had become a journalist, was asked by the government to survey the schools of Bengal and Bihar, and he reported between 1835 and 1838. He found that village schools were a normal part of life. A child began by drawing letters on the ground with a small stick, went on to **palm leaves** for some years, then to **plantain leaves**, and at last to **paper**, and learned to write letters, keep accounts and measure land. In the districts that he counted closely there were about 24,000 pupils. Teachers came from around thirty castes, most often from the writer caste of the Kayasthas. In Burdwan he listed 61 pupils of the Dom caste and 61 of the Chandal, both of which were treated as untouchable. Later writers have drawn opposite lessons from this. Some, like **Gandhi** and the historian **Dharampal**, saw a living tree which British rule had allowed to die. Others reply that higher learning in Sanskrit was almost entirely in the hands of Brahmins, that girls were nearly absent and that most children learned nothing at all. Both can appeal to Adam's tables. What is certain is that his advice, to build on the schools that already existed, was not followed. **Thomas Macaulay** had written in February 1835 that "a single shelf of a good European library was worth the whole native literature of India and Arabia", and the government chose to spend its small budget on a few people taught in English, who were to be "interpreters between us and the millions whom we govern".
+
+### Who demanded schools for everybody?
+
+The strongest voices came from those who had been left out. In 1848 **Jotirao Phule** of Pune, who came from a caste of gardeners, opened a school for girls, and since no woman teacher could be found, his wife **Savitribai** learned to teach and took the class. More schools followed, for girls and for children who were called untouchable. In 1882 he told a government commission that the taxes were paid by the labouring masses while the money was spent on the higher education of a few, and he asked for primary schools with well-trained and properly paid teachers. Thirty years later **Gopal Krishna Gokhale** brought a cautious bill before the Imperial Legislative Council. School was to become compulsory for boys, only in areas where local bodies wished it, and only where a third of the children already attended. He told the council that just 1.9 percent of the population was at school. The bill was thrown out, as he had expected. The Constitution of 1950 asked the state to provide free and compulsory education within ten years, but this was a guiding principle that no court could enforce. The Supreme Court declared it a fundamental right in 1993, an amendment of 2002 wrote it into the Constitution, and the Act of 2009 gave it rules. Nearly every Indian child is now enrolled in a primary school. Whether they learn there is the question that this century has inherited.
+
+**Did you know?** Gokhale pointed to the small state of Sangli, where compulsory schooling had already been tried. He told the council that attendance there had about doubled in less than three years.
+
+**Sources:** [Adam's Report on Bengal (William Adam, excerpts at eSamskriti)](https://www.esamskriti.com/essays/textfile/adam.txt) · [Minute on Education, 2 February 1835 (Thomas Babington Macaulay, edited by Frances Pritchett)](https://franpritchett.com/00generallinks/macaulay/txt_minute_education_1835.html) · [Jyotiba Phule and Savitribai Phule (Nisha Jolly Nelson, INFLIBNET)](https://ebooks.inflibnet.ac.in/socp13/chapter/193) · [Debate on the Elementary Education Bill, 18 March 1912 (Imperial Legislative Council, Parliament Digital Library)](https://eparlib.sansad.in/bitstream/123456789/785007/1/ilcd_18-march-1912.pdf) · [Elite Ideas and Incremental Policy Change: The Expansion of Primary Education in India (Akshay Mangla)](https://ora.ox.ac.uk/objects/uuid:f400755b-d096-4b33-bf1c-49385c612a9f/files/ss7526d39w)
+
+**Next:** History tells us how schools came to be, but it cannot tell us what they are for. Should education fill a mind, free it or make it useful? Philosophers have quarrelled about that for more than two thousand years.
+
+?? Why could nobody go to court over the promise of free schooling made in 1950? || The Constitution did not mention education || *It was placed among the guiding principles of the state, which courts could not enforce || It applied only to children in cities || The Supreme Court read it as a fundamental right in 1993, and an amendment of 2002 put it into the text.
