@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Philosophy, Ethics & Logic done, Religion & Traditions next', hi: 'पेड़ पर ताज़ा: दर्शन, नीति और तर्क पूरा, अब धर्म और परंपराएँ',
     lines: [
+      { en: 'RTC.05.02 Land-based and place-based traditions', hi: 'RTC.05.02 भूमि और स्थान से जुड़ी परंपराएँ', to: '/library/map/religion/rtc-05-02-land-based-and-place-based-traditions-why/' },
       { en: 'RTC.05.01 Ancestor traditions', hi: 'RTC.05.01 पूर्वज परंपराएँ', to: '/library/map/religion/rtc-05-01-ancestor-traditions-why-the-dead-remain-part-of/' },
       { en: 'RTC.04.06 Yoga traditions and philosophy', hi: 'RTC.04.06 योग परंपराएँ और दर्शन', to: '/library/map/religion/rtc-04-06-yoga-traditions-and-philosophy-what-classical/' },
       { en: 'RTC.04.05 Sanskrit textual traditions', hi: 'RTC.04.05 संस्कृत ग्रंथ परंपराएँ', to: '/library/map/religion/rtc-04-05-sanskrit-textual-traditions-how-the-vedas-were/' },
       { en: 'RTC.04.04 Ritual, vrata and festival studies', hi: 'RTC.04.04 अनुष्ठान, व्रत और त्योहार अध्ययन', to: '/library/map/religion/rtc-04-04-ritual-vrata-and-festival-studies-how-hindus/' },
-      { en: 'RTC.04.03 Itihasa, Purana and epic traditions', hi: 'RTC.04.03 इतिहास, पुराण और महाकाव्य परंपराएँ', to: '/library/map/religion/rtc-04-03-itihasa-purana-and-epic-traditions-what-the/' },
     ],
   },
   {
