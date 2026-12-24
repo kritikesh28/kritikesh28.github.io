@@ -10,7 +10,7 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Sociology done, Anthropology next', hi: 'पेड़ पर ताज़ा: समाजशास्त्र पूरा, अब मानव विज्ञान',
+    en: 'Fresh on the tree: Anthropology done, Political Science next', hi: 'पेड़ पर ताज़ा: मानव विज्ञान पूरा, अब राजनीति विज्ञान',
     lines: [
       { en: 'ANT.05.05 Urban anthropology', hi: 'ANT.05.05 शहरी मानवविज्ञान', to: '/library/map/anthropology/ant-05-05-urban-anthropology-why-workers-danced-in/' },
       { en: 'ANT.05.04 Legal anthropology', hi: 'ANT.05.04 विधिक मानवविज्ञान', to: '/library/map/anthropology/ant-05-04-legal-anthropology-how-to-win-a-quarrel-by/' },
