@@ -10,7 +10,7 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Philosophy, Ethics & Logic done, Religion & Traditions next', hi: 'पेड़ पर ताज़ा: दर्शन, नीति और तर्क पूरा, अब धर्म और परंपराएँ',
+    en: 'Fresh on the tree: Religion & Traditions done, Education & Learning next', hi: 'पेड़ पर ताज़ा: धर्म और परंपराएँ पूरा, अब शिक्षा और सीखना',
     lines: [
       { en: 'RTC.08.05 Theology and hermeneutics', hi: 'RTC.08.05 धर्मशास्त्र और व्याख्याशास्त्र', to: '/library/map/religion/rtc-08-05-theology-and-hermeneutics-how-early-and-medieval/' },
       { en: 'RTC.08.04 Philosophy of religion', hi: 'RTC.08.04 धर्म-दर्शन', to: '/library/map/religion/rtc-08-04-philosophy-of-religion-whether-the-existence-of/' },
