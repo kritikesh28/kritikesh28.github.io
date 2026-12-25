@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Security and Peace done, Social Work next', hi: 'पेड़ पर ताज़ा: सुरक्षा और शांति पूरी, अब समाज कार्य',
     lines: [
+      { en: 'SWC.05.01 Clinical social work', hi: 'SWC.05.01 नैदानिक समाज कार्य', to: '/library/map/social-work/swc-05-01-clinical-social-work-strangers-who-became/' },
       { en: 'SWC.04.03 Social impact assessment', hi: 'SWC.04.03 सामाजिक प्रभाव आकलन', to: '/library/map/social-work/swc-04-03-social-impact-assessment-the-judge-who-flew-to/' },
       { en: 'SWC.04.02 Programme evaluation', hi: 'SWC.04.02 कार्यक्रम मूल्यांकन', to: '/library/map/social-work/swc-04-02-programme-evaluation-a-yellow-bird-with-a-good/' },
       { en: 'SWC.04.01 Needs assessment', hi: 'SWC.04.01 आवश्यकता आकलन', to: '/library/map/social-work/swc-04-01-needs-assessment-thirteen-hundred-woollen-masks/' },
       { en: 'SWC.03.05 Income support and social protection', hi: 'SWC.03.05 आय सहायता और सामाजिक सुरक्षा', to: '/library/map/social-work/swc-03-05-income-support-and-social-protection-a-town/' },
-      { en: 'SWC.03.04 Housing and homelessness policy', hi: 'SWC.03.04 आवास और बेघरी नीति', to: '/library/map/social-work/swc-03-04-housing-and-homelessness-policy-the-key-that/' },
     ],
   },
   {
