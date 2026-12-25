@@ -10,7 +10,7 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Criminology done, Security and Peace next', hi: 'पेड़ पर ताज़ा: अपराध और न्याय पूरा, अब सुरक्षा और शांति',
+    en: 'Fresh on the tree: Security and Peace done, Social Work next', hi: 'पेड़ पर ताज़ा: सुरक्षा और शांति पूरी, अब समाज कार्य',
     lines: [
       { en: 'MSP.05.04 Strategic culture', hi: 'MSP.05.04 रणनीतिक संस्कृति', to: '/library/map/security/msp-05-04-strategic-culture-a-book-that-explained-japan/' },
       { en: 'MSP.05.03 Nuclear strategy', hi: 'MSP.05.03 परमाणु रणनीति', to: '/library/map/security/msp-05-03-nuclear-strategy-a-plan-with-3-240-bombs-an/' },
