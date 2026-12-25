@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Political Science done, Law next', hi: 'पेड़ पर ताज़ा: राजनीति विज्ञान पूरा, अब क़ानून',
     lines: [
+      { en: 'LLS.03.02 Offences against persons', hi: 'LLS.03.02 व्यक्ति के विरुद्ध अपराध', to: '/library/map/law/lls-03-02-offences-against-persons-three-shots-in-a-bombay/' },
       { en: 'LLS.03.01 Criminal responsibility and defences', hi: 'LLS.03.01 आपराधिक ज़िम्मेदारी और बचाव', to: '/library/map/law/lls-03-01-criminal-responsibility-and-defences-a-sow-on/' },
       { en: 'LLS.02.04 Tort law', hi: 'LLS.02.04 अपकृत्य क़ानून', to: '/library/map/law/lls-02-04-tort-law-a-snail-that-nobody-ever-proved-a-cup/' },
       { en: 'LLS.02.03 Property law', hi: 'LLS.02.03 संपत्ति क़ानून', to: '/library/map/law/lls-02-03-property-law-a-baseball-that-belonged-to-two-men/' },
       { en: 'LLS.02.02 Family law', hi: 'LLS.02.02 पारिवारिक क़ानून', to: '/library/map/law/lls-02-02-family-law-a-wife-sold-for-a-pound-and-a-dog-a/' },
-      { en: 'LLS.02.01 Contract', hi: 'LLS.02.01 अनुबंध', to: '/library/map/law/lls-02-01-contract-a-smoke-ball-against-influenza-a-cow/' },
     ],
   },
   {
