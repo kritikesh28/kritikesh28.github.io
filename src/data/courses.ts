@@ -14,7 +14,7 @@ export const NEW_COURSES: Course[] = [
     growing: true,
     k: ['New course · Social Work', 'नया कोर्स · समाज सेवा'],
     title: ['Social work and community, the full story', 'समाज सेवा और समुदाय की पूरी कहानी'],
-    text: ['From what a poor street already has to how help can help without humbling: what a street can do with five hundred dollars, why some poor children were healthy, why women wrote postcards to themselves, what a cardboard town was doing at the bus stop, and why a lane dug its own sewer, so far, more branches coming.', 'एक गरीब गली के पास पहले से क्या है, यहाँ से लेकर मदद बिना नीचा दिखाए कैसे की जाए, यहाँ तक: पाँच सौ डॉलर में एक गली क्या कर सकती है, कुछ गरीब बच्चे तंदुरुस्त क्यों थे, औरतों ने अपने ही नाम पोस्टकार्ड क्यों लिखे, बस अड्डे पर गत्ते का शहर क्या कर रहा था, और एक गली ने अपनी नाली खुद क्यों खोदी, और शाखाएँ आ रही हैं।'],
+    text: ['From what a poor street already has to how help can help without humbling: what a street can do with five hundred dollars, why some poor children were healthy, why women wrote postcards to themselves, what a cardboard town was doing at the bus stop, why a lane dug its own sewer, and why seventy-three helpers could not help one mother, so far, more branches coming.', 'एक गरीब गली के पास पहले से क्या है, यहाँ से लेकर मदद बिना नीचा दिखाए कैसे की जाए, यहाँ तक: पाँच सौ डॉलर में एक गली क्या कर सकती है, कुछ गरीब बच्चे तंदुरुस्त क्यों थे, औरतों ने अपने ही नाम पोस्टकार्ड क्यों लिखे, बस अड्डे पर गत्ते का शहर क्या कर रहा था, एक गली ने अपनी नाली खुद क्यों खोदी, और तिहत्तर मददगार एक माँ की मदद क्यों न कर सके, और शाखाएँ आ रही हैं।'],
   },
   {
     field: 'MSP',
