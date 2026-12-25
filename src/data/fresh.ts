@@ -10,7 +10,7 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Law done, Criminology next', hi: 'पेड़ पर ताज़ा: क़ानून पूरा, अब अपराध और न्याय',
+    en: 'Fresh on the tree: Criminology done, Security and Peace next', hi: 'पेड़ पर ताज़ा: अपराध और न्याय पूरा, अब सुरक्षा और शांति',
     lines: [
       { en: 'CCJ.06.03 Violence and trauma studies', hi: 'CCJ.06.03 हिंसा और सदमे का अध्ययन', to: '/library/map/criminology/ccj-06-03-violence-and-trauma-studies-a-famous-passenger/' },
       { en: 'CCJ.06.02 Victimisation surveys', hi: 'CCJ.06.02 पीड़ित सर्वेक्षण', to: '/library/map/criminology/ccj-06-02-victimisation-surveys-ten-thousand-front-doors-a/' },
