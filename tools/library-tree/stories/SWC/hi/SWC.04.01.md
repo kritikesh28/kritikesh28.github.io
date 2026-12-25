@@ -75,6 +75,6 @@
 
 **स्रोत:** [Needs Assessments in Cox's Bazar (ACAPS-NPM Analysis Hub)](https://acaps.org/sites/acaps/files/slides/files/20190404_acaps_npm_coxs_bazar_analysis_hub_needs_assessments_lessons_learned.pdf) · [Listening is not enough (Ground Truth Solutions)](https://alnap.hacdn.io/media/documents/Listening-is-not-enough.pdf) · [Humanitarians keep giving people what they're not asking for (Cate Turton, The New Humanitarian)](https://www.thenewhumanitarian.org/node/264593) · [Restoring Dignity Through Local Innovation in Banswara, Rajasthan (Goonj)](https://goonj.org/?p=56374) · [Needs assessment (Wikipedia)](https://en.wikipedia.org/wiki/Need_assessment)
 
-**अगला:** मान लीजिए ठीक से पूछा गया, और जिसकी कमी थी वह दे भी दिया गया। क्या उससे मदद हुई? 1939 में बॉस्टन के पास सैकड़ों लड़कों को बरसों के लिए एक दयालु दोस्त मिला, सैर, डॉक्टर और अलग से पढ़ाई के साथ। तीस साल बाद एक औरत ने उन सबको ढूँढ़ा। उन्होंने दिल से शुक्रिया कहा। फिर उसने हिसाब लगाया।
+**अगला:** मान लीजिए ठीक से पूछा गया, और जिसकी कमी थी वह दे भी दिया गया। क्या उससे मदद हुई? 1969 में अमेरिकी टीवी पर एक बड़ी पीली चिड़िया आई, छोटे बच्चों को अक्षर सिखाने के लिए। साल भर बाद जाँचने वाले निकले, और चिड़िया को अच्छे अंक मिले। फिर एक आदमी ने वही आँकड़े लिए और कुछ और पूछ लिया।
 
 ?? शिविरों में लोग मिला हुआ खाना क्यों बेच देते हैं? || उनके पास बहुत ज़्यादा होता है || *उन्हें दूसरी चीज़ों की ज़्यादा ज़रूरत होती है || उन्हें वह पसंद नहीं आता || जिसके पास सिर्फ़ दाल है और न जलाने की लकड़ी, न साबुन, न दवा, वह दाल बेचता है।
