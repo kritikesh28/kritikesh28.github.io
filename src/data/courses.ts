@@ -14,7 +14,7 @@ export const NEW_COURSES: Course[] = [
     growing: true,
     k: ['New course · Criminology', 'नया कोर्स · अपराध और न्याय'],
     title: ['Criminology, the full story', 'अपराध और न्याय की पूरी कहानी'],
-    text: ['From dots on a police map to the people crime happens to: why trouble kept coming to one farm, how grass kept guns away, what a dirty wall does to an honest person, how a list got a man shot, and why helmets stopped thieves, so far, more branches coming.', 'पुलिस के नक़्शे के निशानों से उन लोगों तक जिन पर अपराध बीतता है: एक खेत पर मुसीबत क्यों आती रही, घास ने बंदूक़ों को कैसे दूर रखा, गंदी दीवार ईमानदार इंसान के साथ क्या करती है, एक सूची ने एक आदमी को गोली कैसे लगवा दी, और हेलमेट ने चोरों को क्यों रोका, और शाखाएँ आ रही हैं।'],
+    text: ['From dots on a police map to the people crime happens to: why trouble kept coming to one farm, how grass kept guns away, what a dirty wall does to an honest person, how a list got a man shot, why helmets stopped thieves, and what robbers did with 200 dollars, so far, more branches coming.', 'पुलिस के नक़्शे के निशानों से उन लोगों तक जिन पर अपराध बीतता है: एक खेत पर मुसीबत क्यों आती रही, घास ने बंदूक़ों को कैसे दूर रखा, गंदी दीवार ईमानदार इंसान के साथ क्या करती है, एक सूची ने एक आदमी को गोली कैसे लगवा दी, हेलमेट ने चोरों को क्यों रोका, और लुटेरों ने 200 डॉलर का क्या किया, और शाखाएँ आ रही हैं।'],
   },
   {
     field: 'LLS',
