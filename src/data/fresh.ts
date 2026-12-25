@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Political Science done, Law next', hi: 'पेड़ पर ताज़ा: राजनीति विज्ञान पूरा, अब क़ानून',
     lines: [
+      { en: 'LLS.01.02 Constitutional interpretation', hi: 'LLS.01.02 संविधान की व्याख्या', to: '/library/map/law/lls-01-02-constitutional-interpretation-a-judge-who-was/' },
       { en: 'LLS.01.01 Administrative procedure', hi: 'LLS.01.01 प्रशासनिक प्रक्रिया', to: '/library/map/law/lls-01-01-administrative-procedure-even-adam-was-asked/' },
       { en: 'PIR.06.04 Policy process and agenda-setting', hi: 'PIR.06.04 नीति की प्रक्रिया और एजेंडा तय होना', to: '/library/map/politics/pir-06-04-policy-process-and-agenda-setting-forty-days-on/' },
       { en: 'PIR.06.03 Policy instruments', hi: 'PIR.06.03 नीति के औज़ार', to: '/library/map/politics/pir-06-03-policy-instruments-a-day-without-a-car-that/' },
       { en: 'PIR.06.02 Policy evaluation', hi: 'PIR.06.02 नीति का मूल्यांकन', to: '/library/map/politics/pir-06-02-policy-evaluation-the-boys-who-were-helped-and/' },
-      { en: 'PIR.06.01 Policy design and implementation', hi: 'PIR.06.01 नीति बनाना और लागू करना', to: '/library/map/politics/pir-06-01-policy-design-and-implementation-a-hangar-that/' },
     ],
   },
   {
