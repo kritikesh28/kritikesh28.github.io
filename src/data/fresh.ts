@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Law done, Criminology next', hi: 'पेड़ पर ताज़ा: क़ानून पूरा, अब अपराध और न्याय',
     lines: [
+      { en: 'CCJ.02.03 Policing studies', hi: 'CCJ.02.03 पुलिस का अध्ययन', to: '/library/map/criminology/ccj-02-03-policing-studies-a-patrol-that-nobody-missed-a/' },
       { en: 'CCJ.02.02 Courts and adjudication', hi: 'CCJ.02.02 अदालतें और निर्णय', to: '/library/map/criminology/ccj-02-02-courts-and-adjudication-students-who-admitted/' },
       { en: 'CCJ.02.01 Corrections and rehabilitation', hi: 'CCJ.02.01 सुधार और पुनर्वास', to: '/library/map/criminology/ccj-02-01-corrections-and-rehabilitation-200-dollars-for-a/' },
       { en: 'CCJ.01.04 Situational crime prevention', hi: 'CCJ.01.04 हालात बदलकर अपराध रोकना', to: '/library/map/criminology/ccj-01-04-situational-crime-prevention-a-helmet-that/' },
       { en: 'CCJ.01.03 Intelligence-led policing', hi: 'CCJ.01.03 ख़ुफ़िया जानकारी से चलने वाली पुलिस', to: '/library/map/criminology/ccj-01-03-intelligence-led-policing-a-wall-of-crayon-marks/' },
-      { en: 'CCJ.01.02 Environmental criminology', hi: 'CCJ.01.02 पर्यावरणीय अपराध-विज्ञान', to: '/library/map/criminology/ccj-01-02-environmental-criminology-an-envelope-in-front/' },
     ],
   },
   {
