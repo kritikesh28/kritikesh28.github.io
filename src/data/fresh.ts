@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Political Science done, Law next', hi: 'पेड़ पर ताज़ा: राजनीति विज्ञान पूरा, अब क़ानून',
     lines: [
+      { en: 'LLS.02.02 Family law', hi: 'LLS.02.02 पारिवारिक क़ानून', to: '/library/map/law/lls-02-02-family-law-a-wife-sold-for-a-pound-and-a-dog-a/' },
       { en: 'LLS.02.01 Contract', hi: 'LLS.02.01 अनुबंध', to: '/library/map/law/lls-02-01-contract-a-smoke-ball-against-influenza-a-cow/' },
       { en: 'LLS.01.04 Judicial review', hi: 'LLS.01.04 न्यायिक समीक्षा', to: '/library/map/law/lls-01-04-judicial-review-the-letters-nobody-delivered-a/' },
       { en: 'LLS.01.03 Fundamental rights and liberties', hi: 'LLS.01.03 मौलिक अधिकार और आज़ादियाँ', to: '/library/map/law/lls-01-03-fundamental-rights-and-liberties-a-weekly-paper/' },
       { en: 'LLS.01.02 Constitutional interpretation', hi: 'LLS.01.02 संविधान की व्याख्या', to: '/library/map/law/lls-01-02-constitutional-interpretation-a-judge-who-was/' },
-      { en: 'LLS.01.01 Administrative procedure', hi: 'LLS.01.01 प्रशासनिक प्रक्रिया', to: '/library/map/law/lls-01-01-administrative-procedure-even-adam-was-asked/' },
     ],
   },
   {
