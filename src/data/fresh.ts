@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Political Science done, Law next', hi: 'पेड़ पर ताज़ा: राजनीति विज्ञान पूरा, अब क़ानून',
     lines: [
+      { en: 'LLS.04.05 Trade and investment law', hi: 'LLS.04.05 व्यापार और निवेश क़ानून', to: '/library/map/law/lls-04-05-trade-and-investment-law-a-tax-on-chickens-that/' },
       { en: 'LLS.04.04 Public international law', hi: 'LLS.04.04 सार्वजनिक अंतरराष्ट्रीय क़ानून', to: '/library/map/law/lls-04-04-public-international-law-a-prince-on-a-gun/' },
       { en: 'LLS.04.03 Law of the sea', hi: 'LLS.04.03 समुद्र का क़ानून', to: '/library/map/law/lls-04-03-law-of-the-sea-a-pass-for-sailing-on-open-water/' },
       { en: 'LLS.04.02 International humanitarian law', hi: 'LLS.04.02 अंतरराष्ट्रीय मानवीय क़ानून', to: '/library/map/law/lls-04-02-international-humanitarian-law-a-man-in-white/' },
       { en: 'LLS.04.01 International human rights law', hi: 'LLS.04.01 अंतरराष्ट्रीय मानव अधिकार क़ानून', to: '/library/map/law/lls-04-01-international-human-rights-law-a-student-who/' },
-      { en: 'LLS.03.04 Sentencing law', hi: 'LLS.03.04 सज़ा का क़ानून', to: '/library/map/law/lls-03-04-sentencing-law-three-men-and-one-crime-fifty/' },
     ],
   },
   {
