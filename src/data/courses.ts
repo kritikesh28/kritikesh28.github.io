@@ -10,6 +10,13 @@ type Course = { field?: string; href?: string; growing?: boolean; k: [string, st
 
 export const NEW_COURSES: Course[] = [
   {
+    field: 'MSP',
+    growing: true,
+    k: ['New course · Security and Peace', 'नया कोर्स · सुरक्षा और शांति'],
+    title: ['Security, peace and strategy, the full story', 'सुरक्षा, शांति और रणनीति की पूरी कहानी'],
+    text: ['From what a country is afraid of to how enemies stop being enemies: why a president took a sledgehammer to his own barracks and how many schools fit into a bomber, so far, more branches coming.', 'देश किससे डरता है, यहाँ से लेकर दुश्मन दुश्मन रहना कैसे छोड़ते हैं, यहाँ तक: एक राष्ट्रपति ने अपनी ही छावनी पर हथौड़ा क्यों चलाया और एक बमवर्षक में कितने स्कूल समाते हैं, और शाखाएँ आ रही हैं।'],
+  },
+  {
     field: 'CCJ',
     k: ['New course · Criminology', 'नया कोर्स · अपराध और न्याय'],
     title: ['Criminology, the full story', 'अपराध और न्याय की पूरी कहानी'],
