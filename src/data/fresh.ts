@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Political Science done, Law next', hi: 'पेड़ पर ताज़ा: राजनीति विज्ञान पूरा, अब क़ानून',
     lines: [
+      { en: 'LLS.05.04 Legal reasoning and interpretation', hi: 'LLS.05.04 क़ानूनी तर्क और व्याख्या', to: '/library/map/law/lls-05-04-legal-reasoning-and-interpretation-a-comma-that/' },
       { en: 'LLS.05.03 Legal ethics', hi: 'LLS.05.03 वकालत की नैतिकता', to: '/library/map/law/lls-05-03-legal-ethics-an-envelope-under-a-bed-that-could/' },
       { en: 'LLS.05.02 Courts and procedure', hi: 'LLS.05.02 अदालतें और प्रक्रिया', to: '/library/map/law/lls-05-02-courts-and-procedure-a-red-hot-iron-that-hardly/' },
       { en: 'LLS.05.01 Access to justice', hi: 'LLS.05.01 न्याय तक पहुँच', to: '/library/map/law/lls-05-01-access-to-justice-a-man-who-was-forgotten-for/' },
       { en: 'LLS.04.05 Trade and investment law', hi: 'LLS.04.05 व्यापार और निवेश क़ानून', to: '/library/map/law/lls-04-05-trade-and-investment-law-a-tax-on-chickens-that/' },
-      { en: 'LLS.04.04 Public international law', hi: 'LLS.04.04 सार्वजनिक अंतरराष्ट्रीय क़ानून', to: '/library/map/law/lls-04-04-public-international-law-a-prince-on-a-gun/' },
     ],
   },
   {
