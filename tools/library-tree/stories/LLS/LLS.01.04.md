@@ -1,0 +1,80 @@
+# LLS.01.04 Judicial review: the letters nobody delivered, a petition of two pages that opened the prisons, and the judge who knew what his dissent would cost
+> A judge told a man that he was completely in the right and sent him home with nothing, and that is how he came by the greatest power a court can have; two lawyers from Delhi went to court for prisoners they had never met, and forty thousand people came out; and a third judge told his sister by the river which post he had just lost: **judicial review** means that someone in a black gown may tell a government or a parliament that it does not count. Who gave judges that power? What do they check when an office has decided something? And who has the last word?
+
+## Who gave judges that power?
+
+**Short answer:** For the most part they took it. In America the constitution says nothing about it in so many words; a chief justice read it out of the text in 1803, in a case that looked like a loss. India wrote it down in 1950, in black and white. And a few perfectly decent democracies do without it to this day, on purpose. So it is not a law of nature. It is a **decision** about whom you trust more on a bad day.
+
+### What are the three ways of doing it?
+
+- **Every judge may**, in any ordinary case, as in the United States.
+- **One special court may**, and only that one, as in Germany.
+- **No judge may**, not where a law made by parliament is concerned, as in the Netherlands.
+
+### What was lying about in the office?
+
+It was the evening of 3 March 1801, and by noon the next day John Adams would no longer be president. He had lost the election to Jefferson and was using his last hours to appoint justices of the peace, forty-two of them, for the new capital. He signed; his secretary of state, John **Marshall**, pressed the great seal on the papers. Then somebody had to carry them round. Marshall's brother James took a bundle, could not manage them all and brought some back. The next day Jefferson came in and found them. He thought there were too many judges of the wrong party anyway, and left them undelivered. One of those who had been left out, William Marbury, sued for his piece of paper. The case came before the Supreme Court, and who was chief justice there by now? John Marshall, the man whose own office had failed to send the letters. Today he would never be allowed near it.
+
+### How do you win by losing?
+
+Marshall was in a trap. If he ordered the government to hand over the letter, it would ignore him, and everybody would see how weak the court was. If he turned Marbury down, it would look like fear. So in February 1803 he did a third thing. First he said at length that Marbury was right and the government had broken the law. Then he said that unfortunately he could not help him. The law under which Marbury had come to this court gave it a **power** that the constitution does not provide for, and a law against the constitution is no law. Jefferson was furious about the scolding, but there was nothing he could disobey: nobody had ordered him to do anything. In passing, almost as a footnote, the court had said that it may strike down laws. It had thrown away a small power to do so. Clever? Certainly. Whether it was good law is still disputed. It took more than half a century before the court used the weapon on Congress a second time, in the case of Dred Scott, a slave who wanted to be free, and it used it for the slaveholders. The Dutch had meanwhile written into their constitution in 1848 that judges may not do this at all. It is still there. If you had to choose, whom would you rather have make the mistake?
+
+**Did you know?** The idea is older than America. In 1610 the English judge Edward Coke ruled for a Dr Bonham, whom the London physicians had locked up for treating patients without their leave; half of the fines they imposed went to the Crown, the rest stayed with them. Nobody can be **judge** in his own case, wrote Coke, not even if an Act of Parliament allows it. England never took him up on it.
+
+**Sources:** [Marbury V. Madison: The Case of the "Missing" Commissions (John A. Garraty, American Heritage)](https://www.americanheritage.com/marbury-v-madison-case-missing-commissions) · [Marbury v. Madison, Cases That Shaped the Federal Courts (Federal Judicial Center)](https://www.fjc.gov/sites/default/files/cases-that-shaped-the-federal-courts/pdf/Marbury_0.pdf) · [Judicial Review & Parliamentary Supremacy (David Collins, Judicature, Duke Law School)](https://judicature.duke.edu/articles/judicial-review-parliamentary-supremacy/) · [Constitutional Review by the Judiciary in the Netherlands: A Bridge Too Far? (Gerhard van der Schyff, German Law Journal)](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E6BF35EE6A06CCBF2F824F8F971BBF19/S2071832200018526a.pdf/constitutional-review-by-the-judiciary-in-the-netherlands-a-bridge-too-far.pdf) · [Why Do Countries Adopt Constitutional Review? (Tom Ginsburg and Mila Versteeg, Journal of Law, Economics, and Organization)](https://ideas.repec.org/a/oup/jleorg/v30y2014i3p587-622..html)
+
+**Next:** Striking down whole laws is the exception. On an ordinary day it is about something smaller: a town council, a permit, a file. There the judges have made themselves a rule that sounds modest and lets a good deal through. It comes from a cinema that is now a place for bingo.
+
+?? Why was there nothing Jefferson could disobey in 1803? || Because Marbury had taken back his case || *Because the court had said he was wrong but ordered nothing || Because the letters had turned up || A law against the constitution is no law, and that included the law Marbury relied on.
+
+## What do judges check when an office has decided something?
+
+**Short answer:** Not whether it was the best decision. If they did that, they would be the government. They check whether the office was **allowed** to decide it, whether it did so by the proper route, and whether the result is so absurd that no sensible person could have hit on it. That leaves room for a good many foolish decisions. The other question is who may come and complain, and there India did something that hardly any court had dared to do.
+
+### What are the usual grounds?
+
+- **Not permitted:** the law does not give the office this power, or not for this purpose.
+- **Not properly done:** nobody was heard, or something important was left out.
+- **Not reasonable:** no authority in its right mind would decide like that.
+
+### Why were children not allowed into the cinema on Sunday?
+
+In the 1940s the Gaumont in **Wednesbury**, a small town in the English Midlands, wanted to open on Sundays. The council said yes, but no one under fifteen, not even holding father's hand. The owners thought that was ridiculous and went to court. They lost, in 1947, and the reasons Lord Greene gave are still learnt by heart in half the world. Whether we would have decided like that, he said in effect, is not the question. Parliament gave the choice to the council. We step in only if it has thought about the wrong things, or if the result is so unreasonable that no reasonable council could have arrived at it. His example was a teacher who is dismissed because she has red hair. Children and Sunday, on the other hand, one may worry about. That is wise, because judges do not know everything. It is also comfortable, because it lets a judge look away. That is why many courts today prefer to ask more sharply, with the scale from the previous story, as soon as a right is at stake. The cinema itself later turned to bingo, and in 2014 it was up for sale.
+
+### Who may go to court for a stranger?
+
+Really only the person who has been harmed. But what if that person is sitting in a cell in Bihar, cannot read and has no idea that there is a court? In January 1979 the Indian Express printed two articles by a police expert, K. F. Rustamji, who had been to see the prisons there. People were waiting for trial for years, some of them for longer than the highest sentence for what they were accused of. Their papers had been lost, or they could not pay the bail. In Delhi a married couple read it, the lawyers Kapila and Nirmal **Hingorani**, and she wrote a petition of two pages. The office of the Supreme Court did not want to take it. Where was the signature of the client? There was none; the client was in prison and did not know her. She insisted that the judges themselves should look at it. They did. Those named were let go, a quick trial became a right, and in the end about forty thousand people across the country came out. Bhagwati, one of the judges, later said that a letter would do as well. A prisoner on death row had already sent one, about a fellow inmate being tortured. Of course this door has also been used by people who only wanted to be in the newspaper, and Kapila Hingorani herself complained about it later. But close it again? Whom do you know who would need a stranger to go to court for them?
+
+**Did you know?** In September 2019 the eleven judges of the British Supreme Court decided unanimously that Boris Johnson should not have sent Parliament home for five weeks. The Queen's order, they wrote, was as if the messengers had walked in with a **blank** piece of paper. The next day Parliament was sitting again.
+
+**Sources:** [Associated Provincial Picture Houses v Wednesbury Corporation, 1947 (Court of Appeal, England, full text at Dipublico)](https://english.dipublico.org/?p=1917) · [The spiritual home of Wednesbury Unreasonableness is for sale (Alex Aldridge, Legal Cheek)](https://www.legalcheek.com/2014/07/the-spiritual-home-of-wednesdbury-unreasonableness-is-for-sale) · [The couple behind the Supreme Court's first PIL (Raju Ramachandran, Supreme Court Observer)](https://www.scobserver.in/journal/the-couple-behind-the-supreme-courts-first-pil/) · [Public Interest Litigation: An Epistle for Justice (F. I. Choudhury, Indian Currents)](https://www.indiancurrents.org/article-public-interest-litigation-an-epistle-for-justice-f--i-choudhury-1293.php) · [R (Miller) v The Prime Minister, 2019 (UK Supreme Court, The National Archives)](https://caselaw.nationalarchives.gov.uk/uksc/2019/41?court=uksc)
+
+**Next:** So a court can stop a prime minister and open a prison. It sounds as if everything were in good hands. But a court has no police and no money, and its judges are people with a career. What happens when it really matters, at the hour for which the whole thing was invented? India found out in 1976.
+
+?? What was unusual about the petition for the prisoners of Bihar? || It was the longest the court had ever seen || *It was brought by someone who had not been harmed herself, without the signature of a client || It came from the government || There was none; the client was in prison and did not know her.
+
+## Who has the last word?
+
+**Short answer:** Nobody, if things go well. The court overturns a law, parliament makes a new one, voters choose another parliament, and at some point the court changes its mind. It gets dangerous when one of them really does have it for good. Then it no longer matters much whether he wears a gown or a **uniform**. That is why the interesting question is not who is right but who can still correct whom afterwards.
+
+### How can a court be answered?
+
+- **Make a new law** that avoids the mistake.
+- **Change the constitution**, if enough people want to.
+- **Choose other judges**, which is slow when it is honest and dangerous when it is quick.
+
+### What did the judge say to his sister?
+
+In the summer of 1975 Indira Gandhi had declared a state of emergency, and thousands were locked up without trial. Several high courts said: we may at least look into whether somebody is being held lawfully. The government went to the Supreme Court. One of the five judges, Hans Raj **Khanna**, asked whether that would also apply if someone were killed by the state without any right. The government's lawyer said that, strictly speaking, yes: there is no halfway house, and the courts can do nothing. In April 1976 four judges found that this was how it was. Khanna wrote that he did not. Before that he had gone to Haridwar with his family, and by the Ganga he told his sister that he had written a judgment that would cost him the post of chief justice. In January 1977 his turn came, and a man who was his junior was appointed. He heard it on the radio at five in the afternoon and typed his letter of resignation. The four others all became chief justice, or already were. One of them admitted decades later that it had been wrong. And in 2017 nine judges buried the judgment officially, four opinions, seriously flawed. The one who wrote that is called Chandrachud. One of the four was his father.
+
+### And may a parliament simply say no?
+
+In Canada it may. When the country got its charter of rights in 1982, some of the provinces did not trust the judges, and so a back door was built in: a parliament may declare that its law applies **notwithstanding** certain rights, for five years, and then it must say so again. Quebec did that with a law of 2019 which forbids teachers, police officers and others in the public service to wear religious signs at work, a headscarf, a turban, a cross. In November 2026 the Supreme Court let the law stand, all but one small part. But most of the judges added something: a court may still say out loud that the law violates rights, even if it stays in force. That sounds like nothing. It is what a referee does when he has no whistle and says it to the public instead. India argues over the other end, over who picks the judges. There the judges themselves do it for the most part, and when parliament set up a commission with a minister in it in 2014, they struck it down a year later, four to one. The fifth judge thought that the present way was too secret as well. Both sides had a point: whoever chooses the referee has half won, and whoever chooses himself answers to nobody. In your family, who may say no, and who may say no to that?
+
+**Did you know?** Khanna did not become chief justice, but his portrait hangs in **Court No. 2** of the Supreme Court in Delhi. The New York Times had written in 1976 that someone would surely put up a monument to him, if India ever found its way back to freedom.
+
+**Sources:** [Remembering Justice H R Khanna On The 44th Anniversary Of ADM Jabalpur Verdict (Swapnil Tripathi, LiveLaw)](https://www.livelaw.in/columns/remembering-justice-h-r-khanna-on-the-44th-anniversary-of-adm-jabalpur-verdict-155863) · [ADM Jabalpur at 50: Reminiscences from the case that closed the doors of liberty (Yatindra Singh, The Leaflet)](https://theleaflet.in/amp/story/life-and-liberty/adm-jabalpur-at-fifty-reminiscences-from-the-case-that-closed-the-doors-of-liberty) · [SC overrules emergency era controversial verdict (PTI, Business Standard)](https://www.business-standard.com/article/pti-stories/sc-overrules-emergency-era-controversial-verdict-117082401263_1.html) · [The notwithstanding clause has survived its latest legal test—but for how long? (Joanna Baron, The Hub)](https://thehub.ca/2026/11/30/the-notwithstanding-clause-has-survived-its-latest-legal-test-but-for-how-long/) · [Why did the SC strike down the NJAC Act in 2015? (Advay Vora, Supreme Court Observer)](https://www.scobserver.in/journal/why-did-the-sc-strike-down-the-njac-act-in-2015)
+
+**Next:** So far one side was always the state. But most of the law in your life has nothing to do with it. You buy milk, you rent a room, you click on "I agree", and each time you have promised something, whether you noticed or not. When does a promise bind you? A sick woman once took an advertisement at its word, and a young man wanted a fighter jet for his bottle points. This is about the contract.
+
+?? What did the Canadian Supreme Court add in November 2026? || That the ban on religious signs is void || *That judges may still say openly that such a law violates rights || That Quebec must leave Canada || It is what a referee does when he has no whistle and says it to the public instead.
