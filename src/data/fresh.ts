@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Criminology done, Security and Peace next', hi: 'पेड़ पर ताज़ा: अपराध और न्याय पूरा, अब सुरक्षा और शांति',
     lines: [
+      { en: 'MSP.05.02 Geopolitics', hi: 'MSP.05.02 भू-राजनीति', to: '/library/map/security/msp-05-02-geopolitics-a-map-with-bombers-on-it-a-gate-of/' },
       { en: 'MSP.05.01 Deterrence theory', hi: 'MSP.05.01 प्रतिरोध सिद्धांत', to: '/library/map/security/msp-05-01-deterrence-theory-a-gazelle-that-jumps-instead/' },
       { en: 'MSP.04.05 Terrorism and political violence studies', hi: 'MSP.04.05 आतंकवाद और राजनीतिक हिंसा का अध्ययन', to: '/library/map/security/msp-04-05-terrorism-and-political-violence-studies-a-word/' },
       { en: 'MSP.04.04 Risk and resilience', hi: 'MSP.04.04 जोखिम और लचीलापन', to: '/library/map/security/msp-04-04-risk-and-resilience-forty-centimetres-in-japan-a/' },
       { en: 'MSP.04.03 National security', hi: 'MSP.04.03 राष्ट्रीय सुरक्षा', to: '/library/map/security/msp-04-03-national-security-a-secret-that-everybody-could/' },
-      { en: 'MSP.04.02 Human security', hi: 'MSP.04.02 मानव सुरक्षा', to: '/library/map/security/msp-04-02-human-security-a-question-from-an-economist/' },
     ],
   },
   {
