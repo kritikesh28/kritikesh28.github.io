@@ -14,7 +14,7 @@ export const NEW_COURSES: Course[] = [
     growing: true,
     k: ['New course · Security and Peace', 'नया कोर्स · सुरक्षा और शांति'],
     title: ['Security, peace and strategy, the full story', 'सुरक्षा, शांति और रणनीति की पूरी कहानी'],
-    text: ['From what a country is afraid of to how enemies stop being enemies: why a president took a sledgehammer to his own barracks, how many schools fit into a bomber, where the bones of Waterloo went, how to feed a city out of the air, and what a fishing net does to a drone, so far, more branches coming.', 'देश किससे डरता है, यहाँ से लेकर दुश्मन दुश्मन रहना कैसे छोड़ते हैं, यहाँ तक: एक राष्ट्रपति ने अपनी ही छावनी पर हथौड़ा क्यों चलाया, एक बमवर्षक में कितने स्कूल समाते हैं, वॉटरलू की हड्डियाँ कहाँ गईं, शहर को हवा से खाना कैसे खिलाया जाए, और मछली का जाल ड्रोन का क्या करता है, और शाखाएँ आ रही हैं।'],
+    text: ['From what a country is afraid of to how enemies stop being enemies: why a president took a sledgehammer to his own barracks, how many schools fit into a bomber, where the bones of Waterloo went, how to feed a city out of the air, what a fishing net does to a drone, and how the emus beat the machine guns, so far, more branches coming.', 'देश किससे डरता है, यहाँ से लेकर दुश्मन दुश्मन रहना कैसे छोड़ते हैं, यहाँ तक: एक राष्ट्रपति ने अपनी ही छावनी पर हथौड़ा क्यों चलाया, एक बमवर्षक में कितने स्कूल समाते हैं, वॉटरलू की हड्डियाँ कहाँ गईं, शहर को हवा से खाना कैसे खिलाया जाए, मछली का जाल ड्रोन का क्या करता है, और एमू मशीनगनों से कैसे जीते, और शाखाएँ आ रही हैं।'],
   },
   {
     field: 'CCJ',
