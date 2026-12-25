@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Anthropology done, Political Science next', hi: 'पेड़ पर ताज़ा: मानव विज्ञान पूरा, अब राजनीति विज्ञान',
     lines: [
+      { en: 'PIR.04.04 Survey and experimental methods', hi: 'PIR.04.04 सर्वे और प्रयोग की विधियाँ', to: '/library/map/politics/pir-04-04-survey-and-experimental-methods-why-nearly-all/' },
       { en: 'PIR.04.03 Political data analysis', hi: 'PIR.04.03 राजनीतिक आँकड़ों का विश्लेषण', to: '/library/map/politics/pir-04-03-political-data-analysis-too-many-round-numbers/' },
       { en: 'PIR.04.02 Formal models', hi: 'PIR.04.02 औपचारिक मॉडल', to: '/library/map/politics/pir-04-02-formal-models-two-ice-cream-carts-on-a-beach-an/' },
       { en: 'PIR.04.01 Comparative methods', hi: 'PIR.04.01 तुलना की विधियाँ', to: '/library/map/politics/pir-04-01-comparative-methods-a-line-across-a-village/' },
       { en: 'PIR.03.05 Security and conflict', hi: 'PIR.03.05 सुरक्षा और संघर्ष', to: '/library/map/politics/pir-03-05-security-and-conflict-who-said-no-in-a-hot/' },
-      { en: 'PIR.03.04 International relations theory', hi: 'PIR.03.04 अंतरराष्ट्रीय संबंधों का सिद्धांत', to: '/library/map/politics/pir-03-04-international-relations-theory-what-the/' },
     ],
   },
   {
