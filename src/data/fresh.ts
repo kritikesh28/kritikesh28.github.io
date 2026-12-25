@@ -10,7 +10,7 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Security and Peace done, Social Work next', hi: 'पेड़ पर ताज़ा: सुरक्षा और शांति पूरी, अब समाज कार्य',
+    en: 'Fresh on the tree: Social Work done, Economics next', hi: 'पेड़ पर ताज़ा: समाज कार्य पूरा, अब अर्थशास्त्र',
     lines: [
       { en: 'SWC.05.05 Social work with families', hi: 'SWC.05.05 परिवारों के साथ समाज कार्य', to: '/library/map/social-work/swc-05-05-social-work-with-families-the-door-upstairs-the/' },
       { en: 'SWC.05.04 Social work ethics', hi: 'SWC.05.04 समाज कार्य नैतिकता', to: '/library/map/social-work/swc-05-04-social-work-ethics-a-secret-one-may-not-keep-a/' },
