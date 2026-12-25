@@ -10,7 +10,7 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Political Science done, Law next', hi: 'पेड़ पर ताज़ा: राजनीति विज्ञान पूरा, अब क़ानून',
+    en: 'Fresh on the tree: Law done, Criminology next', hi: 'पेड़ पर ताज़ा: क़ानून पूरा, अब अपराध और न्याय',
     lines: [
       { en: 'LLS.06.07 Tax law', hi: 'LLS.06.07 कर क़ानून', to: '/library/map/law/lls-06-07-tax-law-a-cake-that-had-to-go-stale-for-the/' },
       { en: 'LLS.06.06 Privacy and data protection law', hi: 'LLS.06.06 निजता और डेटा सुरक्षा क़ानून', to: '/library/map/law/lls-06-06-privacy-and-data-protection-law-1-222-pages/' },
