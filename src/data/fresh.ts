@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Anthropology done, Political Science next', hi: 'पेड़ पर ताज़ा: मानव विज्ञान पूरा, अब राजनीति विज्ञान',
     lines: [
+      { en: 'PIR.06.04 Policy process and agenda-setting', hi: 'PIR.06.04 नीति की प्रक्रिया और एजेंडा तय होना', to: '/library/map/politics/pir-06-04-policy-process-and-agenda-setting-forty-days-on/' },
       { en: 'PIR.06.03 Policy instruments', hi: 'PIR.06.03 नीति के औज़ार', to: '/library/map/politics/pir-06-03-policy-instruments-a-day-without-a-car-that/' },
       { en: 'PIR.06.02 Policy evaluation', hi: 'PIR.06.02 नीति का मूल्यांकन', to: '/library/map/politics/pir-06-02-policy-evaluation-the-boys-who-were-helped-and/' },
       { en: 'PIR.06.01 Policy design and implementation', hi: 'PIR.06.01 नीति बनाना और लागू करना', to: '/library/map/politics/pir-06-01-policy-design-and-implementation-a-hangar-that/' },
       { en: 'PIR.05.04 Power and legitimacy', hi: 'PIR.05.04 सत्ता और वैधता', to: '/library/map/politics/pir-05-04-power-and-legitimacy-a-cobbler-in-a-second-hand/' },
-      { en: 'PIR.05.03 Political obligation', hi: 'PIR.05.03 राजनीतिक दायित्व', to: '/library/map/politics/pir-05-03-political-obligation-a-wheat-farmer-who-left-his/' },
     ],
   },
   {
