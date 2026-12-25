@@ -14,7 +14,7 @@ export const NEW_COURSES: Course[] = [
     growing: true,
     k: ['New course · Social Work', 'नया कोर्स · समाज सेवा'],
     title: ['Social work and community, the full story', 'समाज सेवा और समुदाय की पूरी कहानी'],
-    text: ['From what a poor street already has to how help can help without humbling: what a street can do with five hundred dollars, why some poor children were healthy, and why women wrote postcards to themselves, so far, more branches coming.', 'एक गरीब गली के पास पहले से क्या है, यहाँ से लेकर मदद बिना नीचा दिखाए कैसे की जाए, यहाँ तक: पाँच सौ डॉलर में एक गली क्या कर सकती है, कुछ गरीब बच्चे तंदुरुस्त क्यों थे, और औरतों ने अपने ही नाम पोस्टकार्ड क्यों लिखे, और शाखाएँ आ रही हैं।'],
+    text: ['From what a poor street already has to how help can help without humbling: what a street can do with five hundred dollars, why some poor children were healthy, why women wrote postcards to themselves, and what a cardboard town was doing at the bus stop, so far, more branches coming.', 'एक गरीब गली के पास पहले से क्या है, यहाँ से लेकर मदद बिना नीचा दिखाए कैसे की जाए, यहाँ तक: पाँच सौ डॉलर में एक गली क्या कर सकती है, कुछ गरीब बच्चे तंदुरुस्त क्यों थे, औरतों ने अपने ही नाम पोस्टकार्ड क्यों लिखे, और बस अड्डे पर गत्ते का शहर क्या कर रहा था, और शाखाएँ आ रही हैं।'],
   },
   {
     field: 'MSP',
