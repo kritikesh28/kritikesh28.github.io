@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Law done, Criminology next', hi: 'पेड़ पर ताज़ा: क़ानून पूरा, अब अपराध और न्याय',
     lines: [
+      { en: 'CCJ.01.02 Environmental criminology', hi: 'CCJ.01.02 पर्यावरणीय अपराध-विज्ञान', to: '/library/map/criminology/ccj-01-02-environmental-criminology-an-envelope-in-front/' },
       { en: 'CCJ.01.01 Crime mapping', hi: 'CCJ.01.01 अपराध का नक़्शा बनाना', to: '/library/map/criminology/ccj-01-01-crime-mapping-three-addresses-in-a-hundred-a/' },
       { en: 'LLS.06.07 Tax law', hi: 'LLS.06.07 कर क़ानून', to: '/library/map/law/lls-06-07-tax-law-a-cake-that-had-to-go-stale-for-the/' },
       { en: 'LLS.06.06 Privacy and data protection law', hi: 'LLS.06.06 निजता और डेटा सुरक्षा क़ानून', to: '/library/map/law/lls-06-06-privacy-and-data-protection-law-1-222-pages/' },
       { en: 'LLS.06.05 Labour and employment law', hi: 'LLS.06.05 श्रम और रोज़गार क़ानून', to: '/library/map/law/lls-06-05-labour-and-employment-law-an-app-that-says-it/' },
-      { en: 'LLS.06.04 Intellectual property law', hi: 'LLS.06.04 बौद्धिक संपदा क़ानून', to: '/library/map/law/lls-06-04-intellectual-property-law-a-monkey-who-pressed/' },
     ],
   },
   {
