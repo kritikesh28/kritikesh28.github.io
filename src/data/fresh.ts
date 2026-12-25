@@ -10,7 +10,7 @@ import { TOPICS } from '../explore';
 type Line = { en: string; hi: string; to: string | [string, number] };
 export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
-    en: 'Fresh on the tree: Anthropology done, Political Science next', hi: 'पेड़ पर ताज़ा: मानव विज्ञान पूरा, अब राजनीति विज्ञान',
+    en: 'Fresh on the tree: Political Science done, Law next', hi: 'पेड़ पर ताज़ा: राजनीति विज्ञान पूरा, अब क़ानून',
     lines: [
       { en: 'PIR.06.04 Policy process and agenda-setting', hi: 'PIR.06.04 नीति की प्रक्रिया और एजेंडा तय होना', to: '/library/map/politics/pir-06-04-policy-process-and-agenda-setting-forty-days-on/' },
       { en: 'PIR.06.03 Policy instruments', hi: 'PIR.06.03 नीति के औज़ार', to: '/library/map/politics/pir-06-03-policy-instruments-a-day-without-a-car-that/' },
