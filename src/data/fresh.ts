@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Security and Peace done, Social Work next', hi: 'पेड़ पर ताज़ा: सुरक्षा और शांति पूरी, अब समाज कार्य',
     lines: [
+      { en: 'SWC.02.03 Family and group work', hi: 'SWC.02.03 परिवार और समूह कार्य', to: '/library/map/social-work/swc-02-03-family-and-group-work-a-mother-as-an-alarm-clock/' },
       { en: 'SWC.02.02 Crisis intervention', hi: 'SWC.02.02 संकट हस्तक्षेप', to: '/library/map/social-work/swc-02-02-crisis-intervention-volunteers-in-a-london-crypt/' },
       { en: 'SWC.02.01 Case management', hi: 'SWC.02.01 केस प्रबंधन', to: '/library/map/social-work/swc-02-01-case-management-seventy-three-helpers-for-one/' },
       { en: 'SWC.01.04 Rural and urban community development', hi: 'SWC.01.04 ग्रामीण और शहरी सामुदायिक विकास', to: '/library/map/social-work/swc-01-04-rural-and-urban-community-development-a-wheat/' },
       { en: 'SWC.01.03 Participatory planning', hi: 'SWC.01.03 सहभागी नियोजन', to: '/library/map/social-work/swc-01-03-participatory-planning-a-cardboard-town-at-the/' },
-      { en: 'SWC.01.02 Community organising', hi: 'SWC.01.02 सामुदायिक संगठन', to: '/library/map/social-work/swc-01-02-community-organising-seventy-six-quarrelling/' },
     ],
   },
   {
