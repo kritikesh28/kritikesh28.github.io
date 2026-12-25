@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Security and Peace done, Social Work next', hi: 'पेड़ पर ताज़ा: सुरक्षा और शांति पूरी, अब समाज कार्य',
     lines: [
+      { en: 'SWC.01.01 Asset-based community development', hi: 'SWC.01.01 संपत्ति-आधारित सामुदायिक विकास', to: '/library/map/social-work/swc-01-01-asset-based-community-development-the-full-half/' },
       { en: 'MSP.05.04 Strategic culture', hi: 'MSP.05.04 रणनीतिक संस्कृति', to: '/library/map/security/msp-05-04-strategic-culture-a-book-that-explained-japan/' },
       { en: 'MSP.05.03 Nuclear strategy', hi: 'MSP.05.03 परमाणु रणनीति', to: '/library/map/security/msp-05-03-nuclear-strategy-a-plan-with-3-240-bombs-an/' },
       { en: 'MSP.05.02 Geopolitics', hi: 'MSP.05.02 भू-राजनीति', to: '/library/map/security/msp-05-02-geopolitics-a-map-with-bombers-on-it-a-gate-of/' },
       { en: 'MSP.05.01 Deterrence theory', hi: 'MSP.05.01 प्रतिरोध सिद्धांत', to: '/library/map/security/msp-05-01-deterrence-theory-a-gazelle-that-jumps-instead/' },
-      { en: 'MSP.04.05 Terrorism and political violence studies', hi: 'MSP.04.05 आतंकवाद और राजनीतिक हिंसा का अध्ययन', to: '/library/map/security/msp-04-05-terrorism-and-political-violence-studies-a-word/' },
     ],
   },
   {
