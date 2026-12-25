@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Anthropology done, Political Science next', hi: 'पेड़ पर ताज़ा: मानव विज्ञान पूरा, अब राजनीति विज्ञान',
     lines: [
+      { en: 'PIR.05.04 Power and legitimacy', hi: 'PIR.05.04 सत्ता और वैधता', to: '/library/map/politics/pir-05-04-power-and-legitimacy-a-cobbler-in-a-second-hand/' },
       { en: 'PIR.05.03 Political obligation', hi: 'PIR.05.03 राजनीतिक दायित्व', to: '/library/map/politics/pir-05-03-political-obligation-a-wheat-farmer-who-left-his/' },
       { en: 'PIR.05.02 Ideologies and political thought', hi: 'PIR.05.02 विचारधाराएँ और राजनीतिक चिंतन', to: '/library/map/politics/pir-05-02-ideologies-and-political-thought-where-left-and/' },
       { en: 'PIR.05.01 Democracy and representation', hi: 'PIR.05.01 लोकतंत्र और प्रतिनिधित्व', to: '/library/map/politics/pir-05-01-democracy-and-representation-a-stone-machine/' },
       { en: 'PIR.04.04 Survey and experimental methods', hi: 'PIR.04.04 सर्वे और प्रयोग की विधियाँ', to: '/library/map/politics/pir-04-04-survey-and-experimental-methods-why-nearly-all/' },
-      { en: 'PIR.04.03 Political data analysis', hi: 'PIR.04.03 राजनीतिक आँकड़ों का विश्लेषण', to: '/library/map/politics/pir-04-03-political-data-analysis-too-many-round-numbers/' },
     ],
   },
   {
