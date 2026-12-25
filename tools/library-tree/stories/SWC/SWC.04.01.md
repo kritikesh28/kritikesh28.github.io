@@ -75,6 +75,6 @@ One goes to the **market.** In a camp in Rwanda 89 of 100 households said that t
 
 **Sources:** [Needs Assessments in Cox's Bazar (ACAPS-NPM Analysis Hub)](https://acaps.org/sites/acaps/files/slides/files/20190404_acaps_npm_coxs_bazar_analysis_hub_needs_assessments_lessons_learned.pdf) · [Listening is not enough (Ground Truth Solutions)](https://alnap.hacdn.io/media/documents/Listening-is-not-enough.pdf) · [Humanitarians keep giving people what they're not asking for (Cate Turton, The New Humanitarian)](https://www.thenewhumanitarian.org/node/264593) · [Restoring Dignity Through Local Innovation in Banswara, Rajasthan (Goonj)](https://goonj.org/?p=56374) · [Needs assessment (Wikipedia)](https://en.wikipedia.org/wiki/Need_assessment)
 
-**Next:** Suppose one has asked properly, and given what was missing. Did it help? In 1939 near Boston hundreds of boys got a kind friend for years, with outings, a doctor and extra lessons. Thirty years later a woman looked for them all. They thanked her warmly. Then she worked it out.
+**Next:** Suppose one has asked properly, and given what was missing. Did it help? In 1969 a big yellow bird came on to American television, to teach small children their letters. A year later testers came, and the bird got a good school report. Then a man took the same figures and asked something else.
 
 ?? Why do people in camps sell food they have been given? || they have too much of it || *they lack other things they need more || they do not like it || Whoever has only lentils and no firewood, no soap and no medicine sells lentils.
