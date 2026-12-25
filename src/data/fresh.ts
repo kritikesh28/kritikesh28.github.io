@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Criminology done, Security and Peace next', hi: 'पेड़ पर ताज़ा: अपराध और न्याय पूरा, अब सुरक्षा और शांति',
     lines: [
+      { en: 'MSP.02.03 Open-source intelligence', hi: 'MSP.02.03 खुले स्रोतों से ख़ुफ़िया जानकारी', to: '/library/map/security/msp-02-03-open-source-intelligence-slow-music-on-the-radio/' },
       { en: 'MSP.02.02 Intelligence ethics and oversight', hi: 'MSP.02.02 ख़ुफ़िया नैतिकता और निगरानी', to: '/library/map/security/msp-02-02-intelligence-ethics-and-oversight-burglars-with/' },
       { en: 'MSP.02.01 Intelligence analysis', hi: 'MSP.02.01 ख़ुफ़िया विश्लेषण', to: '/library/map/security/msp-02-01-intelligence-analysis-a-word-that-meant-twenty/' },
       { en: 'MSP.01.05 Strategy and doctrine', hi: 'MSP.01.05 रणनीति और सिद्धांत', to: '/library/map/security/msp-01-05-strategy-and-doctrine-a-sea-battle-on-the-lino/' },
       { en: 'MSP.01.04 Military technology', hi: 'MSP.01.04 सैन्य तकनीक', to: '/library/map/security/msp-01-04-military-technology-a-rocket-that-ended-up-in-an/' },
-      { en: 'MSP.01.03 Military logistics', hi: 'MSP.01.03 सेना की रसद', to: '/library/map/security/msp-01-03-military-logistics-a-mule-that-eats-its-own-load/' },
     ],
   },
   {
