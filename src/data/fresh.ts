@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Law done, Criminology next', hi: 'पेड़ पर ताज़ा: क़ानून पूरा, अब अपराध और न्याय',
     lines: [
+      { en: 'CCJ.04.03 Labelling and social reaction', hi: 'CCJ.04.03 ठप्पा और समाज की प्रतिक्रिया', to: '/library/map/criminology/ccj-04-03-labelling-and-social-reaction-a-wet-weekend-in/' },
       { en: 'CCJ.04.02 Critical criminology', hi: 'CCJ.04.02 आलोचनात्मक अपराधशास्त्र', to: '/library/map/criminology/ccj-04-02-critical-criminology-men-with-blackened-faces-in/' },
       { en: 'CCJ.04.01 Biosocial criminology', hi: 'CCJ.04.01 जैव-सामाजिक अपराधशास्त्र', to: '/library/map/criminology/ccj-04-01-biosocial-criminology-a-thief-s-skull-on-a-desk/' },
       { en: 'CCJ.03.03 Sentencing and proportionality', hi: 'CCJ.03.03 सज़ा तय करना और अनुपात', to: '/library/map/criminology/ccj-03-03-sentencing-and-proportionality-a-speeding-ticket/' },
       { en: 'CCJ.03.02 Evidence and procedure', hi: 'CCJ.03.02 सबूत और प्रक्रिया', to: '/library/map/criminology/ccj-03-02-evidence-and-procedure-a-murder-one-remembers/' },
-      { en: 'CCJ.03.01 Criminal responsibility', hi: 'CCJ.03.01 आपराधिक ज़िम्मेदारी', to: '/library/map/criminology/ccj-03-01-criminal-responsibility-a-tumour-behind-the/' },
     ],
   },
   {
