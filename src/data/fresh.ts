@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Law done, Criminology next', hi: 'पेड़ पर ताज़ा: क़ानून पूरा, अब अपराध और न्याय',
     lines: [
+      { en: 'CCJ.06.01 Victim services', hi: 'CCJ.06.01 पीड़ितों की मदद', to: '/library/map/criminology/ccj-06-01-victim-services-a-telephone-in-a-rented-house-a/' },
       { en: 'CCJ.05.04 Forensic science interfaces', hi: 'CCJ.05.04 फ़ोरेंसिक विज्ञान और अदालत के बीच', to: '/library/map/criminology/ccj-05-04-forensic-science-interfaces-pink-powder-under-a/' },
       { en: 'CCJ.05.03 Forensic psychology', hi: 'CCJ.05.03 फ़ोरेंसिक मनोविज्ञान', to: '/library/map/criminology/ccj-05-03-forensic-psychology-a-story-told-backwards-a/' },
       { en: 'CCJ.05.02 Digital forensics', hi: 'CCJ.05.02 डिजिटल फ़ोरेंसिक', to: '/library/map/criminology/ccj-05-02-digital-forensics-a-floppy-disk-that-knew-the/' },
       { en: 'CCJ.05.01 Criminal investigation', hi: 'CCJ.05.01 अपराध की जाँच', to: '/library/map/criminology/ccj-05-01-criminal-investigation-a-cobra-on-a-doll-a-voice/' },
-      { en: 'CCJ.04.05 Social learning and control theories', hi: 'CCJ.04.05 सामाजिक सीखने और नियंत्रण के सिद्धांत', to: '/library/map/criminology/ccj-04-05-social-learning-and-control-theories-a-school/' },
     ],
   },
   {
