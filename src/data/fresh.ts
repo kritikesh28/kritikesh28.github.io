@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Political Science done, Law next', hi: 'पेड़ पर ताज़ा: राजनीति विज्ञान पूरा, अब क़ानून',
     lines: [
+      { en: 'LLS.06.07 Tax law', hi: 'LLS.06.07 कर क़ानून', to: '/library/map/law/lls-06-07-tax-law-a-cake-that-had-to-go-stale-for-the/' },
       { en: 'LLS.06.06 Privacy and data protection law', hi: 'LLS.06.06 निजता और डेटा सुरक्षा क़ानून', to: '/library/map/law/lls-06-06-privacy-and-data-protection-law-1-222-pages/' },
       { en: 'LLS.06.05 Labour and employment law', hi: 'LLS.06.05 श्रम और रोज़गार क़ानून', to: '/library/map/law/lls-06-05-labour-and-employment-law-an-app-that-says-it/' },
       { en: 'LLS.06.04 Intellectual property law', hi: 'LLS.06.04 बौद्धिक संपदा क़ानून', to: '/library/map/law/lls-06-04-intellectual-property-law-a-monkey-who-pressed/' },
       { en: 'LLS.06.03 Financial regulation', hi: 'LLS.06.03 वित्तीय नियमन', to: '/library/map/law/lls-06-03-financial-regulation-a-bank-that-was-emptied-by/' },
-      { en: 'LLS.06.02 Environmental law', hi: 'LLS.06.02 पर्यावरण क़ानून', to: '/library/map/law/lls-06-02-environmental-law-a-homework-task-that-reached/' },
     ],
   },
   {
