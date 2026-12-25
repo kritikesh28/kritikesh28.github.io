@@ -12,11 +12,11 @@ export const FRESH: { en: string; hi: string; lines: Line[] }[] = [
   {
     en: 'Fresh on the tree: Law done, Criminology next', hi: 'पेड़ पर ताज़ा: क़ानून पूरा, अब अपराध और न्याय',
     lines: [
+      { en: 'CCJ.06.03 Violence and trauma studies', hi: 'CCJ.06.03 हिंसा और सदमे का अध्ययन', to: '/library/map/criminology/ccj-06-03-violence-and-trauma-studies-a-famous-passenger/' },
       { en: 'CCJ.06.02 Victimisation surveys', hi: 'CCJ.06.02 पीड़ित सर्वेक्षण', to: '/library/map/criminology/ccj-06-02-victimisation-surveys-ten-thousand-front-doors-a/' },
       { en: 'CCJ.06.01 Victim services', hi: 'CCJ.06.01 पीड़ितों की मदद', to: '/library/map/criminology/ccj-06-01-victim-services-a-telephone-in-a-rented-house-a/' },
       { en: 'CCJ.05.04 Forensic science interfaces', hi: 'CCJ.05.04 फ़ोरेंसिक विज्ञान और अदालत के बीच', to: '/library/map/criminology/ccj-05-04-forensic-science-interfaces-pink-powder-under-a/' },
       { en: 'CCJ.05.03 Forensic psychology', hi: 'CCJ.05.03 फ़ोरेंसिक मनोविज्ञान', to: '/library/map/criminology/ccj-05-03-forensic-psychology-a-story-told-backwards-a/' },
-      { en: 'CCJ.05.02 Digital forensics', hi: 'CCJ.05.02 डिजिटल फ़ोरेंसिक', to: '/library/map/criminology/ccj-05-02-digital-forensics-a-floppy-disk-that-knew-the/' },
     ],
   },
   {
