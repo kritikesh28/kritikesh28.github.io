@@ -14,7 +14,7 @@ export const NEW_COURSES: Course[] = [
     growing: true,
     k: ['New course · Law', 'नया कोर्स · क़ानून'],
     title: ['Law, the full story', 'क़ानून की पूरी कहानी'],
-    text: ['From a passport taken away by letter to the rules of the open sea: why even Adam was asked first why peanut butter took twelve years, and how a judge had to prove she was a person, so far, more branches coming.', 'चिट्ठी से छीने गए पासपोर्ट से खुले समुद्र के नियमों तक: आदम से भी पहले क्यों पूछा गया मूँगफली के मक्खन पर बारह साल क्यों लगे, और एक जज को व्यक्ति होना क्यों साबित करना पड़ा, और शाखाएँ आ रही हैं।'],
+    text: ['From a passport taken away by letter to the rules of the open sea: why even Adam was asked first why peanut butter took twelve years, how a judge had to prove she was a person, and why a hijacked aeroplane may not be shot down, so far, more branches coming.', 'चिट्ठी से छीने गए पासपोर्ट से खुले समुद्र के नियमों तक: आदम से भी पहले क्यों पूछा गया मूँगफली के मक्खन पर बारह साल क्यों लगे, एक जज को व्यक्ति होना क्यों साबित करना पड़ा, और अपहृत हवाई जहाज़ को गिराया क्यों नहीं जा सकता, और शाखाएँ आ रही हैं।'],
   },
   {
     field: 'PIR',
